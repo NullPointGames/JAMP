@@ -1,0 +1,13 @@
+filename = 'cyclic-1.21.1-1.14.2.jar'
+name = 'Cyclic'
+side = 'both'
+
+[download]
+hash = '59edb5e2e87f14349021753ea518017748f1510ffad2bf02b7f73c33f7c615a6c30066fc2c6e70dda7b60883ceb27b6b2c234fb247871b7286b766792c86fcad'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/UcVTWyCI/versions/9pH2ddA0/cyclic-1.21.1-1.14.2.jar'
+
+[update.modrinth]
+mod-id = 'UcVTWyCI'
+version = '9pH2ddA0'

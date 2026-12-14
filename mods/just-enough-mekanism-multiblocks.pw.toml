@@ -1,0 +1,13 @@
+filename = 'JustEnoughMekanismMultiblocks-1.21.1-7.21.jar'
+name = 'Just Enough Mekanism Multiblocks'
+side = 'client'
+
+[download]
+hash = '4995c946f25455043c0dc078528a47d31aa586013cb956399e0f785083d9c20cc7bb8139e68975f31888871981f4942334465f9d6df7847ab31b197ee04bb3bd'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/kRaE85yQ/versions/4OlLf9A1/JustEnoughMekanismMultiblocks-1.21.1-7.21.jar'
+
+[update.modrinth]
+mod-id = 'kRaE85yQ'
+version = '4OlLf9A1'

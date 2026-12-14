@@ -1,0 +1,12 @@
+filename = 'thaumaturgicbrewing-1.21.1-0.2.2.jar'
+name = 'Thaumaturgic Brewing'
+side = 'both'
+
+[download]
+hash = '0f1857d669fedf3cd499bbe5a62d318c22b3295c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 9969020
+project-id = 1798272

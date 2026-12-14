@@ -1,0 +1,212 @@
+#Core bridge behaviour
+[general]
+	#Master switch. When false every bridge block idles.
+	enabled = true
+	#Ticks between request polls. 20 = once a second. Raise this on busy servers.
+	# Default: 40
+	# Range: 5 ~ 12000
+	pollIntervalTicks = 40
+	#Keep every builder's bill of materials stocked automatically, the same way
+	#the Build page button does: send what is in stock, cut what Domum can cut,
+	#and ask the network to craft the rest. Without this the button is one-shot -
+	#a material the network has to craft first arrives after the press is over,
+	#and nothing ever comes back to finish the job.
+	serviceBuildRequirements = true
+	#Ticks between those build passes. Much less urgent than a request poll,
+	#since it reads every builder in the colony. 200 = once every ten seconds.
+	# Default: 200
+	# Range: 20 ~ 24000
+	buildIntervalTicks = 200
+	#Ticks between re-scans for the adjacent warehouse and storage network.
+	#Neighbour changes also trigger an immediate re-scan, so this is only a safety net.
+	# Default: 200
+	# Range: 20 ~ 24000
+	rescanIntervalTicks = 200
+	#Maximum number of distinct colony requests a single bridge services per poll.
+	# Default: 8
+	# Range: 1 ~ 256
+	maxRequestsPerPoll = 8
+	#Maximum number of items (total count, not stacks) a single bridge moves per poll.
+	# Default: 1024
+	# Range: 1 ~ 65536
+	maxItemsPerPoll = 1024
+	#Safety net for the promise ledger. A promise is normally dropped as soon as the
+	#request it belongs to is gone; if a request gets stuck the promise is forgotten
+	#after this many ticks so the bridge can try again. 12000 ticks = 10 minutes.
+	# Default: 12000
+	# Range: 200 ~ 432000
+	promiseExpiryTicks = 12000
+	#How far from the bridge to look for a warehouse hut block.
+	#1 = the six directly touching blocks only. Larger values scan a cube and cost more.
+	# Default: 1
+	# Range: 1 ~ 8
+	warehouseSearchRadius = 1
+
+#Storage network integrations
+[storage]
+	#Allow bridges to pull from Refined Storage 2 networks.
+	refinedStorage = true
+	#Allow bridges to pull from Applied Energistics 2 networks.
+	appliedEnergistics = true
+	#Charge the AE2 network for extractions (and refuse to extract when it is unpowered).
+	#Turning this off makes extraction free and works on unpowered networks.
+	appliedEnergisticsRequirePower = true
+	#For requests that do not name concrete items (tag or predicate based ones), walk the
+	#whole network index looking for something that matches. Accurate but O(network size);
+	#disable it if you have a very large network and care more about tick time.
+	allowDeepNetworkScan = true
+
+#Gate AE2 access behind a MineColonies research so it becomes a warehouse
+#extension only once a colony has earned it, rather than the moment the block
+#is placed. The research is free and automatic: an unlockables-branch entry that
+#requires the colony's warehouse to reach level 3 and needs no University, the
+#same mechanism vanilla MineColonies uses for building-triggered unlocks. Once
+#granted it stays granted, even if the warehouse is later downgraded.
+[unlock]
+	#Require the AE2 link research before a Colony Network Interface will poll
+	#requests. An unresearched bridge sits idle and says so on right-click.
+	bridgeRequiresResearch = true
+	#Require the AE2 link research before a Colony Terminal comes online.
+	#An unresearched terminal reports offline on its screen with the reason.
+	terminalRequiresResearch = true
+
+#What the bridge is allowed to hand over
+[filters]
+	#Fulfil tool/weapon/armour requests. Off by default: these match on tool level, so a
+	#worker asking for 'any pickaxe' will happily be given your netherite one.
+	fulfillToolRequests = false
+	#Fulfil food requests out of the network.
+	fulfillFoodRequests = true
+	#Fulfil fuel/burnable requests out of the network.
+	fulfillBurnableRequests = true
+	#When a colonist asks for a tool or armour, choose the best vanilla piece the
+	#hut's level allows rather than whatever in the storage network happens to match.
+	#A tool request names an equipment type and a level range, not an item, so in a
+	#modpack all sorts of things qualify - a colonist asking for a helmet is just as
+	#happy with engineer's goggles as with an iron helmet, and far worse off for it.
+	preferVanillaEquipment = true
+	#Best material the bridge will hand out or craft for an equipment request.
+	#One of: wood, stone, iron, diamond, netherite. The hut's own level cap still
+	#applies on top of this, so a low-level hut gets stone whatever this says.
+	maxEquipmentTier = "diamond"
+	#Items the bridge will never extract, as registry ids (e.g. "minecraft:elytra").
+	itemDenyList = []
+
+#Crafting requests the network cannot fill directly
+[crafting]
+	#Make Domum Ornamentum blocks out of their raw materials when the network has no
+	#finished ones. Costs exactly what an Architect's Cutter would: one block per
+	#material slot per craft, yielding what the block's real cutter recipe yields.
+	#The bridge always prefers finished blocks already in the network over crafting.
+	domumOrnamentum = true
+	#Ceiling on how many cutter crafts one bridge performs for one request per poll.
+	# Default: 64
+	# Range: 1 ~ 4096
+	maxCraftsPerPoll = 64
+	#Only cut Domum blocks for the bridge when an ME Architect's Cutter is online on
+	#the AE2 network it reads from. Off by default so existing bridges keep working;
+	#the colony terminal has its own switch below and defaults to requiring one.
+	domumRequiresCutter = false
+	#Ask the storage network to autocraft what the colony needs but the network does
+	#not have in stock. Requires a pattern for the item, exactly as a crafting terminal
+	#would. Finished items land in network storage and are delivered on a later poll.
+	requestAutocrafting = true
+	#Largest single autocraft the bridge will ask for, per request.
+	# Default: 1024
+	# Range: 1 ~ 65536
+	maxAutocraftBatch = 1024
+	#How long to leave a craft alone after the network says it cannot make it.
+	#Without this a network missing an ingredient is asked again every poll, which
+	#wastes a crafting calculation and repeats the same line in the log forever.
+	#The craft-all button ignores this and retries immediately.
+	# Default: 300
+	# Range: 5 ~ 86400
+	autocraftRetrySeconds = 300
+
+#The Colony Terminal: an AE2 network standing in for warehouse racks
+[terminal]
+	#When false every terminal goes quiet: the warehouse sees only its racks again.
+	enabled = true
+	#How far, in blocks, a terminal looks for a warehouse to serve when it is not
+	#standing inside one. It always prefers the warehouse it is inside.
+	# Default: 64
+	# Range: 4 ~ 512
+	warehouseRange = 64
+	#How long a courier waits at the terminal for an autocraft before giving up
+	#and letting the request be re-issued. 600 ticks = 30 seconds.
+	# Default: 600
+	# Range: 20 ~ 24000
+	courierWaitTicks = 600
+	#Cut Domum blocks for the terminal only when an ME Architect's Cutter is online
+	#on its network. The cutter does the work in spirit; the blocks appear at once.
+	domumRequiresCutter = true
+	#Largest single autocraft a terminal starts for one request.
+	# Default: 1024
+	# Range: 1 ~ 65536
+	maxAutocraftBatch = 1024
+
+#The ME Architect's Cutter
+[cutter]
+	#Ticks per craft while the cutter is stocking its template block.
+	# Default: 20
+	# Range: 1 ~ 1200
+	ticksPerCraft = 20
+	#AE drawn from the network per craft, spread over the craft's ticks.
+	# Default: 200.0
+	# Range: 0.0 ~ 1000000.0
+	powerPerCraft = 200.0
+
+#The Bulletin Board: visitors and colonist quests
+[bulletin]
+	#When false a board still opens but posts no quests and lists nobody.
+	enabled = true
+	#Allow visitors to be recruited from the board. The cost is the same one the
+	#tavern chat asks for and is taken from the player's inventory.
+	recruitFromBoard = true
+	#Most quests one board holds open at once.
+	# Default: 4
+	# Range: 1 ~ 32
+	maxOpenQuests = 4
+	#Ticks between attempts to post a new quest. 1200 = once a minute.
+	# Default: 1200
+	# Range: 20 ~ 72000
+	questRollIntervalTicks = 1200
+	#Chance that a roll posts a quest from a perfectly happy colonist. Unhappy
+	#colonists post less: the chance scales from a quarter of this at 0
+	#happiness up to the full value at 10.
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	questBaseChance = 0.35
+	#How long a quest stays on the board before the colonist gives up on it.
+	#48000 = two in-game days.
+	# Default: 48000
+	# Range: 1200 ~ 1728000
+	questLifetimeTicks = 48000
+
+#The stuck-builder watchdog
+[builders]
+	#Watch builders with a work order and nudge any that stop making progress.
+	#A builder waiting on materials it has asked for is left alone.
+	unstickBuilders = true
+	#How long a working builder may go without placing or clearing a block before
+	#it counts as stuck. Time spent asleep, eating or unloaded does not count.
+	#6000 ticks = 5 minutes.
+	# Default: 6000
+	# Range: 1200 ~ 72000
+	stuckTicks = 6000
+	#If resetting the builder's AI does not help, teleport it back to its hut
+	#before resetting again.
+	teleportToHut = true
+	#A builder that is trying to walk somewhere but has not moved a block in this
+	#long is hopped to a safe spot a few blocks along its path (or, failing that,
+	#the nearest safe spot around it). 200 ticks = 10 seconds. 0 turns this off.
+	# Default: 200
+	# Range: 0 ~ 6000
+	wedgedTicks = 200
+	#Tell the colony's players when a builder is still stuck after every nudge.
+	notifyPlayers = true
+
+#Diagnostics
+[debug]
+	#Log every extraction and every skipped request to the server log.
+	debugLogging = false

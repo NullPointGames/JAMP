@@ -1,0 +1,12 @@
+filename = 'cmpreviewfixer-21.1-1.1.0.jar'
+name = 'Compact Machines Preview Fixer'
+side = 'client'
+
+[download]
+hash = 'e384725ebd3a4e903e0c5cb9a3d79d1ce14817dc'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 8133423
+project-id = 1548811

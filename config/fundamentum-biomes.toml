@@ -1,0 +1,8 @@
+#Place the biome slices that mods and datapacks add (data/<namespace>/fundamentum/biome_slices). Off: no slice is placed.
+enabled = true
+#Slice ids to leave out, such as "examplemod:jungle_ruins". /fundamentum biomes slices lists them.
+disabled_slices = []
+#With TerraBlender installed, the slices form one region per dimension; its weight against the other regions (vanilla's is 10).
+# Default: 10
+# Range: 1 ~ 1000
+terrablender_region_weight = 10

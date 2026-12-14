@@ -1,0 +1,12 @@
+filename = 'mass-2.40.0.jar'
+name = 'MASS (Max Added Some Stuff)'
+side = 'both'
+
+[download]
+hash = '74c9bf4f3c0800ad8c2da5d134ddda3b12ea5749'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 9110105
+project-id = 1698009

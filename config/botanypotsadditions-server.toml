@@ -1,0 +1,133 @@
+#Gameplay settings. Restart the world/server after editing.
+#Yield multipliers describe standard crops; soil, tools and crop recipes also affect output.
+#Double/quad yield is divided across the seed slots: empty cells produce nothing.
+[double_pots]
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	yieldMultiplier = 2.0
+
+[quad_pots]
+	# Default: 4.0
+	# Range: 0.0 ~ 100.0
+	yieldMultiplier = 4.0
+
+[greenhouse_pots]
+	#Growth speed relative to an ordinary pot; stacks additively with Botany Pots soil/tool bonuses.
+	# Default: 1.0
+	# Range: 1.0 ~ 100.0
+	growthMultiplier = 1.0
+	# Default: 1.5
+	# Range: 0.0 ~ 100.0
+	yieldMultiplier = 1.5
+
+[sprinkler_pots]
+	# Default: 1.5
+	# Range: 0.0 ~ 100.0
+	yieldMultiplier = 1.5
+	#Growth operations per game tick scale with stored energy between these limits.
+	#Set both limits to the same number for a fixed speed. Maximum is raised to minimum if lower.
+	# Default: 2
+	# Range: 1 ~ 100
+	minGrowthMultiplier = 2
+	# Default: 5
+	# Range: 1 ~ 100
+	growthMultiplier = 5
+	#Water storage in mB (1000 mB = one bucket).
+	# Default: 4000
+	# Range: > 1
+	waterCapacity = 4000
+	#mB consumed per successful growth operation, shared by all cells. Zero disables water use.
+	# Default: 1
+	# Range: > 0
+	waterPerOperation = 1
+	#Energy storage in FE.
+	# Default: 10000
+	# Range: > 1
+	energyCapacity = 10000
+	#FE consumed per successful growth operation, shared by all cells. Zero disables energy use.
+	# Default: 10
+	# Range: > 0
+	energyPerOperation = 10
+	#Maximum FE accepted per capability receive call.
+	# Default: 1000
+	# Range: > 1
+	energyMaxReceive = 1000
+	#Minimum stored FE to operate; ignored when energyPerOperation is zero.
+	#The pot must also afford a full operation. Costs/thresholds above capacity pause growth.
+	# Default: 100
+	# Range: > 0
+	minimumEnergyToGrow = 100
+
+#Sprinkler upgrades. Each list of values is for the iron, gold and diamond tiers.
+#Savings are percentages of the per-operation cost; capacity upgrades multiply the base capacity.
+[sprinkler_upgrades]
+
+	#Multiplies FE capacity and the maximum FE accepted per receive call.
+	[sprinkler_upgrades.capacitor]
+		# Default: 2.0
+		# Range: 1.0 ~ 1000.0
+		ironCapacityMultiplier = 2.0
+		# Default: 4.0
+		# Range: 1.0 ~ 1000.0
+		goldCapacityMultiplier = 4.0
+		# Default: 8.0
+		# Range: 1.0 ~ 1000.0
+		diamondCapacityMultiplier = 8.0
+
+	#Reduces FE used per growth operation, including the condenser's FE cost.
+	[sprinkler_upgrades.energy_regulator]
+		# Default: 25.0
+		# Range: 0.0 ~ 100.0
+		ironEnergySaving = 25.0
+		# Default: 50.0
+		# Range: 0.0 ~ 100.0
+		goldEnergySaving = 50.0
+		# Default: 75.0
+		# Range: 0.0 ~ 100.0
+		diamondEnergySaving = 75.0
+
+	#Multiplies water capacity.
+	[sprinkler_upgrades.tank]
+		# Default: 2.0
+		# Range: 1.0 ~ 1000.0
+		ironCapacityMultiplier = 2.0
+		# Default: 4.0
+		# Range: 1.0 ~ 1000.0
+		goldCapacityMultiplier = 4.0
+		# Default: 8.0
+		# Range: 1.0 ~ 1000.0
+		diamondCapacityMultiplier = 8.0
+
+	#Reduces water used per growth operation.
+	[sprinkler_upgrades.drip_irrigator]
+		# Default: 25.0
+		# Range: 0.0 ~ 100.0
+		ironWaterSaving = 25.0
+		# Default: 50.0
+		# Range: 0.0 ~ 100.0
+		goldWaterSaving = 50.0
+		# Default: 75.0
+		# Range: 0.0 ~ 100.0
+		diamondWaterSaving = 75.0
+
+	#Recovers most of the water used per growth operation, for a little extra FE.
+	#Stacks with the drip irrigator. The extra FE isn't charged when energyPerOperation is zero.
+	[sprinkler_upgrades.condenser]
+		# Default: 60.0
+		# Range: 0.0 ~ 100.0
+		ironWaterSaving = 60.0
+		# Default: 75.0
+		# Range: 0.0 ~ 100.0
+		goldWaterSaving = 75.0
+		# Default: 90.0
+		# Range: 0.0 ~ 100.0
+		diamondWaterSaving = 90.0
+		# Default: 4
+		# Range: > 0
+		ironEnergyPerOperation = 4
+		# Default: 3
+		# Range: > 0
+		goldEnergyPerOperation = 3
+		# Default: 2
+		# Range: > 0
+		diamondEnergyPerOperation = 2

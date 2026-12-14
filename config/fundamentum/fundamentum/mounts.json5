@@ -1,0 +1,8 @@
+// fundamentum:mounts
+// Lines starting with // are defaults. Remove the // and change the value to set one.
+{
+  // ---- general ----
+  // int, 0 to 1000000, server, sent to players
+  // "death_cooldown_ticks": 2400,
+
+}

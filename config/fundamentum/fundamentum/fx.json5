@@ -1,0 +1,8 @@
+// fundamentum:fx
+// Lines starting with // are defaults. Remove the // and change the value to set one.
+{
+  // ---- general ----
+  // double, 0 to 2, client only
+  // "screen_shake": 1.0,
+
+}

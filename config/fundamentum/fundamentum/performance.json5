@@ -1,0 +1,53 @@
+// fundamentum:performance
+// Lines starting with // are defaults. Remove the // and change the value to set one.
+{
+  // ---- general ----
+  // Seconds between reads of the config files. Edits are noticed at once where the system reports file changes. 0 turns it off.
+  // int, 0 to 86400, server, sent to players
+  // "config_recheck_seconds": 60,
+
+  // Seconds between full checks of every player's unlocks. Unlocks are checked at once when something they depend on changes. 0 turns the full check off.
+  // int, 0 to 86400, server, sent to players
+  // "unlocks_recheck_seconds": 60,
+
+  // Seconds between full stat checks for each player. 0 turns it off.
+  // int, 0 to 86400, server, sent to players
+  // "stats_recheck_seconds": 30,
+
+  // Seconds between checks of stat sources that announce nothing (mana, vanilla stats, scoreboards). Only runs when a stat uses one.
+  // int, 0 to 86400, server, sent to players
+  // "stats_volatile_seconds": 2,
+
+  // Seconds between full comparisons of every synced tank. Tanks are sent at once when they change. 0 turns it off.
+  // int, 0 to 86400, server, sent to players
+  // "transfer_resync_seconds": 30,
+
+  // Seconds between reads of the Serene Seasons season. 0 turns it off.
+  // int, 0 to 86400, server, sent to players
+  // "seasons_recheck_seconds": 30,
+
+  // Seconds between checks of survival rules no event reports (moving, water, rain, fire, climate). Higher is cheaper and slower to notice.
+  // int, 0 to 86400, server, sent to players
+  // "survival_recheck_seconds": 5,
+
+  // Seconds between checks of the spear reach. It is set at once when the held item changes. 0 turns it off.
+  // int, 0 to 86400, server, sent to players
+  // "spears_recheck_seconds": 30,
+
+  // Seconds between checks of the gauntlet attack speed. It is set at once when the held item changes. 0 turns it off.
+  // int, 0 to 86400, server, sent to players
+  // "gauntlets_recheck_seconds": 30,
+
+  // Seconds between checks of the whip shown at the hip. It is sent at once when the hotbar changes. 0 turns it off.
+  // int, 0 to 86400, server, sent to players
+  // "whip_hip_recheck_seconds": 30,
+
+  // Seconds between full music state checks for each player. 0 turns it off.
+  // int, 0 to 86400, server, sent to players
+  // "music_recheck_seconds": 30,
+
+  // Seconds between full checks of every multiblock. Blocks placed or broken are checked at once. 0 turns it off.
+  // int, 0 to 86400, server, sent to players
+  // "multiblocks_recheck_seconds": 60,
+
+}

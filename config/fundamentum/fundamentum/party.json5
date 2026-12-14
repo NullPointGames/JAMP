@@ -1,0 +1,86 @@
+// fundamentum:party
+// Lines starting with // are defaults. Remove the // and change the value to set one.
+{
+  // ---- general ----
+  // Parties, the /party command and the party tracker on the screen.
+  // bool, server, sent to players
+  // "enabled": true,
+
+  // The most players one party can hold.
+  // int, 2 to 64, server, sent to players
+  // "max_party_size": 8,
+
+  // Seconds a party invite stays open.
+  // int, 5 to 3600, server, sent to players
+  // "invite_seconds": 60,
+
+  // Blocks within which mana, stamina and effects of other members are sent. Farther members show health only.
+  // int, 16 to 4096, server, sent to players
+  // "detail_range": 128,
+
+  // Who sees where a member is (distance and compass). PARTY is the party only, TEAM_AND_PARTY adds teammates, ALL_GROUPS adds faction companies, NONE hides it from everyone.
+  // enum, one of PARTY, TEAM_AND_PARTY, ALL_GROUPS, NONE, server, sent to players
+  // "share_position": "PARTY",
+
+  // Players with no party see their team (from a team mod) as their group.
+  // bool, server, sent to players
+  // "use_teams": true,
+
+  // Members of the same joinable faction show as a company group.
+  // bool, server, sent to players
+  // "faction_company": true,
+
+  // Minutes a member who logged out still shows as offline. 0 removes them at once.
+  // int, 0 to 1440, server, sent to players
+  // "offline_keep_minutes": 10,
+
+  // ---- display ----
+  // COMPACT shows full rows up to the full row count, then one line per member. SCROLL shows every row in full and scrolls with the mouse wheel while the party key is held.
+  // enum, one of COMPACT, SCROLL, client only
+  // "large_party": "COMPACT",
+
+  // Members shown with full rows before compact rows start.
+  // int, 1 to 32, client only
+  // "full_rows": 4,
+
+  // Most member rows shown before the rest fold into a line. Hold the party key to see them all.
+  // int, 1 to 64, client only
+  // "max_rows": 9,
+
+  // Show members past the detail range.
+  // bool, client only
+  // "show_far": true,
+
+  // Show members in another dimension.
+  // bool, client only
+  // "show_other_dimension": true,
+
+  // Show members who logged out.
+  // bool, client only
+  // "show_offline": true,
+
+  // Show your own row.
+  // bool, client only
+  // "show_self": false,
+
+  // How members are ordered inside a group.
+  // enum, one of NEAREST, LOWEST_HEALTH, NAME, JOINED, client only
+  // "sort": "NEAREST",
+
+  // Whether the party or team comes first, or faction companies.
+  // enum, one of PARTY_FIRST, COMPANY_FIRST, client only
+  // "group_order": "PARTY_FIRST",
+
+  // Show mana and stamina strips under the health bar.
+  // bool, client only
+  // "show_strips": true,
+
+  // Show a compass pointing to each member.
+  // bool, client only
+  // "show_compass": true,
+
+  // Show up to two effects per member.
+  // bool, client only
+  // "show_effects": true,
+
+}

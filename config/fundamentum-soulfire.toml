@@ -1,0 +1,9 @@
+[soulFire]
+	#Damage per second while burning with soul fire (ordinary burning does 1). 2 matches the vanilla soul fire block's contact damage.
+	# Default: 2.0
+	# Range: 0.0 ~ 1024.0
+	soulFireBurnDamage = 2.0
+	#How long a hit of the soul fire element sets its target soul-burning, in ticks (0: soul fire hits don't ignite, they only turn existing fire blue).
+	# Default: 80
+	# Range: 0 ~ 72000
+	soulFireHitIgniteTicks = 80

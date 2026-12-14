@@ -1,0 +1,13 @@
+filename = 'mekmm-1.21.1-1.4.2.jar'
+name = 'Mekanism:More Machine'
+side = 'both'
+
+[download]
+hash = '3e5ecd1cbdb43d60af6b25db6b1ba7313307e87f558e70981c5415bfbff9e81f695221c884171478121d69c39b0c8081d267576db20d9b8ad123c65b8438625d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/qDJXZJTz/versions/l1cANyIJ/mekmm-1.21.1-1.4.2.jar'
+
+[update.modrinth]
+mod-id = 'qDJXZJTz'
+version = 'l1cANyIJ'

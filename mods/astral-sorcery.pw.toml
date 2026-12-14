@@ -1,0 +1,12 @@
+filename = 'AstralSorcery-2.0.3.59.jar'
+name = 'Astral Sorcery'
+side = 'both'
+
+[download]
+hash = '66f36655eae7cb404c9c16da6f33db31dff6ed9a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 9281073
+project-id = 241721

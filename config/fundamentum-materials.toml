@@ -1,0 +1,6 @@
+#Find material sets by scanning every block at server start (stairs, slabs, walls, block families). Off: only sets from code and datapacks.
+auto_detect = true
+#Material set ids to turn off, such as "minecraft:mud_bricks", or a whole mod as "examplemod:*". /fundamentum materials dump lists them.
+disabled_sets = []
+#"texture": average of the block texture where the jar has it, map colour otherwise. "map": map colours only (the same on every side).
+color_source = "texture"

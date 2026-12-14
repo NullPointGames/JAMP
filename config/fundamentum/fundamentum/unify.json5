@@ -1,0 +1,37 @@
+// fundamentum:unify
+// Lines starting with // are defaults. Remove the // and change the value to set one.
+{
+  // ---- general ----
+  // Pick one item when several mods add the same material (ingots, dusts, ores and so on) and point the others at it.
+  // bool, server, sent to players
+  // "enabled": false,
+
+  // Recipes that make a replaced item make the kept item instead. Takes effect on the next /reload.
+  // bool, server, sent to players
+  // "recipes": true,
+
+  // Ores that unification replaces stop generating in new chunks.
+  // bool, needs a restart
+  // "ores": true,
+
+  // Dropped replaced items turn into the kept item.
+  // bool, server, sent to players
+  // "item_entities": true,
+
+  // Replaced items that hoppers or machines put into a container turn into the kept item.
+  // bool, server, sent to players
+  // "containers": true,
+
+  // Replaced items in player inventories turn into the kept item every few seconds.
+  // bool, server, sent to players
+  // "pickup": false,
+
+  // Replaced items are left out of recipe viewer item lists.
+  // bool, client only
+  // "hide_viewers": true,
+
+  // Replaced items are left out of creative tabs and search.
+  // bool, client only
+  // "hide_creative": true,
+
+}

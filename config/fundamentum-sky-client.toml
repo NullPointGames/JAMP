@@ -1,0 +1,9 @@
+[sky]
+	#Draw fractal skies when a moon, night event or dimension calls for one.
+	fractalSkies = true
+	#The slow 'melting' vision under skies that ask for it (the Psychedelic Moon). Off turns it off entirely.
+	melt = true
+	#How strong the melting vision is, 0 (none) to 1.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	meltIntensity = 0.5

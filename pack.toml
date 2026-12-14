@@ -1,0 +1,13 @@
+name = "JAMP"
+author = "NullPoint"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "d2f46c0955fd0db149601d2cdc677d99460192d0bb55723d00c49030d81f0f34"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

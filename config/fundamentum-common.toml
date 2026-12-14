@@ -1,0 +1,4 @@
+[moons]
+	#Let the Psychedelic Moon rise (a rare night with a fractal sky and a slow melting vision).
+	#Off in the released mod. While off, /fundamentum moon start fundamentum:psychedelic refuses too.
+	psychedelicMoon = false

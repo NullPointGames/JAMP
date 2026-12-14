@@ -1,0 +1,13 @@
+filename = 'forestry-1.21.1-3.0.0-alpha10.jar'
+name = 'Forestry: CE'
+side = 'both'
+
+[download]
+hash = '64f746e3ad201ef6263f3afdaf636b66e59844baff2ae99957888e9490c39019cb469e2566b371b116edfae2e64d09b6cc73ca3f4bf05d607535e05f97d31147'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/2oORTOi2/versions/n53ZzLRk/forestry-1.21.1-3.0.0-alpha10.jar'
+
+[update.modrinth]
+mod-id = '2oORTOi2'
+version = 'n53ZzLRk'

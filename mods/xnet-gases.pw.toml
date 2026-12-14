@@ -1,0 +1,13 @@
+filename = 'xnetgases-1.21.1-6.0.2.jar'
+name = 'XNet Gases'
+side = 'both'
+
+[download]
+hash = 'c63e1de8eadf597bc9ded4b1f38833872818570a079923f4e1a9ed1dc0769020e329d7def34da46580c4503c48eceaf94dbc200ef4161977cd11537487971a3f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/H1x2EwLg/versions/e36EQiM1/xnetgases-1.21.1-6.0.2.jar'
+
+[update.modrinth]
+mod-id = 'H1x2EwLg'
+version = 'e36EQiM1'

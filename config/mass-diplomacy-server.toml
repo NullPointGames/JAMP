@@ -1,0 +1,284 @@
+#Diplomacy: factions, notoriety, alliances and trade
+[general]
+	#Master switch. When false nothing below ticks, registers, or shows in a GUI;
+	#saved notoriety is kept and picks up where it was when switched back on.
+	enabled = true
+	#Ticks between diplomacy passes over every colony in a level. Each pass reads the
+	#town hall level and the building list, so this is deliberately slow. 200 = 10 s.
+	# Default: 200
+	# Range: 20 ~ 24000
+	tickIntervalTicks = 200
+	#Town hall level a colony needs before diplomacy opens for it.
+	# Default: 3
+	# Range: 1 ~ 5
+	townHallLevelGate = 3
+	#Also require a built Gatehouse before diplomacy opens.
+	requireGatehouse = true
+
+#Who a colony can deal with, and how notoriety accrues
+[factions]
+	#The datapack's NPC factions (Desert, Tundra, Forest, ...) exist and can be dealt with.
+	npcFactions = true
+	#Real colonies register as factions once they pass the gate.
+	playerFactions = true
+	#Register a colony as a player faction automatically the moment it passes the gate.
+	#When false an officer runs /mass diplomacy register instead.
+	autoRegisterAtGate = true
+	#Scales every notoriety gain from every source. 2.0 doubles progression.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	notorietyMultiplier = 1.0
+	#Most notoriety a colony can hold with any one faction.
+	# Default: 10000
+	# Range: 1 ~ 1000000
+	notorietyCap = 10000
+	#Notoriety lost with every faction per in-game day of inactivity. 0 = never decays.
+	# Default: 0
+	# Range: 0 ~ 100000
+	decayPerDay = 0
+	#Faction ids to hide even though the datapack defines them, e.g. "mass:ocean".
+	disabledFactions = []
+
+#The Embassy: work orders factions post on the bulletin board
+[embassy]
+	#Factions post work orders and the board shows an Embassy tab. When false the
+	#tab is gone and open orders wait, unexpiring, until it is switched back on.
+	enabled = true
+	#Most work orders one colony has open at once.
+	# Default: 3
+	# Range: 1 ~ 16
+	maxOpenWorkOrders = 3
+	#Ticks between attempts to post a work order. 2400 = two minutes.
+	# Default: 2400
+	# Range: 200 ~ 72000
+	rollIntervalTicks = 2400
+	#How long a work order stays up. 72000 = three in-game days.
+	# Default: 72000
+	# Range: 1200 ~ 1728000
+	workOrderLifetimeTicks = 72000
+	#Offer a second button that fills the order straight out of the colony warehouse
+	#instead of the player's inventory.
+	fillFromWarehouse = true
+	#Work orders also pay the item reward their definition rolls. Off = notoriety only.
+	itemRewards = true
+	#Scales the notoriety a work order pays, on top of factions.notorietyMultiplier.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	notorietyPerOrderMultiplier = 1.0
+	#How much more often the colony's own home faction posts than any other.
+	#2.0 = twice its datapack weight. 1.0 = no preference.
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	homeFactionBias = 2.0
+
+#Where notoriety comes from besides embassy work orders. 0 switches a source off.
+#Every one of these passes through factions.notorietyMultiplier.
+[sources]
+	#Paid with the contract's faction for every completed trade run, before upkeep.
+	# Default: 4
+	# Range: 0 ~ 10000
+	tradeRun = 4
+	#Paid with every faction at or above raidDefenceMinTier when a raid ends.
+	# Default: 40
+	# Range: 0 ~ 10000
+	raidDefence = 40
+	#Tier a faction must be at to take note of a raid defence: 1 Friendly, 2 Allied, 3 Sworn.
+	# Default: 1
+	# Range: 1 ~ 3
+	raidDefenceMinTier = 1
+	#Paid with every faction per in-game day while the colony passes the gate.
+	# Default: 5
+	# Range: 0 ~ 10000
+	dailyDrip = 5
+	#Paid per in-game day with the home faction of every other registered colony
+	#within neighbourRadius: your neighbours vouch for you with their own people.
+	# Default: 10
+	# Range: 0 ~ 10000
+	neighbourDrip = 10
+	#Blocks between town halls for two colonies to count as neighbours.
+	# Default: 500
+	# Range: 16 ~ 100000
+	neighbourRadius = 500
+	#Paid when a colonist's bulletin quest is completed, with every faction whose
+	#'jobs' list names the poster's job (a miner's quest pleases the Mountain Holds).
+	# Default: 5
+	# Range: 0 ~ 10000
+	questSpillover = 5
+	#When no faction claims the job, pay the colony's home faction instead.
+	questSpilloverHomeFallback = true
+
+#Alliances: tiers of standing and the buffs they grant
+[alliance]
+	#Standing is graded into tiers and tiers grant buffs. When false every buff is
+	#withdrawn on the next pass and the board's Alliance tab disappears.
+	enabled = true
+	#Notoriety needed for Friendly, Allied and Sworn, in that order. Three rising numbers.
+	tierThresholds = [250, 1000, 3000]
+	#Tell the colony's players in chat when standing with a faction changes tier.
+	announceTierChanges = true
+	#Master switch for every buff below.
+	buffsEnabled = true
+
+	#Reinforcements: mercenaries the colony's allies send
+	[alliance.reinforcements]
+		#Send them automatically when a raid begins, once per raid, no cooldown.
+		autoOnRaid = true
+		#Offer a Call reinforcements button on the board's Alliance tab.
+		manualCall = true
+		#Ticks between manual calls. 24000 = one in-game day.
+		# Default: 24000
+		# Range: 0 ~ 1728000
+		cooldownTicks = 24000
+
+	#Each buff: the tier that unlocks it (1 Friendly, 2 Allied, 3 Sworn, 0 off), its strength,
+	#and which factions' standing counts (empty = any faction at that tier).
+	[alliance.buffs]
+
+		#Workers take this fraction less time per block; 0.25 = 25% less. Stacks with research, and 1.0 in total breaks instantly
+		[alliance.buffs.blockBreakSpeed]
+			# Default: 1
+			# Range: 0 ~ 3
+			tier = 1
+			# Default: 0.25
+			# Range: 0.0 ~ 1000.0
+			strength = 0.25
+			factions = ["mass:forest", "mass:mountain"]
+
+		#Builders take this fraction less time per block placed; 0.25 = 25% less. Stacks with research, and 1.0 in total places instantly
+		[alliance.buffs.blockPlaceSpeed]
+			# Default: 1
+			# Range: 0 ~ 3
+			tier = 1
+			# Default: 0.25
+			# Range: 0.0 ~ 1000.0
+			strength = 0.25
+			factions = ["mass:jungle", "mass:tundra"]
+
+		#Chance each harvested stack is doubled; 0.25 = 25%. Stacks with research
+		[alliance.buffs.farming]
+			# Default: 1
+			# Range: 0 ~ 3
+			tier = 1
+			# Default: 0.25
+			# Range: 0.0 ~ 1000.0
+			strength = 0.25
+			factions = ["mass:plains", "mass:swamp"]
+
+		#Extra food value from every meal; 0.2 = 20% more. Stacks with research
+		[alliance.buffs.saturation]
+			# Default: 1
+			# Range: 0 ~ 3
+			tier = 1
+			# Default: 0.2
+			# Range: 0.0 ~ 1000.0
+			strength = 0.2
+			factions = []
+
+		#Multiplies MineColonies' luckyBlockChance (miners turning stone into ore) by 1 + this; 1.0 = twice as often. Stacks with research
+		[alliance.buffs.moreOres]
+			# Default: 2
+			# Range: 0 ~ 3
+			tier = 2
+			# Default: 1.0
+			# Range: 0.0 ~ 1000.0
+			strength = 1.0
+			factions = ["mass:mountain", "mass:desert"]
+
+		#Extra max health for every citizen, in half-hearts; 6 = 3 hearts
+		[alliance.buffs.healthBoost]
+			# Default: 2
+			# Range: 0 ~ 3
+			tier = 2
+			# Default: 6.0
+			# Range: 0.0 ~ 1000.0
+			strength = 6.0
+			factions = []
+
+		#Citizens walk faster; 0.15 = 15% faster
+		[alliance.buffs.walkingSpeed]
+			# Default: 2
+			# Range: 0 ~ 3
+			tier = 2
+			# Default: 0.15
+			# Range: 0.0 ~ 1000.0
+			strength = 0.15
+			factions = ["mass:ocean", "mass:plains", "mass:jungle"]
+
+		#Extra damage per knight hit, in half-hearts; 2 = 1 heart
+		[alliance.buffs.meleeDamage]
+			# Default: 3
+			# Range: 0 ~ 3
+			tier = 3
+			# Default: 2.0
+			# Range: 0.0 ~ 1000.0
+			strength = 2.0
+			factions = []
+
+		#Extra damage per archer arrow, in half-hearts; 2 = 1 heart
+		[alliance.buffs.archerDamage]
+			# Default: 3
+			# Range: 0 ~ 3
+			tier = 3
+			# Default: 2.0
+			# Range: 0.0 ~ 1000.0
+			strength = 2.0
+			factions = []
+
+		#Furnaces registered to huts cook at 1 + this speed; 1.0 = twice as fast
+		[alliance.buffs.smeltingSpeed]
+			# Default: 2
+			# Range: 0 ~ 3
+			tier = 2
+			# Default: 1.0
+			# Range: 0.0 ~ 1000.0
+			strength = 1.0
+			factions = ["mass:desert", "mass:mountain"]
+
+		#Citizens neither freeze nor take frost damage
+		[alliance.buffs.coldImmunity]
+			# Default: 1
+			# Range: 0 ~ 3
+			tier = 1
+			# Default: 1.0
+			# Range: 0.0 ~ 1000.0
+			strength = 1.0
+			factions = ["mass:tundra"]
+
+		#Mercenaries arrive when a raid starts, and can be called from the board; strength = how many, plus their leader
+		[alliance.buffs.reinforcements]
+			# Default: 3
+			# Range: 0 ~ 3
+			tier = 3
+			# Default: 4.0
+			# Range: 0.0 ~ 1000.0
+			strength = 4.0
+			factions = []
+
+#Trade contracts: automated supply lines with allied factions
+[trade]
+	#Contracts can be taken up and run. When false the Trade tab is gone and active
+	#contracts wait, unrun, until it is switched back on.
+	enabled = true
+	#Most contracts one colony can have running at once.
+	# Default: 2
+	# Range: 1 ~ 32
+	maxActiveContracts = 2
+	#Scales what every contract imports for what it exports. 2.0 = twice the goods back.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	globalRatioMultiplier = 1.0
+	#Scales every contract's interval. 0.5 = runs twice as often.
+	# Default: 1.0
+	# Range: 0.05 ~ 100.0
+	intervalMultiplier = 1.0
+	#Cap on items exported in one run; the import shrinks in proportion.
+	# Default: 256
+	# Range: 1 ~ 65536
+	maxItemsPerRun = 256
+	#Each run costs the notoriety its definition names. Off = contracts are free.
+	notorietyUpkeep = true
+	#A run with less than the full export in the warehouse is skipped. When false
+	#it ships what there is and imports in proportion.
+	pauseWhenExportShort = true
+	#Contract ids to hide even though the datapack defines them, e.g. "mass:desert_glass".
+	disabledContracts = []

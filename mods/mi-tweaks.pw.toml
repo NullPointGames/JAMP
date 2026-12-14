@@ -1,0 +1,13 @@
+filename = 'mi-tweaks-1.9.8-1.21.1.jar'
+name = 'MI Tweaks'
+side = 'both'
+
+[download]
+hash = '25afd6bd9eda9c54f2f3a0ac7b9db37b6e860a53225a95b7565be0389ab10f44eda648440d2e4b4e60f45974e98c162b7b35318df57443367a0273293ae26f52'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/tJGIBxPC/versions/hs3h4Enw/mi-tweaks-1.9.8-1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'tJGIBxPC'
+version = 'hs3h4Enw'

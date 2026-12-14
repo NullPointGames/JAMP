@@ -1,0 +1,7 @@
+[whips]
+	#Draw whip handles flat (2D sprites) in hand instead of 3D models, for every mod's whips that offer both.
+	flatHandles = false
+
+[tooltips]
+	#Fold item descriptions and stats (Fundamentum's tooltip lines, for every mod) behind "Hold [Shift] for details". false shows them always.
+	shiftForDetails = true

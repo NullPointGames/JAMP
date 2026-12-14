@@ -1,0 +1,12 @@
+filename = 'productivemetalworks-1.21.1-1.15.1.jar'
+name = 'Productive Metalworks'
+side = 'both'
+
+[download]
+hash = '56fb61c28d5a1d053ae26abb3042bbfd75110c79'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 8558526
+project-id = 1184570

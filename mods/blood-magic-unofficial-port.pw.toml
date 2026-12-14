@@ -1,0 +1,12 @@
+filename = 'bloodmagic-3.4.0-46-alpha.jar'
+name = 'Blood Magic [Unofficial Port]'
+side = 'both'
+
+[download]
+hash = 'aa3c2603de15ef8f2f37168071e35034a658338a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 9574610
+project-id = 1687382

@@ -1,0 +1,13 @@
+filename = 'industrialforegoing-1.21-3.6.40.jar'
+name = 'Industrial Foregoing'
+side = 'both'
+
+[download]
+hash = 'de81adb792cb1c5d775ef1a423d1bed839d43ff1715242b5977f5e83b91df924adc03527a5298a185be6f6c71c81fcf44e1786850257324bd18261e534d01d42'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/lWxpUd04/versions/6gPw1w5Z/industrialforegoing-1.21-3.6.40.jar'
+
+[update.modrinth]
+mod-id = 'lWxpUd04'
+version = '6gPw1w5Z'

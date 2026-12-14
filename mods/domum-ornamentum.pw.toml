@@ -1,0 +1,12 @@
+filename = 'domum-ornamentum-1.0.237-snapshot-main.jar'
+name = 'Domum Ornamentum'
+side = 'both'
+
+[download]
+hash = '49b92eb1f5b20fb127406fb848a62cb6afdcfea3'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 9394376
+project-id = 527361

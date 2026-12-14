@@ -1,0 +1,87 @@
+// fundamentum:systems
+// Lines starting with // are defaults. Remove the // and change the value to set one.
+{
+  // ---- systems ----
+  // Loads the vanilla elements pack: auras, reactions and mob affinities for vanilla damage. Also on when an installed mod uses elements.
+  // bool, server, sent to players
+  // "elements": false,
+
+  // Soul fire and soul campfires burn with blue soul fire damage. Also on when an installed mod adds soul fire sources or weapons.
+  // bool, server, sent to players
+  // "soul_fire": false,
+
+  // Max health can go above 1024, up to 1,000,000. Needs a restart. Also on when an installed mod asks for it.
+  // bool, needs a restart
+  // "health_cap": false,
+
+  // ---- client ----
+  // Vanilla arrows are drawn as small 3D models. Needs a restart.
+  // bool, client only
+  // "arrows_3d": false,
+
+  // Grey description lines from .desc lang keys on items of every mod. Without it only Fundamentum and the mods that use it get them.
+  // bool, client only
+  // "item_descriptions": false,
+
+  // Fundamentum's hotkeys start bound to keys (V, G, H, Left Alt, K, J, O). On by itself when a mod that uses Fundamentum is installed. Needs a restart.
+  // bool, client only
+  // "default_keys": false,
+
+  // Shows the cosmetic armour button in the inventory.
+  // bool, client only
+  // "cosmetic_armor": false,
+
+  // ---- systems ----
+  // A book and a bone make the bestiary. Also on when an installed mod adds guide pages.
+  // bool, server, sent to players
+  // "bestiary": false,
+
+  // The whip enchantments show up on the enchanting table, in loot and in trades. Also on when an installed mod adds whips.
+  // bool, server, sent to players
+  // "enchantments_whips": false,
+
+  // The flail enchantments show up on the enchanting table, in loot and in trades. Also on when an installed mod adds flails.
+  // bool, server, sent to players
+  // "enchantments_flails": false,
+
+  // The scythe enchantments show up on the enchanting table, in loot and in trades. Also on when an installed mod adds scythes.
+  // bool, server, sent to players
+  // "enchantments_scythes": false,
+
+  // The shield enchantments show up on the enchanting table, in loot and in trades. Also on when an installed mod adds shields.
+  // bool, server, sent to players
+  // "enchantments_shields": false,
+
+  // The gauntlet enchantments show up on the enchanting table, in loot and in trades. Also on when an installed mod adds gauntlets.
+  // bool, server, sent to players
+  // "enchantments_gauntlets": false,
+
+  // The boomerang enchantments show up on the enchanting table, in loot and in trades. Also on when an installed mod adds boomerangs.
+  // bool, server, sent to players
+  // "enchantments_boomerangs": false,
+
+  // The thrown weapon enchantments show up on the enchanting table, in loot and in trades. Also on when an installed mod adds thrown weapons.
+  // bool, server, sent to players
+  // "enchantments_thrown": false,
+
+  // Players get the wings accessory slot (Curios). Also on when an installed mod adds items for it.
+  // bool, server, sent to players
+  // "slot_wings": false,
+
+  // Players get the mount accessory slot (Curios). Also on when an installed mod adds items for it.
+  // bool, server, sent to players
+  // "slot_mount": false,
+
+  // Players get the hook accessory slot (Curios). Also on when an installed mod adds items for it.
+  // bool, server, sent to players
+  // "slot_hook": false,
+
+  // Players get the summon accessory slot (Curios). Also on when an installed mod adds items for it.
+  // bool, server, sent to players
+  // "slot_summon": false,
+
+  // Players get the quiver accessory slot (Curios). Also on when an installed mod adds items for it.
+  // bool, server, sent to players
+  // "slot_quiver": false,
+
+}

@@ -1,0 +1,32 @@
+// fundamentum:climate
+// Lines starting with // are defaults. Remove the // and change the value to set one.
+{
+  // ---- general ----
+  // bool, server, sent to players
+  // "seasons": false,
+
+  // bool, server, sent to players
+  // "crop_growth": true,
+
+  // bool, server, sent to players
+  // "tint": true,
+
+  // bool, server, sent to players
+  // "serene_seasons": true,
+
+  // id list, server, sent to players
+  // "dimensions": ["minecraft:overworld"],
+
+  // Days in every season. 0 uses each season file's own length.
+  // int, 0 to 100000, server, sent to players
+  // "season_length": 0,
+
+  // Days for single seasons, like "fundamentum:spring=10, fundamentum:winter=6". Wins over the season length.
+  // string, server, sent to players
+  // "season_lengths": "",
+
+  // Which seasons run, in their usual order. Empty runs all of them.
+  // id list, server, sent to players
+  // "season_list": [],
+
+}

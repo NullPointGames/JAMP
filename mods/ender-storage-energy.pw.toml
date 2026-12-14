@@ -1,0 +1,12 @@
+filename = 'enderrf-1.21.1-1.1.3.jar'
+name = 'Ender Storage - Energy'
+side = 'both'
+
+[download]
+hash = 'f9d945f31fc366b4aacec1717b1868b00d8e68f7'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 8463381
+project-id = 1488806

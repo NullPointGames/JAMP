@@ -1,0 +1,6 @@
+[brewing]
+	#Make crucible recipes for every potion the brewing stand can brew, modded ones included.
+	#Potions that already have a crucible recipe keep it. Applies on world load and /reload.
+	generateFromBrewing = true
+	#Potions to skip, by id ("somemod:some_potion"), or every potion from a mod ("somemod:*").
+	blacklist = []

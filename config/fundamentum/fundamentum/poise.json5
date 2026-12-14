@@ -1,0 +1,11 @@
+// fundamentum:poise
+// Lines starting with // are defaults. Remove the // and change the value to set one.
+{
+  // ---- general ----
+  // int, 1 to 1200, server, sent to players
+  // "recover_ticks": 60,
+
+  // int, 1 to 600, server, sent to players
+  // "stagger_ticks": 30,
+
+}

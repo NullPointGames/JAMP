@@ -1,0 +1,25 @@
+// fundamentum:weight
+// Lines starting with // are defaults. Remove the // and change the value to set one.
+{
+  // ---- general ----
+  // Worn armour and held items give a light, medium or heavy load, which changes dodge distance, dodge invulnerability and dodge hunger cost.
+  // bool, server, sent to players
+  // "equipment_load": false,
+
+  // Carrying more than the carry capacity slows walking and lowers jumps, in steps. Nothing is ever blocked.
+  // bool, server, sent to players
+  // "inventory_weight": false,
+
+  // Items inside carried shulker boxes, bundles and backpacks count toward weight.
+  // bool, server, sent to players
+  // "count_containers": true,
+
+  // BAR shows one bar beside the dodge bars, ICONS shows a row of weights above the food bar.
+  // enum, one of BAR, ICONS, client only
+  // "meter": "BAR",
+
+  // Shows the weight meter while a weight option is on.
+  // bool, client only
+  // "hud": true,
+
+}

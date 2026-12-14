@@ -1,0 +1,13 @@
+filename = 'witchery-0.5.43+mc1.21.1.jar'
+name = 'Just Another Witchery Remake'
+side = 'both'
+
+[download]
+hash = 'fc6cfb31e18e59096e30afacd1e173eb004e60f5f033813c7c549d06556fb489d8b684b2f3e3769cb42f51f28ce2e1447141bcc16ef0ac93525ce603ec4fa0a0'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/LCO8KZvC/versions/hhxdBS3Y/witchery-0.5.43%2Bmc1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'LCO8KZvC'
+version = 'hhxdBS3Y'

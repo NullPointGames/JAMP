@@ -1,0 +1,12 @@
+filename = 'botanypotsadditions-1.1.0.jar'
+name = 'Botany Pots Additions'
+side = 'both'
+
+[download]
+hash = 'de56ad244592f554aac11eb1cbe9fbbb681d5d3e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 9179137
+project-id = 1596510

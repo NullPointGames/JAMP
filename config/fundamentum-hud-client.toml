@@ -1,0 +1,38 @@
+[itemHud]
+	#Show the item HUD: a few lines of text beside the hotbar for held items that have one (like the Engineer's Crossbow).
+	enabled = true
+	#Which part of the screen the HUD is placed against (HOTBAR_RIGHT: beside the hotbar).
+	#Allowed Values: HOTBAR_RIGHT, TOP_LEFT, TOP_CENTER, TOP_RIGHT, MIDDLE_LEFT, MIDDLE_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT, CENTER
+	anchor = "HOTBAR_RIGHT"
+	#Moves the HUD right (negative: left) from its anchor, in GUI pixels.
+	# Default: 0
+	# Range: -4000 ~ 4000
+	x = 0
+	#Moves the HUD down (negative: up) from its anchor, in GUI pixels.
+	# Default: 0
+	# Range: -4000 ~ 4000
+	y = 0
+	#Size of the HUD: 1 is the size of the game's own text.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	scale = 1.0
+	#Colour of text that doesn't set its own, as #RRGGBB.
+	textColor = "#FFFFFF"
+	#Opacity of the text: 0.1 faint, 1 solid.
+	# Default: 1.0
+	# Range: 0.1 ~ 1.0
+	textOpacity = 1.0
+	#Draw the text with the game's drop shadow.
+	shadow = true
+	#Draw a dark backdrop behind the HUD, as chat and subtitles have.
+	background = false
+	#How dark the backdrop is: 0 clear, 1 solid black.
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	backgroundOpacity = 0.35
+
+[refresh]
+	#The HUD, the stats and survival meters and the multiblock ghost redraw only when something changes. As a safety net they also recheck every this many seconds, in case a change was missed. 0 turns the timer off.
+	# Default: 5
+	# Range: 0 ~ 600
+	safetyRecheck = 5

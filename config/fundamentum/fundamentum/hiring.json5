@@ -1,0 +1,17 @@
+// fundamentum:hiring
+// Lines starting with // are defaults. Remove the // and change the value to set one.
+{
+  // ---- general ----
+  // bool, server, sent to players
+  // "enabled": true,
+
+  // int, 0 to 256, server, sent to players
+  // "max_hirelings_per_player": 8,
+
+  // bool, server, sent to players
+  // "hire_pvp": false,
+
+  // bool, server, sent to players
+  // "recall_unloaded": true,
+
+}

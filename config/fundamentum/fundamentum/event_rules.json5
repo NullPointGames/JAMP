@@ -1,0 +1,8 @@
+// fundamentum:event_rules
+// Lines starting with // are defaults. Remove the // and change the value to set one.
+{
+  // ---- general ----
+  // id list, server, sent to players
+  // "disabled_rules": [],
+
+}

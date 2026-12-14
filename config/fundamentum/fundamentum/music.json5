@@ -1,0 +1,25 @@
+// fundamentum:music
+// Lines starting with // are defaults. Remove the // and change the value to set one.
+{
+  // ---- general ----
+  // Play the music that mods pick for biomes, structures, bosses and fights.
+  // bool, client only
+  // "enabled": true,
+
+  // Volume of that music, on top of the game's music slider.
+  // double, 0 to 1, client only
+  // "volume": 1.0,
+
+  // Vanilla music stays quiet while a rule's music plays.
+  // bool, client only
+  // "stop_vanilla": true,
+
+  // How long (in ticks) after the last hit a player still counts as fighting.
+  // int, 20 to 2400, server, sent to players
+  // "combat_ticks": 200,
+
+  // Hostile mobs this close that target a player put them in a fight. 0 turns this off.
+  // int, 0 to 64, server, sent to players
+  // "combat_range": 16,
+
+}

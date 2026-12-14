@@ -1,0 +1,17 @@
+// fundamentum:provoke
+// Lines starting with // are defaults. Remove the // and change the value to set one.
+{
+  // ---- general ----
+  // Lets mods and datapacks make faction members near a player turn on that player. Off releases every provoked mob.
+  // bool, server, sent to players
+  // "enabled": true,
+
+  // Blocks around the player that a provoke reaches when the caller or data entry gives no radius.
+  // double, 1 to 64, server, sent to players
+  // "radius": 16.0,
+
+  // Seconds provoked mobs keep the target after the provoke stops, when the caller or data entry gives no linger.
+  // double, 0 to 300, server, sent to players
+  // "linger_seconds": 5.0,
+
+}

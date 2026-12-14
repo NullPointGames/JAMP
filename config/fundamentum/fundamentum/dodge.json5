@@ -1,0 +1,33 @@
+// fundamentum:dodge
+// Lines starting with // are defaults. Remove the // and change the value to set one.
+{
+  // ---- general ----
+  // Dodge charges every player has before gear and effects. 0 means only gear gives a dodge.
+  // int, 0 to 20, server, sent to players
+  // "base_charges": 0,
+
+  // The dodge style used when no worn item picks one.
+  // id, server, sent to players
+  // "default_style": "fundamentum:dash",
+
+  // Allows dodges in the air for styles that allow them.
+  // bool, server, sent to players
+  // "air_dodges": true,
+
+  // KEY uses the Dodge key, DOUBLE_TAP dodges on a double tap of a movement key, BOTH allows either.
+  // enum, one of KEY, DOUBLE_TAP, BOTH, client only
+  // "input": "BOTH",
+
+  // Lets a double tap of the forward key dodge. Off by default, since it clashes with sprinting.
+  // bool, client only
+  // "double_tap_forward": false,
+
+  // Ticks allowed between the two taps.
+  // int, 2 to 20, client only
+  // "double_tap_ticks": 7,
+
+  // Shows the dodge charge bars beside the hotbar.
+  // bool, client only
+  // "hud": true,
+
+}

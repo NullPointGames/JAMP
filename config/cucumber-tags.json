@@ -1,0 +1,12 @@
+{
+  "__comment": "Instructions: https://blakesmods.com/docs/cucumber/tags-config",
+  "c:silicon": "refinedstorage:silicon",
+  "c:gems/apatite": "forestry:apatite",
+  "c:dusts/saltpeter": "bloodmagic:saltpeter",
+  "c:gems/ruby": "null",
+  "c:dusts/niter": "null",
+  "c:gems/peridot": "null",
+  "c:gems/sapphire": "null",
+  "c:ingots/graphite": "bigreactors:graphite_ingot",
+  "c:rubbers": "null"
+}
