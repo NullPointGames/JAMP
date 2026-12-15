@@ -1466,7 +1466,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "360d775e339c02736a2c5dc9eca6071869878dbd889acae232a258646c632d16"
+hash = "b63fefdb90ad7c90479844e21acabcda67891e8b7d13c7f65b43a29dffb011aa"
 
 [[files]]
 file = "config/ironfurnaces-common.toml"
@@ -2010,7 +2010,7 @@ hash = "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "bb80af1e15178b60aa0e9cd1a56416063047f8d1fe4f2939c5ad854b70ff9c6b"
+hash = "6865c5e2729108ed1162e1c8cda717fe31a0685d59f93f3a27f20af49f964df4"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -3394,6 +3394,11 @@ metafile = true
 [[files]]
 file = "mods/extreme-reactors.pw.toml"
 hash = "35f3f281a573f4cb7073c178a58199ee0bcf781fea6558b237d4153d66874353"
+metafile = true
+
+[[files]]
+file = "mods/fairy-lights-fabric.pw.toml"
+hash = "e3396b8a50cd3df7905c73fbe7323aa4a561194ad820ba41586dcffbb2f6bc04"
 metafile = true
 
 [[files]]
