@@ -1,5 +1,8 @@
 # JAMP changelog
 
+## 1.0.5 (2026-12-14)
+- Settings changed for: carryon
+
 ## 1.0.4 (2026-12-14)
 - Added: Fast IP Ping
 - New default client settings (only for new players; you keep yours): config/appleskin-client.toml, config/iris.properties

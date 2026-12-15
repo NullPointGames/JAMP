@@ -216,7 +216,7 @@ hash = "eda93df8c30acf8d7e14f4f2baf583f77ec37fcc05d8acc85988ffd465d5038c"
 
 [[files]]
 file = "config/appleskin-client.toml"
-hash = "0a30defe42e677d32fe727cc87fe05c0d2f87428e547f0140986fe615eeb6f0f"
+hash = "7127a276c7305371397053cd8d0833e6825c828850626e4067b9fed1430ed217"
 preserve = true
 
 [[files]]
@@ -755,7 +755,7 @@ preserve = true
 
 [[files]]
 file = "config/carryon-common.toml"
-hash = "61413d3baf24cd7106e2be4c2f62b0ede74258051daf0ed2a157ad7b3a73d1aa"
+hash = "6de296f406a500d0f88294b51725bc333d271b76465dc0511b882875df95a6ff"
 
 [[files]]
 file = "config/ccl.cfg"
@@ -1532,7 +1532,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "ec451b2a45ebf013fcf331e8a83440aedfe6e23e74f3145b1a026607a88fe637"
+hash = "db0911ea709fac92050929a89fd3c0e0662d66b8a41ab026e930a45d89554ef7"
 preserve = true
 
 [[files]]
