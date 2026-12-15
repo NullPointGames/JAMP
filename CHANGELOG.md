@@ -1,5 +1,9 @@
 # JAMP changelog
 
+## 1.0.9 (2026-12-14)
+- Settings changed for: Veinminer
+- Note: Veinminer now works on clay and Mekanism salt blocks with a shovel.
+
 ## 1.0.8 (2026-12-14)
 - Settings changed for: thaumaturge, Veinminer
 - Note: Housekeeping: the pack no longer ships two files that Veinminer and Thaumaturge rebuild on their own. Nothing changes in game.

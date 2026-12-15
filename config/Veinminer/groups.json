@@ -1194,5 +1194,51 @@
             "separateGroupMining": null,
             "minEnchantLevel": null
         }
+    },
+    {
+        "name": "Clay",
+        "blocks": [
+            "minecraft:clay"
+        ],
+        "tools": [
+            "#minecraft:shovels"
+        ],
+        "override": {
+            "cooldown": null,
+            "mustSneak": null,
+            "delay": null,
+            "maxChain": null,
+            "needCorrectTool": null,
+            "searchRadius": null,
+            "permissionRestricted": null,
+            "decreaseDurability": null,
+            "hungerPerBlock": null,
+            "miningSpeedModifier": null,
+            "separateGroupMining": null,
+            "minEnchantLevel": null
+        }
+    },
+    {
+        "name": "Salt",
+        "blocks": [
+            "mekanism:block_salt"
+        ],
+        "tools": [
+            "#minecraft:shovels"
+        ],
+        "override": {
+            "cooldown": null,
+            "mustSneak": null,
+            "delay": null,
+            "maxChain": null,
+            "needCorrectTool": null,
+            "searchRadius": null,
+            "permissionRestricted": null,
+            "decreaseDurability": null,
+            "hungerPerBlock": null,
+            "miningSpeedModifier": null,
+            "separateGroupMining": null,
+            "minEnchantLevel": null
+        }
     }
 ]

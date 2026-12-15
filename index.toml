@@ -120,7 +120,7 @@ hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
 
 [[files]]
 file = "config/Veinminer/groups.json"
-hash = "d751550a07b3e8fafa8604ff885c32deee4cf8c38fe59dd4f29c6fa488c48e32"
+hash = "06c979f7237478073e06c32c83241e4bea48d65271c2b0c1ff6079fa64de7753"
 
 [[files]]
 file = "config/Veinminer/settings.json"
@@ -1528,7 +1528,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "de027b3d6c43ee46772cbf3bc93a09ed7772124a3b86e7fdf955ac5a3e6a6968"
+hash = "34adcbd2e77c7f58e9f4bae84acedeb40d0719445ecb8084ad554c76a2f99ef5"
 preserve = true
 
 [[files]]
