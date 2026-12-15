@@ -1,5 +1,8 @@
 # JAMP changelog
 
+## 1.0.6 (2026-12-14)
+- Settings changed for: carryon
+
 ## 1.0.5 (2026-12-14)
 - Settings changed for: carryon
 
