@@ -1,0 +1,23 @@
+// JAMP - recipe removals: if you can't obtain it, you can't craft it (admins can still /give it).
+//  - Applied Energistics 2: every recipe that makes an AE2 item, from any mod (meteorites are off).
+//  - Every recipe from another mod that needs AE2 parts (MASS terminals and buses, MineColonies
+//    Compatibility's Citizen Terminal, Ender IO ME conduits, Modern Industrialization ME wire, ...).
+//  - Mystical Agriculture's AE2 crops (Certus Quartz, Fluix, Sky Stone seeds and essence).
+//  - Any recipe that makes a creative-only item (Botania's creative pool and corporea spark, ...).
+// AE2 itself stays installed only because MASS requires it.
+
+ServerEvents.recipes(event => {
+  const creativeItem = /"(item|id|result)"\s*:\s*"[a-z0-9_.-]+:[a-z0-9_/.-]*creative/
+  const maAe2Crop = /mysticalagriculture:(certus_quartz|fluix|sky_stone)_(seeds|essence)/
+  const remove = []
+  event.forEachRecipe({}, r => {
+    const id = String(r.getId())
+    let json = ''
+    try { json = String(r.json) } catch (e) { json = '' }
+    if (id.indexOf('ae2:') == 0 || json.indexOf('"ae2:') >= 0 || maAe2Crop.test(json) || creativeItem.test(json)) {
+      remove.push(id)
+    }
+  })
+  remove.forEach(id => event.remove({ id: id }))
+  console.info('[JAMP] removed ' + remove.length + ' recipes (AE2 and its bridges, Mystical Agriculture AE2 crops, creative items)')
+})

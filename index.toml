@@ -124,7 +124,7 @@ hash = "d751550a07b3e8fafa8604ff885c32deee4cf8c38fe59dd4f29c6fa488c48e32"
 
 [[files]]
 file = "config/Veinminer/metrics-server.json"
-hash = "56b73158889c4cee6dbe28274f756fd09b7f5cef08391fae1be7fffe2df45708"
+hash = "d52c0c56cc40a2b54bcf97ceb70cc94db1b79f626a6862191219d540637bea3c"
 
 [[files]]
 file = "config/Veinminer/settings.json"
@@ -1303,7 +1303,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "850e66bce55b01d665278960497b9aef3feb1882ae95ac0329d4024387661237"
+hash = "7e16d5d32894fec459e33b45cecbfd746c64ceaa242ae6606f95210062b6ee03"
 preserve = true
 
 [[files]]
@@ -1532,7 +1532,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "db0911ea709fac92050929a89fd3c0e0662d66b8a41ab026e930a45d89554ef7"
+hash = "de027b3d6c43ee46772cbf3bc93a09ed7772124a3b86e7fdf955ac5a3e6a6968"
 preserve = true
 
 [[files]]
@@ -2207,7 +2207,7 @@ hash = "7c30170d185f3da305eedec8be3a49709d6382e4276562e84c75c1ecf657f043"
 
 [[files]]
 file = "config/thaumaturge/aspect_index.json"
-hash = "615a127f399f28ca6ca94a13749e05cb78514fe3734be51b168cf87dfd2d9021"
+hash = "320d87d086400f374f8694726f6947d0e9276bf1cf9aa1b66d1de0db87295a5c"
 
 [[files]]
 file = "config/thaumaturgicbrewing-common.toml"
@@ -3063,7 +3063,7 @@ hash = "90fe4212f55e288b3ec87f0dff1f99f25df3c82592b84574ccb339de0ba22fa2"
 
 [[files]]
 file = "kubejs/client_scripts/jamp_hide_items.js"
-hash = "6c06876ea58dc012c139470c5c0cc6e53fdbf4b08d5e8c883d5760d7db16977b"
+hash = "1567a34d2affa6846c352fe081b97a1c0433029687853781ff2cef4e415f3b3c"
 
 [[files]]
 file = "kubejs/client_scripts/main.js"
@@ -3093,6 +3093,10 @@ hash = "27ac6ad8cd3a82ad8ca01441f8153cee3cd2cb77dd18bb69cef5efee0b3289d1"
 [[files]]
 file = "kubejs/data/sophisticatedbackpacks/recipe/magnet_upgrade.json"
 hash = "49bb52a0fa5894c3f2f622e10b83719c27e69d49512d680f1f04b1012c65da0f"
+
+[[files]]
+file = "kubejs/server_scripts/jamp_remove_recipes.js"
+hash = "234aa04a9c7b0adb1a5eed7968e7f5ec2164579b5f835f451bcd3c5d4f33c346"
 
 [[files]]
 file = "kubejs/server_scripts/jamp_starting_tome.js"

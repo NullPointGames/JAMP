@@ -74,7 +74,8 @@
       "thaumaturgicconcilium:dissolved",
       "thaumaturgicconcilium:upcoming_hole",
       "minecraft:silverfish",
-      "quark:toretoise"
+      "quark:toretoise",
+      "quark:stoneling"
     ],
     "pressed": []
   }
