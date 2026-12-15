@@ -123,10 +123,6 @@ file = "config/Veinminer/groups.json"
 hash = "d751550a07b3e8fafa8604ff885c32deee4cf8c38fe59dd4f29c6fa488c48e32"
 
 [[files]]
-file = "config/Veinminer/metrics-server.json"
-hash = "d52c0c56cc40a2b54bcf97ceb70cc94db1b79f626a6862191219d540637bea3c"
-
-[[files]]
 file = "config/Veinminer/settings.json"
 hash = "b4114330a83f89da546992389701bf727cc5b90a4d6f94ed8a72709674fcc306"
 
@@ -2204,10 +2200,6 @@ hash = "d881a0b82114c23d993d2b34c35e46ec99b62faf67a15afded695c549337d1e3"
 [[files]]
 file = "config/thaumaturge-server.toml"
 hash = "7c30170d185f3da305eedec8be3a49709d6382e4276562e84c75c1ecf657f043"
-
-[[files]]
-file = "config/thaumaturge/aspect_index.json"
-hash = "320d87d086400f374f8694726f6947d0e9276bf1cf9aa1b66d1de0db87295a5c"
 
 [[files]]
 file = "config/thaumaturgicbrewing-common.toml"

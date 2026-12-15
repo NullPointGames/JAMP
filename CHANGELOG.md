@@ -1,5 +1,9 @@
 # JAMP changelog
 
+## 1.0.8 (2026-12-14)
+- Settings changed for: thaumaturge, Veinminer
+- Note: Housekeeping: the pack no longer ships two files that Veinminer and Thaumaturge rebuild on their own. Nothing changes in game.
+
 ## 1.0.7 (2026-12-14)
 - Settings changed for: KubeJS scripts, thaumaturge, Veinminer
 - Note: Took out AE2 and its recipes (meteorites are off, so it couldn't be gotten anyway), plus the creative-only items. Admins can still spawn them.
