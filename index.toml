@@ -3407,11 +3407,6 @@ hash = "a87e2527956c1399d4162bbb7a906091ebf1cd2f46084b68b9a2d642acb39c64"
 metafile = true
 
 [[files]]
-file = "mods/fast-ip-ping.pw.toml"
-hash = "dd54b90c7b02330f8e6ca13ed32ac6a03cc51380059e86456a46ca2b333b2d1e"
-metafile = true
-
-[[files]]
 file = "mods/fastsuite.pw.toml"
 hash = "657b776955a69b85518b51926cbe0f5f5485f644658421d4c6cb660ff2751238"
 metafile = true
