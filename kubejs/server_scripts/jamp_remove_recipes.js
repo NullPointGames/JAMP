@@ -21,3 +21,14 @@ ServerEvents.recipes(event => {
   remove.forEach(id => event.remove({ id: id }))
   console.info('[JAMP] removed ' + remove.length + ' recipes (AE2 and its bridges, Mystical Agriculture AE2 crops, creative items)')
 })
+
+// The same unobtainable items also come out of every item tag. Otherwise EMI still cycles them
+// through any recipe slot that takes a tag (AE2 silicon showing up wherever a recipe asks for silicon).
+ServerEvents.tags('item', event => {
+  event.removeAllTagsFrom('@ae2',
+    /^mysticalagriculture:(certus_quartz|fluix|sky_stone)_(seeds|essence)$/,
+    /^modern_industrialization:([a-z_]+_)?me_wire$/,
+    'mass:colony_terminal', 'mass:supercharged_export_bus', 'mass:supercharged_import_bus',
+    'mass:me_architects_cutter', 'minecolonies_compatibility:citizen_terminal')
+  console.info('[JAMP] removed AE2 and its bridge items from item tags')
+})

@@ -1,5 +1,9 @@
 # JAMP changelog
 
+## 1.0.11 (2026-12-15)
+- Settings changed for: KubeJS scripts, quark
+- Note: AE2 items no longer show up in recipe slots that take any matching item (like AE2 silicon in Refined Storage recipes). Removed Quark's chest Insert/Extract buttons since Inventory Profiles Next already has them.
+
 ## 1.0.10 (2026-12-15)
 - Updated: Controlify (Controller support) (controlify-3.0.1+lts+1.21.1-neoforge.jar)
 - Note: Server fix: Controlify (controller support) is now client-only so the server can start. Nothing changes for you.

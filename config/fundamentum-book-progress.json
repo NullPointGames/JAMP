@@ -78,5 +78,41 @@
       "quark:stoneling"
     ],
     "pressed": []
+  },
+  "mp:JAMP.kinetic.host": {
+    "seen": [
+      "minecraft:zombie",
+      "minecraft:sheep",
+      "minecraft:villager",
+      "forbidden_arcanus:lost_soul",
+      "witchery:coven_witch",
+      "minecraft:chicken",
+      "minecraft:pig",
+      "minecraft:item",
+      "minecraft:cow",
+      "minecraft:cod",
+      "minecraft:salmon",
+      "ars_nouveau:starbuncle",
+      "minecraft:skeleton",
+      "minecraft:bee",
+      "minecraft:creeper",
+      "minecraft:spider",
+      "evilcraft:vengeance_spirit",
+      "minecraft:experience_orb",
+      "thaumaturge:aspect_orb",
+      "minecraft:bat",
+      "thaumaturgicconcilium:crimson_archer",
+      "minecraft:cave_spider",
+      "hexerei:crow",
+      "thaumaturgicconcilium:thaumaturge",
+      "ars_nouveau:whirlisprig",
+      "minecraft:enderman",
+      "minecraft:player",
+      "thaumaturgicconcilium:vengeful_golem",
+      "minecraft:zombie_villager",
+      "minecraft:squid",
+      "thaumaturgicconcilium:crimson_high_priest"
+    ],
+    "pressed": []
   }
 }

@@ -20,7 +20,7 @@ hash = "aa9830dc149e6ff6fe6a68f5ee5f3143918cea6b9547bbb4175575cec52435bc"
 
 [[files]]
 file = "config/InventoryHUD/curios.json"
-hash = "2f174e655f424d096b1c7e601c8522027a5234d5596003cadde78039ffad6ff1"
+hash = "c60eff2630f18cd599f744fc5fbf5a9e736e255c9d4594f8cabbd74b8a2ea4c6"
 preserve = true
 
 [[files]]
@@ -1299,7 +1299,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "7e16d5d32894fec459e33b45cecbfd746c64ceaa242ae6606f95210062b6ee03"
+hash = "e5aaaf71ade9a6a0b5e428d4b1e39bc357f510f0857799e81cc3ebcc6e09ebd3"
 preserve = true
 
 [[files]]
@@ -1492,6 +1492,11 @@ hash = "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
 preserve = true
 
 [[files]]
+file = "config/inventoryprofilesnext/JAMP.kinetic.host/villager-trading-config-v2.json"
+hash = "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
+preserve = true
+
+[[files]]
 file = "config/inventoryprofilesnext/New World/prev-villager-trading-config-v2.json"
 hash = "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
 preserve = true
@@ -1518,7 +1523,12 @@ preserve = true
 
 [[files]]
 file = "config/inventoryprofilesnext/inventoryprofiles.json"
-hash = "163468c3c0a95f231e2e4cd24ab8ef78381d6772a5b51236721e24c99af1d315"
+hash = "f5ea356f0f7f66d2aa7895ba99e20d5dc4cceba01c9ad52cf043af0aa775a786"
+preserve = true
+
+[[files]]
+file = "config/inventoryprofilesnext/villager-trading-config-v2.json"
+hash = "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
 preserve = true
 
 [[files]]
@@ -1528,7 +1538,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "34adcbd2e77c7f58e9f4bae84acedeb40d0719445ecb8084ad554c76a2f99ef5"
+hash = "4b7a98388e838335528324b33edea295c4949df18191f8015bfa7c3a13819395"
 preserve = true
 
 [[files]]
@@ -1970,7 +1980,7 @@ hash = "5d6d2287ff2a02163989e9a1f44aafa35e8641a8421058a278fb4546f354e580"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "45f6442b6bbcfd98dc7ef293915e7fb5e47004f340b86ca6bb4690585797d060"
+hash = "40021453dbfe18da4c9d0db8289854f5d184a7daf82e0d5ae4170eb1d8f79633"
 
 [[files]]
 file = "config/refinedstorage-common.toml"
@@ -3088,7 +3098,7 @@ hash = "49bb52a0fa5894c3f2f622e10b83719c27e69d49512d680f1f04b1012c65da0f"
 
 [[files]]
 file = "kubejs/server_scripts/jamp_remove_recipes.js"
-hash = "234aa04a9c7b0adb1a5eed7968e7f5ec2164579b5f835f451bcd3c5d4f33c346"
+hash = "3abb4c10d4967f32234cc1245d41985ab5b8301ee656c76d0009e540d688c0bb"
 
 [[files]]
 file = "kubejs/server_scripts/jamp_starting_tome.js"
