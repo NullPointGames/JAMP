@@ -3333,7 +3333,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlify.pw.toml"
-hash = "dd6e425745bf96e2c2e2ae8506d9fef72e2ad8811822c3b2202e4ff33e084bbb"
+hash = "376abe80edfa474b612263abc134a01a1f87843aa64a2c49be4a72754f0a248a"
 metafile = true
 
 [[files]]

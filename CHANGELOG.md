@@ -1,5 +1,9 @@
 # JAMP changelog
 
+## 1.0.10 (2026-12-15)
+- Updated: Controlify (Controller support) (controlify-3.0.1+lts+1.21.1-neoforge.jar)
+- Note: Server fix: Controlify (controller support) is now client-only so the server can start. Nothing changes for you.
+
 ## 1.0.9 (2026-12-14)
 - Settings changed for: Veinminer
 - Note: Veinminer now works on clay and Mekanism salt blocks with a shovel.
