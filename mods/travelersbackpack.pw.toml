@@ -1,13 +1,13 @@
-filename = 'travelersbackpack-neoforge-1.21.1-10.1.42.jar'
+filename = 'travelersbackpack-neoforge-1.21.1-10.1.43.jar'
 name = "Traveler's Backpack"
 side = 'both'
 
 [download]
-hash = '85e36d5d41ce669b082739cc6607881b538a8ad4cbf30790ebd538464b6fa4ce00fb851c5612beb9a0d7ba2603c6822d3511c5f2b8489906015012c67bb454f3'
+hash = '2cb1571092a4a6700005a77b65b2fccaabf7f5b80979e25f6f41b9bdc4b06ef0249dbab255c9861ca22f3f9cc01ce1efacd6228dd79b8c7ddae58791d64be462'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/rlloIFEV/versions/5LyI0fiz/travelersbackpack-neoforge-1.21.1-10.1.42.jar'
+url = 'https://cdn.modrinth.com/data/rlloIFEV/versions/AhoYalvq/travelersbackpack-neoforge-1.21.1-10.1.43.jar'
 
 [update.modrinth]
 mod-id = 'rlloIFEV'
-version = '5LyI0fiz'
+version = 'AhoYalvq'

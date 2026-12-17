@@ -132,6 +132,8 @@
 	arcane_ammunition = true
 	#Second recipes for Thaumaturge items that take Create parts: the Complex Arcane Mechanism from a Precision Mechanism, the Arcane Bore with a Thaumium Drill.
 	create_part_alternatives = true
+	#A Spout pouring Vitium on netherrack to make crimson nylium and Alienis to make warped nylium, 100 mB a block, on a belt or depot and on netherrack placed in the world.
+	essentia_nylium = true
 
 #Behaviour.
 [behaviour]

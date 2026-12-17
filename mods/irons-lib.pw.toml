@@ -1,12 +1,12 @@
-filename = 'irons_lib-1.21.1-2.4.0.jar'
+filename = 'irons_lib-1.21.1-2.5.0.jar'
 name = "Iron's Lib"
 side = 'both'
 
 [download]
-hash = 'de1eda4fd210ac622ef8df8e3245366ca0da5491'
+hash = 'bff0d76b0b48ad39f55ffadd560e49f59fef644d'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 
 [update.curseforge]
-file-id = 9687938
+file-id = 10346678
 project-id = 1492763
