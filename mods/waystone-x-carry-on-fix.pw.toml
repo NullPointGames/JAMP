@@ -1,0 +1,12 @@
+filename = 'carryon-waystones-patch-neoforge-1.21.1-1.0.0.jar'
+name = 'Waystone x Carry On Fix'
+side = 'both'
+
+[download]
+hash = '2b8647bd8f1530bd28ae6db02ecd3051187095e2'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 9561356
+project-id = 1792403

@@ -1,0 +1,13 @@
+filename = 'industrialization_overdrive-1.15.3+1.21.1.jar'
+name = 'Industrialization Overdrive'
+side = 'both'
+
+[download]
+hash = '3e710a392c234372e2243ae121d55771b743b644b08fdcbccd24d3916c183a3eda438d6e75075aa8567b3bc4e5a0bbb7ba904ff0839b6137152f63865e39dc07'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/FjBGB4sU/versions/KJZUwMmh/industrialization_overdrive-1.15.3%2B1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'FjBGB4sU'
+version = 'KJZUwMmh'

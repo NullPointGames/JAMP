@@ -1,0 +1,13 @@
+filename = 'enderbotanypots-1.21.1-0.2.0.jar'
+name = 'Ender Botany Pots'
+side = 'both'
+
+[download]
+hash = '145742a9e022b533c1a0788587bfdbbe17d676707108767211802f1962e8f1cb7b51b3440b639670cfb95d593d6417bdd3959683800faa639cac0bd563a09626'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/6PDQbwAY/versions/KHdc4q9w/enderbotanypots-1.21.1-0.2.0.jar'
+
+[update.modrinth]
+mod-id = '6PDQbwAY'
+version = 'KHdc4q9w'

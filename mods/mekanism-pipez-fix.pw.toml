@@ -1,0 +1,13 @@
+filename = 'Mekanism Pipez Fix-1.21.1-1.0.1.jar'
+name = 'Mekanism Pipez Fix'
+side = 'both'
+
+[download]
+hash = '5c6b5583d5db7e430ceca308156396d641455c6426fc827aca91b92bd0f4da4cfd269e6410c633267ab7c8c7f5da948143e2ef89fc75211e96cfe7a2dbb315d9'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/TXcBL9V3/versions/6FdiWhlc/Mekanism Pipez Fix-1.21.1-1.0.1.jar'
+
+[update.modrinth]
+mod-id = 'TXcBL9V3'
+version = '6FdiWhlc'

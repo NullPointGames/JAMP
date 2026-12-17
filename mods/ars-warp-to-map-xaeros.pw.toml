@@ -1,0 +1,12 @@
+filename = 'arswarptomapx-1.0.1-neoforge-1.21.1.jar'
+name = "Ars Warp to Map: Xaero's Minimap & Ars Nouveau Addon"
+side = 'client'
+
+[download]
+hash = '4174b439ff0504022ff2b90e08badbaf41442b2b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 9609225
+project-id = 1747589

@@ -1,5 +1,10 @@
 # JAMP changelog
 
+## 1.0.12 (2026-12-17)
+- Added: Apotheosis x Iron's Spellbooks Compat, Ars Warp to Map: Xaero's Minimap & Ars Nouveau Addon, Astral Sorcery JEI Fix, BaguetteLib, Better Days, Cable Tiers, Compass to Map: Xaero's Minimap & Explorer's Compass & Nature's Compass Addon, Create: Re-Packager Fix, Draconic Evolution Fixes, EdivadLib, Ender Botany Pots, ExtraStorage, Fast Travel Waypoints, Gravestone x Curios API Compat, Industrialization Overdrive, Integrated Mekanism, Integrated Tunnels, Interdimensional Wireless Transmitter, Jade / Farmers Delight | Compatibility, MapHorizons | Distant Horizons on Xaero's Maps, MekaGenJei (Mekanism Generator addon), MekaJadeUpgrades (Mekanism addon), Mekanism Pipez Fix, Mekanism + Sophisticated Backpacks Compat | Chemical Tank, Minecolonies EMI Integration, More Backpack Upgrades Neoforge, Mystical Engineering, Redomesticate, Refined Delight, Refined Storage - Curios Integration, Refined Storage - EMI Integration, Refined Schematics, SilentGearJEI, Sophisticated Backpacks Integrated With Minecolonies, Sophisticated Backpacks / Jade | Compatibility, Twilight Lootr - Twilight Forest & Lootr Integration, Waystone x Carry On Fix, Xaero Train Map, XaeroPlus
+- Settings changed for: fast_travel_waypoints, xaero
+- Note: Add on mods to fix and enhance the pack
+
 ## 1.0.11 (2026-12-15)
 - Settings changed for: KubeJS scripts, quark
 - Note: AE2 items no longer show up in recipe slots that take any matching item (like AE2 silicon in Refined Storage recipes). Removed Quark's chest Insert/Extract buttons since Inventory Profiles Next already has them.

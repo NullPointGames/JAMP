@@ -1,0 +1,12 @@
+filename = 'jade-sophisticated-backpacks-1.21.1-neoforge-1.0.2.jar'
+name = 'Sophisticated Backpacks / Jade | Compatibility'
+side = 'both'
+
+[download]
+hash = '9215de639a384b2017e2ec40610ca59562bf1e44'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 8734110
+project-id = 1668275

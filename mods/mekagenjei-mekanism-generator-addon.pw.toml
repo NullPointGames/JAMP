@@ -1,0 +1,13 @@
+filename = 'mekagenjei-1.2.jar'
+name = 'MekaGenJei (Mekanism Generator addon)'
+side = 'client'
+
+[download]
+hash = '847665c1e62f1923c90d551350ef97f660c6ae6aa37c9b3c929149cd89c4abb68a7f77aa4d6e3fa98f008dd2e8bdc0d0542a22ee404be2bc1e3a8d64b1fabef4'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/cud5E6NM/versions/FrkQmY5h/mekagenjei-1.2.jar'
+
+[update.modrinth]
+mod-id = 'cud5E6NM'
+version = 'FrkQmY5h'

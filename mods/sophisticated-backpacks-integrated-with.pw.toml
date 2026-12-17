@@ -1,0 +1,12 @@
+filename = 'sophbp_minecolonies-1.1.1-2101.jar'
+name = 'Sophisticated Backpacks Integrated With Minecolonies'
+side = 'both'
+
+[download]
+hash = 'ee6a40962ea909257750ec7ac3a5e1d2f1b4ff08'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 10259441
+project-id = 1777715

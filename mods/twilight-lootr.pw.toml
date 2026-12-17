@@ -1,0 +1,12 @@
+filename = 'twilight_lootr-neoforge-1.21.1-0.0.0.1.jar'
+name = 'Twilight Lootr - Twilight Forest & Lootr Integration'
+side = 'both'
+
+[download]
+hash = 'dac1e0ca2bd9bf75ea8ef276c094599dd4ce7e9f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 8327180
+project-id = 1589409

@@ -1,0 +1,12 @@
+filename = 'maphorizons-neoforge-1.21.1-1.3.1.jar'
+name = "MapHorizons | Distant Horizons on Xaero's Maps"
+side = 'both'
+
+[download]
+hash = 'f9bcf2f1d201f026226f917e12531ea3262465c6'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 10333767
+project-id = 1761933

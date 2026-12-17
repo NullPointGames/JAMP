@@ -1,0 +1,12 @@
+filename = 'mekanismsophisticatedbackpacks-neoforge-1.21.1-1.0.1+mc1.21.1-neoforge.jar'
+name = 'Mekanism + Sophisticated Backpacks Compat | Chemical Tank'
+side = 'both'
+
+[download]
+hash = '20ee30f6f0617a1e26ae3ffbc803bc63475ae82d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 8810041
+project-id = 1682131

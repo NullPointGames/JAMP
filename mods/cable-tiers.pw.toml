@@ -1,0 +1,13 @@
+filename = 'cabletiers-neoforge-1.21.1-0.7.1.jar'
+name = 'Cable Tiers'
+side = 'both'
+
+[download]
+hash = '375c74a1e87b054624aec49a09ee3d4267da7e91abafa07158afef811a26e0ff77eb467e07663f6a088a3af5ffe42214526852f11acf0caba82a3e58af704d84'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/UsLNxQgK/versions/W6kRatKL/cabletiers-neoforge-1.21.1-0.7.1.jar'
+
+[update.modrinth]
+mod-id = 'UsLNxQgK'
+version = 'W6kRatKL'

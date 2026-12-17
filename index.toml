@@ -1238,6 +1238,10 @@ file = "config/farmersdelight-common.toml"
 hash = "0cc639f1ce8ab5e63f754ab41be3ab09398fd149de6d0b5edc476034e3ed8b06"
 
 [[files]]
+file = "config/fast_travel_waypoints-common.toml"
+hash = "32bfe9488d5ec26407cdf877c3595ae8cd281c9e95ee932e86e5764d032c6f29"
+
+[[files]]
 file = "config/fastbench.cfg"
 hash = "b9f2753df740086016ae47d0f9b69521b1233546fd564bf2797ed93fd5c60efb"
 
@@ -1538,7 +1542,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "4b7a98388e838335528324b33edea295c4949df18191f8015bfa7c3a13819395"
+hash = "4106b8130658ccbe3ea82d655817fe015eb2e37b7a02e1a5a41c0881d7e7a4c3"
 preserve = true
 
 [[files]]
@@ -2334,7 +2338,7 @@ hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
 
 [[files]]
 file = "config/xaero/minimap/profiles/default.cfg"
-hash = "ed4e3780509669e22bf2d68f3232a69ce424aaf04bb92a7f8344be27f9fd2cb4"
+hash = "84c4d2c8d2db951789f42df9f012c6aed2bc680f1e7afbe110fa5c8247af3d07"
 
 [[files]]
 file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
@@ -2346,7 +2350,7 @@ hash = "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6"
 
 [[files]]
 file = "config/xaero/minimap/server_profiles/default.cfg"
-hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+hash = "1f3aa406752777a1bfbb759638b9a440e4a53b9cc06fff65b7823e17fc9657a9"
 
 [[files]]
 file = "config/xaero/world-map/client.cfg"
@@ -2359,11 +2363,11 @@ hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
 
 [[files]]
 file = "config/xaero/world-map/profiles/default.cfg"
-hash = "404c262586bbc048f13a7ba642a2797a5da0c15be44500c9d98380c3f11e008d"
+hash = "371caba591e155021ae3ca5b501cfa095234244a9bb6c3423b214653e9b08243"
 
 [[files]]
 file = "config/xaero/world-map/server_profiles/default.cfg"
-hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+hash = "c08f5c5a1eef8a9df538e6241d78dfcc4f4a8e49396f411f1a96ebc580ceb323"
 
 [[files]]
 file = "config/xaerohud.txt"
@@ -3147,6 +3151,11 @@ hash = "ddf53ba02c588ddb2da9c9dbdcc48f7a2e057edf8e0be8d1e7f610c085b894a5"
 metafile = true
 
 [[files]]
+file = "mods/apotheosis-x-irons-spellbooks-compat.pw.toml"
+hash = "ff7c398b592af6722525f5ade53047a8521767874b1932734d2e7d6a1adfbc62"
+metafile = true
+
+[[files]]
 file = "mods/apotheosis.pw.toml"
 hash = "bdf7e7eb9607311f90e6ad6d504430dd4e633d1254527af8b21b8b941a0896e4"
 metafile = true
@@ -3202,6 +3211,16 @@ hash = "0efa075f663bb3411f674dc8c0e74020c7c2fe50e50c40fea794a7aa2ee1f9e4"
 metafile = true
 
 [[files]]
+file = "mods/ars-warp-to-map-xaeros.pw.toml"
+hash = "500e856381aad1284f904558545d700ece068434e6379aac3eac13ebc6bf14cc"
+metafile = true
+
+[[files]]
+file = "mods/as-jei-fix.pw.toml"
+hash = "9890c1ba50e422f4c0c1a496f2d7dbe26c9d43885830227d3ddba87e1c2b07b7"
+metafile = true
+
+[[files]]
 file = "mods/astral-sorcery.pw.toml"
 hash = "12f6c6672a7aef931bede9f20e8951297de0b88c9177b6ff4417991e3fa3f57c"
 metafile = true
@@ -3214,6 +3233,11 @@ metafile = true
 [[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "d217544ccbcb6ea9bd2d241324a4009554eb45b4d4a675999e069f3d3efd1418"
+metafile = true
+
+[[files]]
+file = "mods/baguettelib.pw.toml"
+hash = "d1162e58d2bb2b39cdad140eed3d7ee21bb757648d5e2695ee058fb9c51f863d"
 metafile = true
 
 [[files]]
@@ -3234,6 +3258,11 @@ metafile = true
 [[files]]
 file = "mods/better-compatibility-checker.pw.toml"
 hash = "85efa7438028df99897a1b1585b72df2af2adf71d08a325be138526c76344981"
+metafile = true
+
+[[files]]
+file = "mods/betterdays.pw.toml"
+hash = "e04fedcf92c6e64bcd47e735e1c7341b5f0335fea9b12bc0daafcab0e887b1d0"
 metafile = true
 
 [[files]]
@@ -3292,6 +3321,11 @@ hash = "4ffab3f572b15f8f022c92ab58385b7dde5da154483f14ce6ce3cc24d304bb21"
 metafile = true
 
 [[files]]
+file = "mods/cable-tiers.pw.toml"
+hash = "b107359f94246672777b018162777de1e7a0d2bdf217e0e6b4e68af472c9ab21"
+metafile = true
+
+[[files]]
 file = "mods/carry-on.pw.toml"
 hash = "a9fd8c4eae91c797d7ac44bac949ecf92b29f8f67a22adfe1490fb898c5d6787"
 metafile = true
@@ -3339,6 +3373,11 @@ metafile = true
 [[files]]
 file = "mods/compact-machines.pw.toml"
 hash = "3df815cc96a1ae3579f4c10dd217c6a1d2fe371674af28491115ae363073f10b"
+metafile = true
+
+[[files]]
+file = "mods/compass-to-map-xaeros.pw.toml"
+hash = "e8d973a0bfc2ee762cd8d026d0371ce1c62379dd46d79c695fb53d62f79dd446"
 metafile = true
 
 [[files]]
@@ -3394,6 +3433,11 @@ metafile = true
 [[files]]
 file = "mods/create-power-loader.pw.toml"
 hash = "1be4652c9c2bdd23136854ddb822c557f35eca232af2204c9880a36ebcca9253"
+metafile = true
+
+[[files]]
+file = "mods/create-re-packager-fix.pw.toml"
+hash = "c53e406e9624a36794cd34541ff068036655b9404c89a98666c453d82effbfe9"
 metafile = true
 
 [[files]]
@@ -3462,6 +3506,11 @@ hash = "0521b3805c05d0520379320fd32360ac63b3dc25bb065799ffa760e79b257c9a"
 metafile = true
 
 [[files]]
+file = "mods/draconic-evolution-fixes.pw.toml"
+hash = "f8eb9e82bdf01816b57158b1a4a5daa8f41a5603649040cfb820b025a95aacc7"
+metafile = true
+
+[[files]]
 file = "mods/draconic-evolution.pw.toml"
 hash = "ec48c315cabf91f35b1de12acfeef7655a55ab4b4688e386b95546ea17db5d7f"
 metafile = true
@@ -3469,6 +3518,11 @@ metafile = true
 [[files]]
 file = "mods/dungeons-and-taverns.pw.toml"
 hash = "b2e89229a748464880aee298ac25d089857f589aabd5c9b2750a8664657c168a"
+metafile = true
+
+[[files]]
+file = "mods/edivadlib.pw.toml"
+hash = "ba2497d535655f656207c85e5e04e87612a2b3214cca7fdf25d132bd3fb4bcb5"
 metafile = true
 
 [[files]]
@@ -3489,6 +3543,11 @@ metafile = true
 [[files]]
 file = "mods/enchantment-descriptions.pw.toml"
 hash = "c03988bea3a294aecaae182226c9c8ed0e7c47409f0dcb47de643004b3f09a2c"
+metafile = true
+
+[[files]]
+file = "mods/ender-botany-pots.pw.toml"
+hash = "27202004c24c182c1aa5b558d4ea194c25afd08e034f55c5d503f60952a112ae"
 metafile = true
 
 [[files]]
@@ -3532,6 +3591,11 @@ hash = "db88621a161997958c255693b8a8ac28f5c622f62b174ad2f53769e0facca674"
 metafile = true
 
 [[files]]
+file = "mods/extrastorage.pw.toml"
+hash = "0fc268bb4d1f6fd6eed34be5b6bf4150ea1be0dd1fc26139c7126d86a08c8dc2"
+metafile = true
+
+[[files]]
 file = "mods/extreme-reactors.pw.toml"
 hash = "35f3f281a573f4cb7073c178a58199ee0bcf781fea6558b237d4153d66874353"
 metafile = true
@@ -3549,6 +3613,11 @@ metafile = true
 [[files]]
 file = "mods/fast-ip-ping.pw.toml"
 hash = "dd54b90c7b02330f8e6ca13ed32ac6a03cc51380059e86456a46ca2b333b2d1e"
+metafile = true
+
+[[files]]
+file = "mods/fast-travel-waypoints.pw.toml"
+hash = "b9d525e3e237d5d19cfe770172c527ad9a87524f1d31cdbf71a667bf8c700e5f"
 metafile = true
 
 [[files]]
@@ -3642,6 +3711,11 @@ hash = "2e761a784c3a86fdcf4820c6ea9d547c125fbf43c6eaf535601da113dc349e20"
 metafile = true
 
 [[files]]
+file = "mods/gravestone-x-curios-api-compat.pw.toml"
+hash = "61d0e27ebc466e75934a9f68fc37c650449ba57546db58a89ede734c90ea2a6c"
+metafile = true
+
+[[files]]
 file = "mods/guideme.pw.toml"
 hash = "106bd58e1648889a1a2c7f61ecb33f94fe275e82849cbe3b11790f644ddbda74"
 metafile = true
@@ -3677,8 +3751,28 @@ hash = "5963c2ab7ef9f9118e4d2172da2311323fd2fe211df96db647baeba6e9f5e0e2"
 metafile = true
 
 [[files]]
+file = "mods/industrialization-overdrive.pw.toml"
+hash = "6ca635b6f7de3a2f32cf5c6d719ef0e18813a2f65dd0bda97971728bbf32be0b"
+metafile = true
+
+[[files]]
 file = "mods/integrated-dynamics.pw.toml"
 hash = "1c06b8737b375df783deafe609c6d8f34a02817492ffdee171a13e86080492ba"
+metafile = true
+
+[[files]]
+file = "mods/integrated-mekanism.pw.toml"
+hash = "45d1d6e02faffbb0453e23f14d6b559531376fa2b6e067101ac6e9d03a7f0d8d"
+metafile = true
+
+[[files]]
+file = "mods/integrated-tunnels.pw.toml"
+hash = "30b884cb940a6c41df62278e5eb10416032b5e8ae7393fb23e06b18efecded8b"
+metafile = true
+
+[[files]]
+file = "mods/interdimensional-wireless-transmitter.pw.toml"
+hash = "3fbd9f9374438c6a3ab8db0e058c2c57d7b924ed54893dfaaf95c6876f46d060"
 metafile = true
 
 [[files]]
@@ -3714,6 +3808,11 @@ metafile = true
 [[files]]
 file = "mods/jade-addons-forge.pw.toml"
 hash = "ddbc5459724012a3b013cfb48bb7f5a17ad9dfc8af9f4a331106f5711684c51d"
+metafile = true
+
+[[files]]
+file = "mods/jade-farmers-delight-compatibility.pw.toml"
+hash = "c6b7ed1519fc876b9ae373eca136109216041a89a0ec2c911a09bbf68781e7af"
 metafile = true
 
 [[files]]
@@ -3832,6 +3931,11 @@ hash = "21afe6eea931b3cdd085c4db53bb643c220d953ad46b3cf8aa7101bb96e3c7ed"
 metafile = true
 
 [[files]]
+file = "mods/maphorizons.pw.toml"
+hash = "7c54b33c9fe4d46657d1f69737c7600f8f9b1c08057d90aeb88756ae7aca0c59"
+metafile = true
+
+[[files]]
 file = "mods/mass-max-added-some-stuff.pw.toml"
 hash = "f4874006b736890575692e7d793961b1d45ed6eb06ce55fbd53af84a790be9e2"
 metafile = true
@@ -3842,8 +3946,28 @@ hash = "55286c739f157ce3dedf62ded83f415bcefd4e45ff2a12243b1c805e29153a9a"
 metafile = true
 
 [[files]]
+file = "mods/mekagenjei-mekanism-generator-addon.pw.toml"
+hash = "853c98a52051108084d938b2a4408e3b0e3750d2809de47a7724f3fefbc143ec"
+metafile = true
+
+[[files]]
+file = "mods/mekajadeupgrades-mekanism-addon.pw.toml"
+hash = "f493b6a7e129e07604260b2be2bac3db95f1208554d301daab1931abb5bad94c"
+metafile = true
+
+[[files]]
 file = "mods/mekanism-generators.pw.toml"
 hash = "e07e867b331bc0efa9fa43838a376676d060be379167d30ff526bd42b1ee0e60"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-pipez-fix.pw.toml"
+hash = "b4fcb10359075602395fab469753b47f95037c0637ffae421ae86adcebb340f1"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-sophisticated-backpacks-compat-chemical.pw.toml"
+hash = "8b3caa750da5914b3286ca3c1fd17b0c76a5273975f09d40f5808f4549bfcaa9"
 metafile = true
 
 [[files]]
@@ -3879,6 +4003,11 @@ metafile = true
 [[files]]
 file = "mods/minecolonies-compatibility.pw.toml"
 hash = "d0bb21ff23d6c0ff953525b1323ca6e15dfbd865946bd9595e72dfd1214fb2e7"
+metafile = true
+
+[[files]]
+file = "mods/minecolonies-emi-integration.pw.toml"
+hash = "543d4761733a12a674611af65d70205fe26f3af19c48f4aefa6ab39a4aeed194"
 metafile = true
 
 [[files]]
@@ -3932,6 +4061,11 @@ hash = "d011aa828e423d59947afe2b88dc530f3f18668100d657cf6e1f75dc5c4de544"
 metafile = true
 
 [[files]]
+file = "mods/more-backpack-upgrades-neoforge.pw.toml"
+hash = "119c528228c0151f8f4f0d5091a2fce3d83b5e79523a190705f4bbd5dd0a2d5f"
+metafile = true
+
+[[files]]
 file = "mods/moreculling.pw.toml"
 hash = "29b60f9707391738d537ea05b7ff461f84dd676d9d1e1b430e3b4906b52071b2"
 metafile = true
@@ -3969,6 +4103,11 @@ metafile = true
 [[files]]
 file = "mods/mystical-customization.pw.toml"
 hash = "76af0e9c81ed039d069a5802da100c1f28ca869c147b7901281c6a9b2788a3ce"
+metafile = true
+
+[[files]]
+file = "mods/mystical-engineering.pw.toml"
+hash = "26d33724e7cdbc4bd1ee214520f39a2a83a98bd12ba7c9ab94c420a37cdc926c"
 metafile = true
 
 [[files]]
@@ -4082,6 +4221,26 @@ hash = "ba6a90432034500d25162b5d206bf44ea55c08d98f18f9b270dcd710d12eeed6"
 metafile = true
 
 [[files]]
+file = "mods/redomesticate.pw.toml"
+hash = "9a0c357d3e6c0ac7e46814dc084374f70e8dc361cbb19b710a05e21995601798"
+metafile = true
+
+[[files]]
+file = "mods/refined-delight.pw.toml"
+hash = "85c240be75c0848ff691ba4a3765b4af5b49a0ac5c3adb10c66b9692dc73fc39"
+metafile = true
+
+[[files]]
+file = "mods/refined-storage-curios-integration.pw.toml"
+hash = "7b616af4e2cb160b5de5359aa332793e7be96c04ddf2bda22cf489feb41f4515"
+metafile = true
+
+[[files]]
+file = "mods/refined-storage-emi-integration.pw.toml"
+hash = "9ba55c9460668dccced3656005928d56933d76228ca8e213d040a744b2dcf81b"
+metafile = true
+
+[[files]]
 file = "mods/refined-storage-mekanism-integration.pw.toml"
 hash = "72c70e5752a810b7d71bf6efbf13fc8a0478621bd3f196d239282f3f2782319b"
 metafile = true
@@ -4099,6 +4258,11 @@ metafile = true
 [[files]]
 file = "mods/refined-types.pw.toml"
 hash = "d2619e69a540ecc51ef4fd60e1a60befaadd932a7b6f98f3ed891b4696a45b6c"
+metafile = true
+
+[[files]]
+file = "mods/refinedschematics.pw.toml"
+hash = "d8952c69badc658523be6e3bf61e70ef4b27c362b934087d0cded06744ee1167"
 metafile = true
 
 [[files]]
@@ -4167,6 +4331,11 @@ hash = "39f87fd4adcf741d7413a83a8f37641bb75ca0e6db9faa7e97fbd2257c5cb7e8"
 metafile = true
 
 [[files]]
+file = "mods/silentgearjei.pw.toml"
+hash = "1624cdfbbe6f399ef65a57bc26ffd41e2bda820a72641b3be5f23fa7547bb770"
+metafile = true
+
+[[files]]
 file = "mods/slice-and-dice.pw.toml"
 hash = "a502ba5847f49145e5a763e1f8ba0957392c47f8d5ac577ef2dd1c709237a47c"
 metafile = true
@@ -4189,6 +4358,16 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-backpacks-create-integration.pw.toml"
 hash = "8840b8315586d5f7583eac2f80a3646a95665eb393923381e415e4a44a641f9d"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks-integrated-with.pw.toml"
+hash = "eb9307ac44333da469a8ad9a9d634545f0910d8233a6d2b37d68032e7948648f"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks-jade-compatibility.pw.toml"
+hash = "f2bc7680ddc905211ec7cc8242d53cf78ffd254ba9eb9c522afda3a828385597"
 metafile = true
 
 [[files]]
@@ -4352,6 +4531,11 @@ hash = "9fd46d95d938d58af6b53c0bd5c4ccb6991be5297c0d1d9ff9a4fb47cd6d2d08"
 metafile = true
 
 [[files]]
+file = "mods/twilight-lootr.pw.toml"
+hash = "038470fb1c9e3b0ec546caefc12c3e2fec439185dd06bf2703f6e6845e530891"
+metafile = true
+
+[[files]]
 file = "mods/universal-grid.pw.toml"
 hash = "b7122323eee7892d4228ea27bd5d2036fd233e6c829bea20e20b3da095566679"
 metafile = true
@@ -4364,6 +4548,11 @@ metafile = true
 [[files]]
 file = "mods/veinminer.pw.toml"
 hash = "2a1b59d5c8e80b2cc3f58ea8c4013a98cc2a150adde48c020c0271f2cccb0b7e"
+metafile = true
+
+[[files]]
+file = "mods/waystone-x-carry-on-fix.pw.toml"
+hash = "9f2863604cdf98453779eb44cf9443f2e854c017fbd232b668412f1d90f06e86"
 metafile = true
 
 [[files]]
@@ -4384,6 +4573,16 @@ metafile = true
 [[files]]
 file = "mods/when-dungeons-arise.pw.toml"
 hash = "3eff2c34319dce04e6fca2cba7889a76194fd2d23a86039017d0242ba0c5c698"
+metafile = true
+
+[[files]]
+file = "mods/xaero-train-map.pw.toml"
+hash = "4927d9cfdca788502cc884e2d3acbac714eac3974b198cc775d9a43e49827b55"
+metafile = true
+
+[[files]]
+file = "mods/xaeroplus.pw.toml"
+hash = "d03eefa4865069eb8de12d5140a209fd2437df6f59447f21bb48f45c60d16da6"
 metafile = true
 
 [[files]]

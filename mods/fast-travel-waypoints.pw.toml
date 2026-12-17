@@ -1,0 +1,12 @@
+filename = 'Fast_Travel_Waypoints-NeoForge-1.21.1-v1.4.1.jar'
+name = 'Fast Travel Waypoints'
+side = 'both'
+
+[download]
+hash = '2696a5c71310ebe325ef6daae59f07a438de41cd'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 9343908
+project-id = 1492203

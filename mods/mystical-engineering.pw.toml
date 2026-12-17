@@ -1,0 +1,12 @@
+filename = 'mysticalengineering-21.1.1-1.0.1-neoforge.jar'
+name = 'Mystical Engineering'
+side = 'both'
+
+[download]
+hash = 'b66a0e6c5d250de9ad9f9251bed522913b570a34'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 6527355
+project-id = 1264771

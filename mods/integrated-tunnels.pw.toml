@@ -1,0 +1,13 @@
+filename = 'integratedtunnels-1.21.1-neoforge-1.13.2-877.jar'
+name = 'Integrated Tunnels'
+side = 'both'
+
+[download]
+hash = '2c71a2df3598968626450c03b3348df70b7b37b61a5993b5865ee2cf5295889b4475b79ba77d67cb7fc78bad810355afc31ae1048761bc43bc8406fd0e27e53b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Etqy1Omb/versions/FN6Bctcq/integratedtunnels-1.21.1-neoforge-1.13.2-877.jar'
+
+[update.modrinth]
+mod-id = 'Etqy1Omb'
+version = 'FN6Bctcq'

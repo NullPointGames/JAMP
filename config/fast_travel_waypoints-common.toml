@@ -1,0 +1,5 @@
+[fast_travel]
+	#If true, map-based fast travel uses Waystones' configured XP cost calculation, including distance scaling and dimensional costs, instead of level_cost and additional_level_cost_dimensional_travel. Default: false
+	use_waystones_xp_cost_scaling = true
+	#If true, players must be near any Waystone before they can start fast travel from the world map.
+	require_nearby_waystone_for_use = false

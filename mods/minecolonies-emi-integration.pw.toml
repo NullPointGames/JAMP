@@ -1,0 +1,12 @@
+filename = 'minecolonies-emi-integration-1.21.1-neoforge-1.0.0.jar'
+name = 'Minecolonies EMI Integration'
+side = 'client'
+
+[download]
+hash = '43bd78910f1e4ed4f42944c2cbab761948de6881'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 8220794
+project-id = 1420570

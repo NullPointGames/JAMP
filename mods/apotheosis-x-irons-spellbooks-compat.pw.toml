@@ -1,0 +1,12 @@
+filename = 'irons_apothic-2.2.9.jar'
+name = "Apotheosis x Iron's Spellbooks Compat"
+side = 'both'
+
+[download]
+hash = '83e33ba5b4af5c475fde71d1a701c626f70e765b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 10347842
+project-id = 1244863

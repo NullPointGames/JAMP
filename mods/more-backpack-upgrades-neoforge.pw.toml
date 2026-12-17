@@ -1,0 +1,13 @@
+filename = 'mobackup-1.1.0.jar'
+name = 'More Backpack Upgrades Neoforge'
+side = 'both'
+
+[download]
+hash = 'b89afd2e35a65ccb25b54e3105c6f83a5f68a1462cbc6adad2d43b0233d04d14e31a47d67b5a944f48279155a456208c65d44c439fc1c99de94196e7a0b71429'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/HclYpKH6/versions/XwPWh3Rf/mobackup-1.1.0.jar'
+
+[update.modrinth]
+mod-id = 'HclYpKH6'
+version = 'XwPWh3Rf'

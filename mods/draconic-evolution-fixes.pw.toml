@@ -1,0 +1,12 @@
+filename = 'draconicfixes-1.21.1-1.3.0.jar'
+name = 'Draconic Evolution Fixes'
+side = 'both'
+
+[download]
+hash = 'bfd5999559449af532d61ab3f418705fa7dfde84'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 10209922
+project-id = 1849136

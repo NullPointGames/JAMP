@@ -1,0 +1,13 @@
+filename = 'mekajadeupgrade-1.5-21.1.jar'
+name = 'MekaJadeUpgrades (Mekanism addon)'
+side = 'both'
+
+[download]
+hash = '562bc46547f5f188eae63e92697a9d195df508570c7a3c1372074299672b8b1df9d6916d74ae60670b1da2f2272ab3ecad6e26c53a138cd158ac664790ef8bdf'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/raKykFMP/versions/8lDrSZkP/mekajadeupgrade-1.5-21.1.jar'
+
+[update.modrinth]
+mod-id = 'raKykFMP'
+version = '8lDrSZkP'

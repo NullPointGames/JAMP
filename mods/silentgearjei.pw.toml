@@ -1,0 +1,13 @@
+filename = 'silentgearjei-1.1.9.jar'
+name = 'SilentGearJEI'
+side = 'client'
+
+[download]
+hash = 'ccc1999d8647e8f7c928cb4e97fb23801d7f4f34eef597ba6edd289b13a3a93564bc3207351ec17bd324c0d4181169d27c2fd1416d760af4285259780c2fbefb'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/yiUlraa8/versions/Rpbwbrk7/silentgearjei-1.1.9.jar'
+
+[update.modrinth]
+mod-id = 'yiUlraa8'
+version = 'Rpbwbrk7'
