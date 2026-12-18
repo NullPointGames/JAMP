@@ -51,7 +51,7 @@ autocraftingPreviewStyle = "LIST"
 	#Allowed Values: ASCENDING, DESCENDING
 	sortingDirection = "ASCENDING"
 	#Allowed Values: QUANTITY, NAME, ID, LAST_MODIFIED
-	sortingType = "QUANTITY"
+	sortingType = "NAME"
 	#Allowed Values: ALL, AUTOCRAFTABLE, NON_AUTOCRAFTABLE
 	viewType = "ALL"
 

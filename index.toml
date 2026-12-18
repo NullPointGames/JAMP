@@ -20,7 +20,7 @@ hash = "aa9830dc149e6ff6fe6a68f5ee5f3143918cea6b9547bbb4175575cec52435bc"
 
 [[files]]
 file = "config/InventoryHUD/curios.json"
-hash = "c60eff2630f18cd599f744fc5fbf5a9e736e255c9d4594f8cabbd74b8a2ea4c6"
+hash = "97c67270cbb3dbe05aa4dc35f170539e2bc7cd8e2b4d5ea0c4d7d04bed58fea9"
 preserve = true
 
 [[files]]
@@ -183,7 +183,7 @@ hash = "b017dcbbba88a2c36ec5a73a3792a93d1ff6080245aab513cea62fa5143d3aaf"
 
 [[files]]
 file = "config/ambientsounds-client.json"
-hash = "7eb3f470b588f874504645baf1ffe8087e44f98f245cd1a7c6c748d8db64c6fe"
+hash = "88907b4c4da891cf5d1701303c1859b25ee74384bd3a0a4b232e9586df69b915"
 preserve = true
 
 [[files]]
@@ -1159,7 +1159,7 @@ hash = "8a44f65bb1d0d1b7a7b6e012b8f329756db98dd4e2f882f3d7620cbd188c5c13"
 
 [[files]]
 file = "config/emi.css"
-hash = "6b4debb62dd8e3099637c07bd03228d10b87aaed732a0d9ad1fb85b924c03988"
+hash = "38c8fafa9f64169ea74be0e01982f8ba702e18b359919919bb99e8b90eb933fc"
 preserve = true
 
 [[files]]
@@ -1333,7 +1333,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "e5aaaf71ade9a6a0b5e428d4b1e39bc357f510f0857799e81cc3ebcc6e09ebd3"
+hash = "48f6c9d556da016d9bd914c76d9fd708fda181b17434ec0455cd360a48ac0419"
 preserve = true
 
 [[files]]
@@ -1667,7 +1667,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "3ca439a0c8ace2026dcde3137c1bcb0a8829e8f646200bc976c20dbc3ae9b47b"
+hash = "b95b0ca2b64afe32ffbcfd21b7dc8babdc807e5063dc25f77321bb2abe43e3a8"
 preserve = true
 
 [[files]]
@@ -1907,6 +1907,10 @@ file = "config/mysticalcustomization/configure-types.json"
 hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
+file = "config/naturalist-server.toml"
+hash = "1189eb87f5b8bafb5a1748eb02b2a6a8d7e07064a02f15b3e1d80899c3f20a3f"
+
+[[files]]
 file = "config/naturescompass-client.toml"
 hash = "a5d664ed8aeecd77bd09611cba93d5f8e3194da8140666d3e97a0c4973dd0981"
 preserve = true
@@ -2051,7 +2055,7 @@ hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
 
 [[files]]
 file = "config/refinedstorage-common.toml"
-hash = "3ce9ae9bc14104e1c7ba2d7fb88b9724cba0977aefb066a505f292de21e90225"
+hash = "3a2f6235111fe902cf6c2c6061b65c81cc912158941df42bff952e559698cb0b"
 
 [[files]]
 file = "config/refinedstorage_mekanism_integration-common.toml"
@@ -3173,6 +3177,10 @@ file = "kubejs/data/sophisticatedbackpacks/recipe/magnet_upgrade.json"
 hash = "49bb52a0fa5894c3f2f622e10b83719c27e69d49512d680f1f04b1012c65da0f"
 
 [[files]]
+file = "kubejs/server_scripts/jamp_matc_crystals.js"
+hash = "a4f2974b1368348897adf286b54026319c7a3377ec5a48d61585dcb311070392"
+
+[[files]]
 file = "kubejs/server_scripts/jamp_remove_recipes.js"
 hash = "3abb4c10d4967f32234cc1245d41985ab5b8301ee656c76d0009e540d688c0bb"
 
@@ -4180,6 +4188,11 @@ metafile = true
 [[files]]
 file = "mods/mystical-engineering.pw.toml"
 hash = "26d33724e7cdbc4bd1ee214520f39a2a83a98bd12ba7c9ab94c420a37cdc926c"
+metafile = true
+
+[[files]]
+file = "mods/naturalist.pw.toml"
+hash = "010e40a0b722e25fc58b59b6e9eb40e1e3091e42e6f8ba51fd216a2820649583"
 metafile = true
 
 [[files]]

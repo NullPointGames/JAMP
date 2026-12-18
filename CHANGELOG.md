@@ -1,5 +1,10 @@
 # JAMP changelog
 
+## 1.0.14 (2026-12-18)
+- Added: Naturalist
+- Settings changed for: KubeJS scripts, naturalist, refinedstorage
+- Note: add more critters
+
 ## 1.0.13 (2026-12-17)
 - Removed: SilentGearJEI
 - Updated: AmbientSounds (AmbientSounds_NEOFORGE_v6.4.0_mc1.21.1.jar), Blood Magic (bloodmagic-3.4.0-46-alpha.jar), Botania Revived (Botania-Revived-1.21.1-3.0.7-NeoForge.jar), Cloth Config v15 API (cloth-config-15.0.166-neoforge.jar), Create: Thaumaturgy (create_thaumaturgy-1.21.1-0.21.0.jar), CreativeCore (CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar), Cyclops Core (cyclopscore-1.21.1-neoforge-1.30.4-1307.jar), Ender IO (enderio-8.2.15-beta.jar), IntegratedDynamics (integrateddynamics-1.21.1-neoforge-1.39.3-2537.jar), Iron's Lib (irons_lib-1.21.1-2.5.0.jar), MezzConfig (mezz_config-1.21.1-neoforge-0.7.4-standalone.jar), MineColonies (minecolonies-1.1.1446-1.21.1-snapshot.jar), Moonlight Lib (moonlight-1.21.1-3.9.6-neoforge.jar), Rechiseled (rechiseled-1.3.0-neoforge-mc1.21.jar), Silent Gear (silent-gear-1.21.1-neoforge-4.2.7.jar), SuperMartijn642's Core Lib (supermartijn642corelib-1.1.28.1-neoforge-mc1.21.jar), Supplementaries (supplementaries-1.21.1-4.1.7-neoforge.jar), Trash Cans (trashcans-1.1.3-neoforge-mc1.21.jar), Traveler's Backpack (travelersbackpack-neoforge-1.21.1-10.1.43.jar)

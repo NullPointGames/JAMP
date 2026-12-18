@@ -1,0 +1,6 @@
+[disable_mobs]
+
+	[disable_mobs.aquatic_mobs]
+		#Turned off for JAMP: their multi-part bodies leak memory on servers and slow them down over time.
+		great_white_shark_removed = true
+		whale_removed = true
