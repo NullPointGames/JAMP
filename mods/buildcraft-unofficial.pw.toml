@@ -1,0 +1,13 @@
+filename = 'BuildCraftRedux-2026.5.1+mc1.21.1.jar'
+name = 'BuildCraft Redux'
+side = 'both'
+
+[download]
+hash = '81ac082aaff7088a5dd31ac7c7cdc319a23c9895cd47dc81f4e5c135bcc74f55bd95b08e28e4899c17f0cd02129c7c9290e1ac50868a4d948d98d8fcafb0aa92'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/cg00eho3/versions/hQO6YkM6/BuildCraftRedux-2026.5.1%2Bmc1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'cg00eho3'
+version = 'hQO6YkM6'

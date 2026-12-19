@@ -3177,6 +3177,10 @@ file = "kubejs/data/sophisticatedbackpacks/recipe/magnet_upgrade.json"
 hash = "49bb52a0fa5894c3f2f622e10b83719c27e69d49512d680f1f04b1012c65da0f"
 
 [[files]]
+file = "kubejs/server_scripts/jamp_buildcraft_oil.js"
+hash = "b9537cded6a0e12875aecb5ea1ac5edcc86e88c6c491bc2b2612648759c9897c"
+
+[[files]]
 file = "kubejs/server_scripts/jamp_matc_crystals.js"
 hash = "a4f2974b1368348897adf286b54026319c7a3377ec5a48d61585dcb311070392"
 
@@ -3398,6 +3402,16 @@ metafile = true
 [[files]]
 file = "mods/brandons-core.pw.toml"
 hash = "4ffab3f572b15f8f022c92ab58385b7dde5da154483f14ce6ce3cc24d304bb21"
+metafile = true
+
+[[files]]
+file = "mods/buildcraft-unofficial.pw.toml"
+hash = "1a976d932af530b0ffd5299111196d4d19faad9232c0004daeb7107ee93630ae"
+metafile = true
+
+[[files]]
+file = "mods/cable-facades.pw.toml"
+hash = "c8a30e841c03d9345c46d979d6d8ef64b0ea9fdb9adf5a396c89aee6814cd947"
 metafile = true
 
 [[files]]
@@ -3683,6 +3697,11 @@ metafile = true
 [[files]]
 file = "mods/fairy-lights-fabric.pw.toml"
 hash = "e3396b8a50cd3df7905c73fbe7323aa4a561194ad820ba41586dcffbb2f6bc04"
+metafile = true
+
+[[files]]
+file = "mods/fancytabsections.pw.toml"
+hash = "116c43b44c3fe5f511adebd1e9ec676465a83e3ec5cb7b2c54a3dd3aee3149b4"
 metafile = true
 
 [[files]]
@@ -3986,6 +4005,11 @@ hash = "9e7bf23ccc639f2734fe4aab79e1c2f2a88848f96cc65a31cc39dbb6580ec1fa"
 metafile = true
 
 [[files]]
+file = "mods/libtooltips.pw.toml"
+hash = "bbc1b4b09e100db606f29b3dc24d50e5db29b931365ac57841cb0c5d207620df"
+metafile = true
+
+[[files]]
 file = "mods/lighty.pw.toml"
 hash = "f2de0c2fd7921fa857506baadef481ef6de67cdb6e84062bf2592266b323f686"
 metafile = true
@@ -4098,6 +4122,11 @@ metafile = true
 [[files]]
 file = "mods/minecolonies.pw.toml"
 hash = "7f5019055cc8221fbdf66ae2d3f6ab910988100de375395cc9f13cbfb733941a"
+metafile = true
+
+[[files]]
+file = "mods/mining-gadgets.pw.toml"
+hash = "4d48e860b5d9b8bc9cce987828c779119cc96055fed1b490c910e087867f9a5b"
 metafile = true
 
 [[files]]
@@ -4361,6 +4390,11 @@ hash = "04204eaef0112f03b469a27639b6f28cd86cd8acd9746e7985df5ec2e8d80af9"
 metafile = true
 
 [[files]]
+file = "mods/respawning-animals.pw.toml"
+hash = "2dff41534dfe80db437c274e1700e55881609b7b49b9bfedf24952c22669725e"
+metafile = true
+
+[[files]]
 file = "mods/rftools-base.pw.toml"
 hash = "daf3acb0137146b61a7fbded5795813a25c9a7aa824aad8deb810e101d405bfb"
 metafile = true
@@ -4414,6 +4448,10 @@ metafile = true
 file = "mods/silent-lib.pw.toml"
 hash = "39f87fd4adcf741d7413a83a8f37641bb75ca0e6db9faa7e97fbd2257c5cb7e8"
 metafile = true
+
+[[files]]
+file = "mods/silentgear-brokengearfix-neoforge-1.21.1-1.0.0.jar"
+hash = "0db775bb2d8004abb86bdd1424c463649c699f5c26d81d59fa85d60f319333b4"
 
 [[files]]
 file = "mods/slice-and-dice.pw.toml"
@@ -4478,6 +4516,16 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "258d9f9636392b31238af771dfc27276213647f2f2c9895ec406da909dcddaa6"
+metafile = true
+
+[[files]]
+file = "mods/starcatcher.pw.toml"
+hash = "cf9c35c5eb07d96f07147f607012dd94005180801694cd9aad3dc478d199593e"
+metafile = true
+
+[[files]]
+file = "mods/starcatchers-delight.pw.toml"
+hash = "e544c4db98bcaed5ab21e9d702ee94a3168de8addf166f31cc631bf58a8a5e92"
 metafile = true
 
 [[files]]
@@ -4643,6 +4691,11 @@ metafile = true
 [[files]]
 file = "mods/waystones.pw.toml"
 hash = "1d65f2ee05157037e5989ed29471e3e6918d2b0d96bdbe515c41727fa23062fd"
+metafile = true
+
+[[files]]
+file = "mods/wds-selling-bin.pw.toml"
+hash = "8d663e76d06b02ee9d938f803d964adde8551ee4529d4d54c4b57c0acb47ddb2"
 metafile = true
 
 [[files]]

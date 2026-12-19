@@ -1,5 +1,10 @@
 # JAMP changelog
 
+## 1.0.15 (2026-12-18)
+- Added: BuildCraft Redux, Cable Facades, Fancy Tab Sections, LibTooltips, Mining Gadgets, Respawning Animals, Starcatcher, Starcatcher's Delight - Let's Do: Kaleidoscope edition, wd's Selling Bin
+- Settings changed for: KubeJS scripts, mods
+- Note: New: Silent Gear - Broken Gear Fix. Broken Silent Gear now really is broken: its enchants and bonuses switch off until you repair it (repair enchants still work).
+
 ## 1.0.14 (2026-12-18)
 - Added: Naturalist
 - Settings changed for: KubeJS scripts, naturalist, refinedstorage
