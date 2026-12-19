@@ -169,7 +169,17 @@
       "minecraft:witch",
       "lootr:lootr_minecart",
       "quark:forgotten",
-      "minecraft:item_frame"
+      "minecraft:item_frame",
+      "naturalist:butterfly",
+      "minecraft:wandering_trader",
+      "minecraft:trader_llama",
+      "naturalist:anglerfish",
+      "naturalist:blobfish",
+      "naturalist:jellyfish",
+      "naturalist:ray",
+      "thaumaturge:cultist_ranger_captain",
+      "thaumaturge:golem_orb",
+      "thaumaturgicconcilium:ethereal_shackles"
     ],
     "pressed": []
   }

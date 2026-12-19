@@ -1,5 +1,11 @@
 # JAMP changelog
 
+## 1.0.16 (2026-12-18)
+- Settings changed for: buildcraftunofficial, cable_facades, mininggadgets, mods, naturalist, openpartiesandclaims
+- Note: Fixed: Thaumaturgic Infusion's Radiance (Lux) blocks glow again. They clashed with Cable Facades, which made them give no light.
+New: Refined Thaumaturge. Refined Storage can now store Thaumaturge essentia (essentia disks and storage blocks, importers, exporters, external storage). Jars connect from the top, so put the importer/exporter/external storage on top of the jar.
+Changed: Open Parties and Claims forceload limit raised from 10 to 100 chunks per player (claims stay at 500 per player).
+
 ## 1.0.15 (2026-12-18)
 - Added: BuildCraft Redux, Cable Facades, Fancy Tab Sections, LibTooltips, Mining Gadgets, Respawning Animals, Starcatcher, Starcatcher's Delight - Let's Do: Kaleidoscope edition, wd's Selling Bin
 - Settings changed for: KubeJS scripts, mods

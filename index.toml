@@ -754,6 +754,19 @@ hash = "12f7829b4f2a7073226189b5d090797ec5c1a6a35ce5767fd22e4afe62cbc646"
 preserve = true
 
 [[files]]
+file = "config/buildcraftunofficial-client.toml"
+hash = "9322ae55ab7ba18a491a965e208e475fb2cddf0938f8c476851fd623703dd3c4"
+preserve = true
+
+[[files]]
+file = "config/buildcraftunofficial-common.toml"
+hash = "8defb33ff7f23e130873c1573815477b069d381102eb4e477a6bf5136fb3b901"
+
+[[files]]
+file = "config/cable_facades-common.toml"
+hash = "bd77c76879bfd3b99f7b35d98c3b2e538edda29908ef4875e1ed5defd6c747ce"
+
+[[files]]
 file = "config/cabletiers-common.toml"
 hash = "e9c55dcfd3739be481e9d36d6ade1fbdad5d892b6757713859d8a4a7ddff877f"
 
@@ -1250,6 +1263,11 @@ file = "config/extremereactors/common.toml"
 hash = "c297887326615f03d6d4560c0a1c74f626b48b1888e51f20209db9bcb0418e57"
 
 [[files]]
+file = "config/fancytabsections-client.toml"
+hash = "ea131dd5dfb9b2853dec9332f6bae7c3d5550cc89989996ac19a6c016b751423"
+preserve = true
+
+[[files]]
 file = "config/farmersdelight-client.toml"
 hash = "a8cdc0376674d522d92d977cac5800d00c6f70ea62ea83dea59595fb232b8e3e"
 preserve = true
@@ -1333,7 +1351,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "48f6c9d556da016d9bd914c76d9fd708fda181b17434ec0455cd360a48ac0419"
+hash = "e89fdf09475038a1d2336e704a0ec4f4cf6220ebd0b0997f1feaf64233db9f47"
 preserve = true
 
 [[files]]
@@ -1592,7 +1610,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "d111b8020038b3e02c4efd1d89ab28eb645abae477fbdf5894d3aea2a0cfbeb7"
+hash = "1fcef323a04be7ad1547df59dac05ceec32c005141ef28124a4848a002ffdfd8"
 preserve = true
 
 [[files]]
@@ -1667,7 +1685,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "b95b0ca2b64afe32ffbcfd21b7dc8babdc807e5063dc25f77321bb2abe43e3a8"
+hash = "5a8096314a2f7f58f6339d2067cac3183b817826b905f826e11c79b404f43aef"
 preserve = true
 
 [[files]]
@@ -1720,6 +1738,11 @@ hash = "e9d2d5caac82118c45b2b3cd915318d35999bc3580d96931ccba2a73518e85d7"
 [[files]]
 file = "config/leavesbegone-server.toml"
 hash = "24ff0a6e8d2d18678868edbb77056c1818dc0a02990e626f0d91c6d683c5b632"
+
+[[files]]
+file = "config/libtooltips-client.toml"
+hash = "1cc4a0e9783ea3b039b1298b087da7cdbe41af425eb1f2efa99ba61850c279bc"
+preserve = true
 
 [[files]]
 file = "config/lighty/base.config"
@@ -1822,6 +1845,10 @@ file = "config/minecolonies_tweaks-server.toml"
 hash = "4dcab9b0851b921fa1998e73d31607268ab36c7453aaee570ed6c75b17644c29"
 
 [[files]]
+file = "config/mininggadgets-common.toml"
+hash = "c2fcb65c7504d2ecdd44721bca9b58860bff4cefb95f34a6aa388cc939739037"
+
+[[files]]
 file = "config/mob_grinding_utils-server.toml"
 hash = "a189a7fea65b50f1a7d63e74561d2440f920a0ade48ae2d4b35ffb13c4e477fd"
 
@@ -1907,8 +1934,13 @@ file = "config/mysticalcustomization/configure-types.json"
 hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
+file = "config/naturalist-client.toml"
+hash = "3d626a28c780c6ff977a43d195335c066d48f4c1e4052a51c6339f86e5975791"
+preserve = true
+
+[[files]]
 file = "config/naturalist-server.toml"
-hash = "1189eb87f5b8bafb5a1748eb02b2a6a8d7e07064a02f15b3e1d80899c3f20a3f"
+hash = "fbce4b8add024e0bd2236ea8aedd9d17af685e4f7203f9530f2c389eb4532b15"
 
 [[files]]
 file = "config/naturescompass-client.toml"
@@ -1947,7 +1979,7 @@ hash = "698caa85370cc13d2a6d636ec9ce9b5ed2dc8d813c8b89162ceda4136f66931e"
 
 [[files]]
 file = "config/openpartiesandclaims-server.toml"
-hash = "a989316aca5e3023a7f8e4b7308313ad5944da10514df49bf950ffa38c5da38b"
+hash = "5a32ba08ab3ab79195fb30f8189463c6ce2420eb90b9e5778c79a9ba3aef883f"
 
 [[files]]
 file = "config/oritech-client.toml"
@@ -2109,6 +2141,11 @@ file = "config/rftoolsutility-server.toml"
 hash = "a2a8c1f83dc176112a11112b32d740db3151f5617b9930cf66c2619e65fca643"
 
 [[files]]
+file = "config/selling_bin-client.toml"
+hash = "4d2801b160336628f4d487e91f3ffc5e3b625c394ff7ee302dcfd5c5bf6391fa"
+preserve = true
+
+[[files]]
 file = "config/sfm-client-program-editor.toml"
 hash = "833e77df6264c4536117e22e212252470f11234e5f681452fb758de0c123635c"
 
@@ -2206,7 +2243,7 @@ preserve = true
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "49b52aefd581b8e824df7591d84902c63e775475f501e447919f0976aa16ff51"
+hash = "3e9084e6e29c79fa70be0ccac20d26fadd4de9f05e86c604e8a088e5fed6922a"
 preserve = true
 
 [[files]]
@@ -2225,6 +2262,11 @@ hash = "d7514c0ddb6ae8611a281527bf04ca6cbcea1fa21758534fdcd08ed0f51c19c0"
 [[files]]
 file = "config/spark/tmp/about.txt"
 hash = "d7514c0ddb6ae8611a281527bf04ca6cbcea1fa21758534fdcd08ed0f51c19c0"
+
+[[files]]
+file = "config/starcatcher-client.toml"
+hash = "c1eefec64efaa55113c1384774502869b2ecc588ec9a98c28db82f4f1183b8cf"
+preserve = true
 
 [[files]]
 file = "config/storagedrawers-client.toml"
@@ -2285,6 +2327,11 @@ hash = "7c30170d185f3da305eedec8be3a49709d6382e4276562e84c75c1ecf657f043"
 [[files]]
 file = "config/thaumaturgicbrewing-common.toml"
 hash = "9cd8ba46537a051913b8dfcdc14e25f6613675e40b7867ade743b904bc72037b"
+
+[[files]]
+file = "config/tinymultiblocklib-client.toml"
+hash = "44dd5679b3a9f72255877a2203b27722ae61044024b4d05cc14245174514c9d9"
+preserve = true
 
 [[files]]
 file = "config/tinyredstone-server.toml"
@@ -3920,6 +3967,10 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
+file = "mods/jampcompat-1.0.0.jar"
+hash = "29e19cecd4580e0397a8e850070983416f27cad5e6dda006a975bc43194f34f6"
+
+[[files]]
 file = "mods/jei-multiblocks.pw.toml"
 hash = "642588bfa0f399961a5a7d676848fc70a4f4bf84f0212148515da215ef12de35"
 metafile = true
@@ -4378,6 +4429,10 @@ metafile = true
 file = "mods/refinedschematics.pw.toml"
 hash = "d8952c69badc658523be6e3bf61e70ef4b27c362b934087d0cded06744ee1167"
 metafile = true
+
+[[files]]
+file = "mods/refinedthaumaturge-neoforge-1.21.1-1.0.0.jar"
+hash = "cbf4ada8745db238cb34e805c22b39e8fa73562c78b16b302975a99e41ee37f2"
 
 [[files]]
 file = "mods/refurbished-furniture.pw.toml"
