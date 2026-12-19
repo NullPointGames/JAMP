@@ -1,5 +1,9 @@
 # JAMP changelog
 
+## 1.0.17 (2026-12-19)
+- Settings changed for: mods, refinedthaumaturge
+- Note: New: the Productive Metalworks foundry can melt metal armor, tools and weapons (iron, gold, copper, bronze, steel, netherite and more) back into molten metal. Fully repaired gear gives back all its metal (gold leggings = 7 ingots); worn gear gives back less, based on how much durability is left.
+
 ## 1.0.16 (2026-12-18)
 - Settings changed for: buildcraftunofficial, cable_facades, mininggadgets, mods, naturalist, openpartiesandclaims
 - Note: Fixed: Thaumaturgic Infusion's Radiance (Lux) blocks glow again. They clashed with Cable Facades, which made them give no light.

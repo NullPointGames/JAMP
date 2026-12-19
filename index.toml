@@ -1351,7 +1351,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "e89fdf09475038a1d2336e704a0ec4f4cf6220ebd0b0997f1feaf64233db9f47"
+hash = "6929e072daae721c8c1a8cb8c119f3979c5dcba7c610783cd0287e34c7997251"
 preserve = true
 
 [[files]]
@@ -1610,7 +1610,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "1fcef323a04be7ad1547df59dac05ceec32c005141ef28124a4848a002ffdfd8"
+hash = "cdafeb187a8ce1803a894be42ce7cfda4a42ea37025db6067900f4e55241beb1"
 preserve = true
 
 [[files]]
@@ -2096,6 +2096,10 @@ hash = "e1fa773ce8fd6b85292d27eaab0ab367c756c9eb3c9497c0d4355e785a0a7b97"
 [[files]]
 file = "config/refinedstorage_quartz_arsenal-common.toml"
 hash = "9412d8b493038780af9c965dacea68ffd103ecfb5925e0cfad00ba4ee28841b1"
+
+[[files]]
+file = "config/refinedthaumaturge-common.toml"
+hash = "3312d651ab1786ea1492938e23e131074731cff7685f73a085d4c42b227aaa9d"
 
 [[files]]
 file = "config/refinedtypes-common.toml"
@@ -3967,8 +3971,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.0.0.jar"
-hash = "29e19cecd4580e0397a8e850070983416f27cad5e6dda006a975bc43194f34f6"
+file = "mods/jampcompat-1.1.0.jar"
+hash = "dbb0de4ce33c1df5593328639211771072c552d8524d3607db1a1a8b74e8e5fd"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"
