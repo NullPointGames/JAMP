@@ -1351,7 +1351,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "6929e072daae721c8c1a8cb8c119f3979c5dcba7c610783cd0287e34c7997251"
+hash = "132eb98c8027123f7409bb546508164c30662949c6c19657da394c5953365c84"
 preserve = true
 
 [[files]]
@@ -1610,7 +1610,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "0e314b642a149cc279c4d3e188fc2368a37a75e98fcc1fe8061b8c2d1f2c3836"
+hash = "d59121ededf814de35720ae35efd14462d440260f2129f6062d626abdb5e8b65"
 preserve = true
 
 [[files]]
@@ -3971,8 +3971,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.1.1.jar"
-hash = "7b72bbf74f1472a5cedba355481ae9b2d37e8fa19e9b0167597f97bb09c5106d"
+file = "mods/jampcompat-1.2.0.jar"
+hash = "96094cecac4dd67a39472c1b89954c99cb9f22a18c48f91647974036d29dd5f3"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"
@@ -4393,6 +4393,10 @@ metafile = true
 file = "mods/redomesticate.pw.toml"
 hash = "9a0c357d3e6c0ac7e46814dc084374f70e8dc361cbb19b710a05e21995601798"
 metafile = true
+
+[[files]]
+file = "mods/redonestorage-1.21.1-6.0.0-neoforge.jar"
+hash = "1ce9a220685bedfed55bc41df94d2663dff910ce29d28261f6c7270b512772c2"
 
 [[files]]
 file = "mods/refined-delight.pw.toml"

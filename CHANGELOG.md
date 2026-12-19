@@ -1,5 +1,9 @@
 # JAMP changelog
 
+## 1.0.19 (2026-12-19)
+- Settings changed for: mods
+- Note: Added ReDone Storage: a big multiblock autocrafter for Refined Storage (a box of Crafting Frames and Heat Conductors with Crafting CPUs and Crafting Storage inside, 78 patterns per storage block). It only runs crafting-table, stonecutter and smithing patterns, so it now refuses processing patterns; keep those in normal Autocrafters facing machines.
+
 ## 1.0.18 (2026-12-19)
 - Settings changed for: mods
 - Note: Fixed: worn gear melted in the foundry now gives back whole nuggets, so it no longer leaves tiny uncastable bits of metal (like 4 mB) in the foundry.

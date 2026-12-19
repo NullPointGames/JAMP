@@ -180,7 +180,11 @@
       "thaumaturge:cultist_ranger_captain",
       "thaumaturge:golem_orb",
       "thaumaturgicconcilium:ethereal_shackles",
-      "naturalist:firefly"
+      "naturalist:firefly",
+      "minecraft:glow_item_frame",
+      "minecraft:armor_stand",
+      "minecraft:firework_rocket",
+      "minecraft:cat"
     ],
     "pressed": []
   }
