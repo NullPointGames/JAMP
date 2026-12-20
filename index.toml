@@ -204,7 +204,7 @@ hash = "beb347f2cadf928d30e52c61e34936e4fd9e81f821a70a1f7416cd0b0e1d784a"
 
 [[files]]
 file = "config/apotheosis/name_generation.cfg"
-hash = "ae01657685e950f85048ab86531804ed5c83fc10826aeeb7b942fd06344d012a"
+hash = "d8c226420b8048de18579fce3cbe9bf4ea3a3e6ff935b182a7b2d0a8571af928"
 
 [[files]]
 file = "config/apothic_spawners.cfg"
@@ -785,7 +785,7 @@ hash = "7ea96c71ef15522cdcaec7bafdc73fc7cfaa2d6398342d8f447b94906f14e97d"
 
 [[files]]
 file = "config/chunkloaders-common.toml"
-hash = "32d00ef84a71f82450eb463bdb0c7f977d6fadda7acd631023cfd3479c90439b"
+hash = "c953d30195bdd694e650be916fe46d81e6a66eeba9bec3a093374f31d21b553e"
 
 [[files]]
 file = "config/chunky/config.json"
@@ -1328,6 +1328,10 @@ file = "config/forestry-server.toml"
 hash = "e42d3efdf1ea7df9ae717c0b556369d2070a0d283d16b19e6219733397a01772"
 
 [[files]]
+file = "config/forsakenmagic-common.toml"
+hash = "e3c155e5c31254cd36a8a2ec140d7ba49b1de0567a214580ae0be2ff17b4af61"
+
+[[files]]
 file = "config/framedblocks-client.toml"
 hash = "e44f042e65fb198f6681fddcd30cf29b2a567ff61b77a7518eb28a5345b8d6ab"
 preserve = true
@@ -1610,7 +1614,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "59bad2e09237c595459ce09164504c0464efc7f701895a6c9c2b1216926115c9"
+hash = "fc7e9882f75d8d36a319df172c1f13ce42ab016f9f997cf07c8423682dd189a4"
 preserve = true
 
 [[files]]
@@ -2224,7 +2228,7 @@ preserve = true
 
 [[files]]
 file = "config/sophisticatedcore-common.toml"
-hash = "a52d019062cdc15d15658542749d936ff29aa459e881d99a50f93687f95d8e3f"
+hash = "ddfd2b40a174d798f0236c3c8931957c70c35549ec3a4485be0bd7d97caa22dd"
 
 [[files]]
 file = "config/sophisticatedstorage-client.toml"
@@ -2334,7 +2338,15 @@ hash = "7c30170d185f3da305eedec8be3a49709d6382e4276562e84c75c1ecf657f043"
 
 [[files]]
 file = "config/thaumaturgicbrewing-common.toml"
-hash = "9cd8ba46537a051913b8dfcdc14e25f6613675e40b7867ade743b904bc72037b"
+hash = "9e0be93f4584f022e23bba0e625ab46c40452468cd92c854007cf806a54b170f"
+
+[[files]]
+file = "config/thaumaturgicconcilium-common.toml"
+hash = "1c7d87c2658b60760917841a941252b25187a7cf2066b99db4bc605cded50102"
+
+[[files]]
+file = "config/thaumaturgictinkerer-common.toml"
+hash = "87536c4b15495fb352112b89d73222ae8245d67d963e3684c6d2f864f96717c9"
 
 [[files]]
 file = "config/tinymultiblocklib-client.toml"
@@ -3979,8 +3991,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.4.0.jar"
-hash = "67d9d43c30510d61da6e2af6b706dac5699c60b8835c4e62bb744a61a4753811"
+file = "mods/jampcompat-1.4.1.jar"
+hash = "d1f0c7ddc9b15c9aaa0ea7261ca17c57653cbd8dd1cfcb335feb4d3d59d5bf57"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"

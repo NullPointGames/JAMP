@@ -1,5 +1,9 @@
 # JAMP changelog
 
+## 1.0.24 (2026-12-20)
+- Settings changed for: apotheosis, chunkloaders, forsakenmagic, mods, sophisticatedcore, thaumaturgicbrewing and 2 more
+- Note: JAMP Compat 1.4.1: Refined Storage autocrafting reuses one bucket across a whole job, even when several parts of the job each need one filled (36 Starter Reactors works with 1 bucket now).
+
 ## 1.0.23 (2026-12-20)
 - Updated: MineColonies (minecolonies-1.1.1448-1.21.1.jar)
 - Settings changed for: KubeJS scripts
