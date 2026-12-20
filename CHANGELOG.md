@@ -1,5 +1,10 @@
 # JAMP changelog
 
+## 1.0.23 (2026-12-20)
+- Updated: MineColonies (minecolonies-1.1.1448-1.21.1.jar)
+- Settings changed for: KubeJS scripts
+- Note: Thaumaturgic Concilium 0.13 fix: Forsaken Magic 0.20 removed the Witchwood Wand Rod, so the Thaumaturge trade table can't name it. The pack skips that one trade. Your game and the server load again.
+
 ## 1.0.22 (2026-12-20)
 - Updated: MineColonies (minecolonies-1.1.1446-1.21.1-snapshot.jar)
 

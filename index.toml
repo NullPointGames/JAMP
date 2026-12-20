@@ -3232,6 +3232,10 @@ file = "kubejs/data/sophisticatedbackpacks/recipe/magnet_upgrade.json"
 hash = "49bb52a0fa5894c3f2f622e10b83719c27e69d49512d680f1f04b1012c65da0f"
 
 [[files]]
+file = "kubejs/data/thaumaturgicconcilium/thaumaturgicconcilium/thaumaturge_trade/thaumaturge.json"
+hash = "b11498df97489254d1929c4dbb5e28a4d82741d86dc84ae6f1d497fa40857cf0"
+
+[[files]]
 file = "kubejs/server_scripts/jamp_buildcraft_oil.js"
 hash = "b9537cded6a0e12875aecb5ea1ac5edcc86e88c6c491bc2b2612648759c9897c"
 
@@ -4180,7 +4184,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecolonies.pw.toml"
-hash = "7f5019055cc8221fbdf66ae2d3f6ab910988100de375395cc9f13cbfb733941a"
+hash = "4b79884efa4de2f4f5097cb4c3b4673bc95873ed84fdf1263aab73354d3f8efc"
 metafile = true
 
 [[files]]
