@@ -1,0 +1,12 @@
+filename = 'redonestorage-1.21.1-6.0.0-neoforge.jar'
+name = 'ReDone Storage'
+side = 'both'
+
+[download]
+hash = '58f90857227ee087dffdae0f3e11f597668a464a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 8501954
+project-id = 1621652

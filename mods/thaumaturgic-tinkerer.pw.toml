@@ -1,12 +1,12 @@
-filename = 'thaumaturgictinkerer-1.21.1-1.2.0.1.jar'
+filename = 'thaumaturgictinkerer-1.21.1-1.7.0.jar'
 name = 'Thaumaturgic Tinkerer'
 side = 'both'
 
 [download]
-hash = '936803e75001b4a5afffb24b9bd51b98db6802ad'
+hash = '4ba950b26be1a1bc69829a10ae7e00bb5e1aeef1'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 
 [update.curseforge]
-file-id = 10214440
+file-id = 10342454
 project-id = 1802868

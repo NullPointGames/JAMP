@@ -1,0 +1,39 @@
+[multiblock_crafter]
+	#FE/t used by each frame block.
+	# Default: 0
+	# Range: 0 ~ 10000
+	frame_energy_usage = 0
+	#FE/t used by each heat-exchanger block.
+	# Default: 0
+	# Range: 0 ~ 10000
+	heat_energy_usage = 0
+	#FE/t used by each crafting CPU block.
+	# Default: 5
+	# Range: 0 ~ 10000
+	cpu_energy_usage = 5
+	#FE/t used by each pattern-storage block.
+	# Default: 10
+	# Range: 0 ~ 10000
+	storage_energy_usage = 10
+	#Minimum outside dimension on each axis.
+	# Default: 3
+	# Range: 3 ~ 32
+	minimum_dimension = 3
+	#Maximum outside dimension on each axis.
+	# Default: 16
+	# Range: 3 ~ 64
+	maximum_dimension = 16
+
+[advanced_wireless_transmitter]
+	#Base wireless range in blocks.
+	# Default: 1000
+	# Range: 1 ~ 1000000
+	base_range = 1000
+	#Range added by each Refined Storage range upgrade.
+	# Default: 1000
+	# Range: 0 ~ 1000000
+	range_per_upgrade = 1000
+	#Base FE/t usage.
+	# Default: 100
+	# Range: 0 ~ 1000000
+	energy_usage = 100

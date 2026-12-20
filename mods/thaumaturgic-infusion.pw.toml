@@ -1,12 +1,12 @@
-filename = 'thaumaturgicinfusion-1.21.1-0.8.6.jar'
+filename = 'thaumaturgicinfusion-1.21.1-0.8.6.1.jar'
 name = 'Thaumaturgic Infusion'
 side = 'both'
 
 [download]
-hash = '491d73596c5cad287f612e68406b8d923f0a718b'
+hash = '63a06dfa87ce8046020e35f07d20f99cfe2bc285'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 
 [update.curseforge]
-file-id = 9966973
+file-id = 10428560
 project-id = 1798279

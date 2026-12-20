@@ -1,5 +1,11 @@
 # JAMP changelog
 
+## 1.0.20 (2026-12-20)
+- Added: ReDone Storage
+- Updated: AlmostUnified (almostunified-neoforge-1.21.1-1.5.0.jar), AmbientSounds (AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar), BaguetteLib (baguettelib-1.21.1-NeoForge-2.0.9.jar), Botania Revived (Botania-Revived-1.21.1-3.0.8-NeoForge.jar), Chunk Loaders (chunkloaders-1.3.0-neoforge-mc1.21.jar), Forsaken Magic (forsakenmagic-1.21.1-0.20.0.jar), Fusion (fusion-1.3.18-neoforge-mc1.21.1.jar), Iron's Spells 'n Spellbooks (irons_spellbooks-1.21.1-3.16.5.jar), Lootr (lootr-neoforge-1.21.1-1.11.38.128.jar), MezzConfig (mezz_config-1.21.1-neoforge-0.7.6-standalone.jar), MineColonies (minecolonies-1.1.1451-1.21.1-snapshot.jar), Modonomicon (modonomicon-1.21.1-neoforge-1.123.4.jar), Sophisticated Core (sophisticatedcore-1.21.1-1.5.51.2541.jar), Sophisticated Storage (sophisticatedstorage-1.21.1-1.6.30.2280.jar), Structurize (structurize-1.0.840-1.21.1.jar), SuperMartijn642's Core Lib (supermartijn642corelib-1.1.29.1-neoforge-mc1.21.jar), Thaumaturgic Brewing (thaumaturgicbrewing-1.21.1-0.2.2.1.jar), Thaumaturgic Concilium (thaumaturgicconcilium-1.21.1-0.13.0.jar), Thaumaturgic Infusion (thaumaturgicinfusion-1.21.1-0.8.6.1.jar), Thaumaturgic Tinkerer (thaumaturgictinkerer-1.21.1-1.7.0.jar)
+- Settings changed for: mods, redonestorage, xaero
+- Note: JAMP Compat 1.4.0: Refined Storage autocrafting now understands crafting tools and containers. Infusion crystals, the IE hammer, blueprints and the like come back and have their uses counted, and the preview tells you if you're short. Buckets get refilled and reused: bucket + Fire Essence -> lava bucket -> Dielectric Paste only needs one bucket. The foundry now melts diamond, emerald, lapis, quartz, amethyst and obsidian gear, and netherite gear gives its diamonds back. Cast diamonds with a Gem Cast (any gem on a Casting Table + 360 mB molten steel).
+
 ## 1.0.19 (2026-12-19)
 - Settings changed for: mods
 - Note: Added ReDone Storage: a big multiblock autocrafter for Refined Storage (a box of Crafting Frames and Heat Conductors with Crafting CPUs and Crafting Storage inside, 78 patterns per storage block). It only runs crafting-table, stonecutter and smithing patterns, so it now refuses processing patterns; keep those in normal Autocrafters facing machines.

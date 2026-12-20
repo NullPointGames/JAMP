@@ -1,12 +1,12 @@
-filename = 'thaumaturgicbrewing-1.21.1-0.2.2.jar'
+filename = 'thaumaturgicbrewing-1.21.1-0.2.2.1.jar'
 name = 'Thaumaturgic Brewing'
 side = 'both'
 
 [download]
-hash = '0f1857d669fedf3cd499bbe5a62d318c22b3295c'
+hash = 'a1ddcaa2f3d63ee3a9162efd13a13caf6e8d64be'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 
 [update.curseforge]
-file-id = 9969020
+file-id = 10434933
 project-id = 1798272
