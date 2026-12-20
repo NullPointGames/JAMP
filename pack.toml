@@ -1,12 +1,12 @@
 name = "JAMP"
 author = "NullPoint"
-version = "1.0.21"
+version = "1.0.22"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "16ad1dc3c6240e650d6f35674a5047aeac769331a907b95aecb1927387011f5c"
+hash = "005100f7ad547fa79f9f1f3bcda37306b4f4cbfdd0bbfcc53553b8d8b1dee7a3"
 
 [versions]
 minecraft = "1.21.1"

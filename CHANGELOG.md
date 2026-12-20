@@ -1,5 +1,8 @@
 # JAMP changelog
 
+## 1.0.22 (2026-12-20)
+- Updated: MineColonies (minecolonies-1.1.1446-1.21.1-snapshot.jar)
+
 ## 1.0.21 (2026-12-20)
 - Updated: MineColonies (minecolonies-1.1.1448-1.21.1.jar)
 - Note: Minecolonies roll back
