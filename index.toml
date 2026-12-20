@@ -1619,7 +1619,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "be64cac8234ca3fa209524d2b9e3f49c36460eb7ed183032037bc3389acbf6b4"
+hash = "ea3412b25edbc463e589db9efc907479a5af762dd4f805fe0a47b90872960f9d"
 preserve = true
 
 [[files]]
@@ -3217,7 +3217,7 @@ hash = "90fe4212f55e288b3ec87f0dff1f99f25df3c82592b84574ccb339de0ba22fa2"
 
 [[files]]
 file = "kubejs/client_scripts/jamp_hide_items.js"
-hash = "1567a34d2affa6846c352fe081b97a1c0433029687853781ff2cef4e415f3b3c"
+hash = "773d22949d078c5a506347cdb45fb4efd2bb89b9e7dd15ed0143fe9a578575ee"
 
 [[files]]
 file = "kubejs/client_scripts/main.js"
@@ -3996,8 +3996,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.6.0.jar"
-hash = "255ec8742fdeb586fd84212b22858c34052858fafdfa668d3453d3a662aad5b3"
+file = "mods/jampcompat-1.6.1.jar"
+hash = "6baa81515edb6e8ccab218a07f24d2e30e5a231e496fc3367379355ff426c2e1"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"

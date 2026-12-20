@@ -1,5 +1,9 @@
 # JAMP changelog
 
+## 1.0.26 (2026-12-20)
+- Settings changed for: KubeJS scripts, mods
+- Note: JAMP Compat 1.6.1: the recipe picker button now also shows in the Refined Storage Pattern Grid (crafting mode). The arrow count on the HUD includes arrows in your Supplementaries quiver. Blood Magic and Domum Ornamentum items that showed no icon (in EMI, menus and your hand) show up again, and the empty Modonomicon entry is gone from EMI.
+
 ## 1.0.25 (2026-12-20)
 - Settings changed for: mods
 - Note: JAMP Compat 1.6.0: Mystical Agriculture farmland now gives its bonus (20% second seed and second essence) to crops of its own tier AND every lower tier, not just its exact tier. Also: Polymorph's recipe picker button (pick between recipes with the same ingredients, like Wooden Gear vs Timber Frame) now works in Refined Storage grids and patterns, Cyclic, Immersive Engineering, EvilCraft, Draconic Evolution, Occultism, Curios, Ars Nouveau and Thaumaturge crafting grids. Enchantment descriptions (the gray line under each enchantment) show again.

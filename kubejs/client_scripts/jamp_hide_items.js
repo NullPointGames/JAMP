@@ -3,6 +3,8 @@
 RecipeViewerEvents.removeEntries('item', event => {
   // Blood Magic's old Patchouli guide. It's a broken leftover; the working guide is the Modopedia one.
   event.remove(stack => stack.id == 'patchouli:guide_book' && stack.getComponentString().includes('bloodmagic:guide'))
+  // The bare Modonomicon item with no book in it ("No book found for this item"). The real guidebooks stay.
+  event.remove(stack => stack.id == 'modonomicon:modonomicon' && !String(stack.getComponentString()).includes('modonomicon:book_id'))
 })
 
 RecipeViewerEvents.addEntries('item', event => {
