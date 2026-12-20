@@ -1,5 +1,9 @@
 # JAMP changelog
 
+## 1.0.21 (2026-12-20)
+- Updated: MineColonies (minecolonies-1.1.1448-1.21.1.jar)
+- Note: Minecolonies roll back
+
 ## 1.0.20 (2026-12-20)
 - Added: ReDone Storage
 - Updated: AlmostUnified (almostunified-neoforge-1.21.1-1.5.0.jar), AmbientSounds (AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar), BaguetteLib (baguettelib-1.21.1-NeoForge-2.0.9.jar), Botania Revived (Botania-Revived-1.21.1-3.0.8-NeoForge.jar), Chunk Loaders (chunkloaders-1.3.0-neoforge-mc1.21.jar), Forsaken Magic (forsakenmagic-1.21.1-0.20.0.jar), Fusion (fusion-1.3.18-neoforge-mc1.21.1.jar), Iron's Spells 'n Spellbooks (irons_spellbooks-1.21.1-3.16.5.jar), Lootr (lootr-neoforge-1.21.1-1.11.38.128.jar), MezzConfig (mezz_config-1.21.1-neoforge-0.7.6-standalone.jar), MineColonies (minecolonies-1.1.1451-1.21.1-snapshot.jar), Modonomicon (modonomicon-1.21.1-neoforge-1.123.4.jar), Sophisticated Core (sophisticatedcore-1.21.1-1.5.51.2541.jar), Sophisticated Storage (sophisticatedstorage-1.21.1-1.6.30.2280.jar), Structurize (structurize-1.0.840-1.21.1.jar), SuperMartijn642's Core Lib (supermartijn642corelib-1.1.29.1-neoforge-mc1.21.jar), Thaumaturgic Brewing (thaumaturgicbrewing-1.21.1-0.2.2.1.jar), Thaumaturgic Concilium (thaumaturgicconcilium-1.21.1-0.13.0.jar), Thaumaturgic Infusion (thaumaturgicinfusion-1.21.1-0.8.6.1.jar), Thaumaturgic Tinkerer (thaumaturgictinkerer-1.21.1-1.7.0.jar)
