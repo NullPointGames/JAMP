@@ -1355,7 +1355,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "a2c050defc8501823bcf4b1e7e088f1c82131cec73e04535b0bc777810567eeb"
+hash = "8f61aac41ac4a9a39b3caa3ce8cb237e452d5054d931f415cad7e417f66a4bc9"
 preserve = true
 
 [[files]]
@@ -1568,6 +1568,11 @@ hash = "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
 preserve = true
 
 [[files]]
+file = "config/inventoryprofilesnext/JAMP.kinetic.host/lockSlots.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+preserve = true
+
+[[files]]
 file = "config/inventoryprofilesnext/JAMP.kinetic.host/villager-trading-config-v2.json"
 hash = "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
 preserve = true
@@ -1614,7 +1619,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "fc7e9882f75d8d36a319df172c1f13ce42ab016f9f997cf07c8423682dd189a4"
+hash = "be64cac8234ca3fa209524d2b9e3f49c36460eb7ed183032037bc3389acbf6b4"
 preserve = true
 
 [[files]]
@@ -3991,8 +3996,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.4.1.jar"
-hash = "d1f0c7ddc9b15c9aaa0ea7261ca17c57653cbd8dd1cfcb335feb4d3d59d5bf57"
+file = "mods/jampcompat-1.6.0.jar"
+hash = "255ec8742fdeb586fd84212b22858c34052858fafdfa668d3453d3a662aad5b3"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"

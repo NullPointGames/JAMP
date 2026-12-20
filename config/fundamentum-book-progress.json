@@ -205,7 +205,10 @@
       "minecraft:tropical_fish",
       "minecraft:camel",
       "minecraft:iron_golem",
-      "thaumaturge:special_item"
+      "thaumaturge:special_item",
+      "justdirethings:portal_entity",
+      "quark:crab",
+      "minecraft:wither_skeleton"
     ],
     "pressed": []
   }
