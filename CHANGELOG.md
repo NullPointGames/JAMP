@@ -1,5 +1,9 @@
 # JAMP changelog
 
+## 1.0.28 (2026-12-20)
+- Settings changed for: KubeJS scripts
+- Note: Enchanting: World Tiers no longer cap the Apothic enchanting table. It can now reach the full 100 Eterna on every tier (Haven stopped it at 30 before). Just log back in.
+
 ## 1.0.27 (2026-12-20)
 - Settings changed for: KubeJS scripts, mods
 - Note: JAMP Compat 1.6.2: recipe picker in Bibliocraft's Fancy Crafter and RFTools Control's Workbench (the pick stays with the block); 8 matching planks can now make a plain chest too (pick it in the recipe picker); Fairy Lights skull lights no longer come up blank; a dye on its own no longer turns into ME wire.

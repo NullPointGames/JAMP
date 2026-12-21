@@ -1619,7 +1619,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "311d103bcf1327bcd82935d5ba1d2c1df1dccfe8836e9115d20d9cf3a5ecfaea"
+hash = "d8478a9e01001b3378e0ba79a2f19e3e19c0bae05508c0cb167ee141e77b0871"
 preserve = true
 
 [[files]]
@@ -3241,6 +3241,22 @@ file = "kubejs/config/web_server.json"
 hash = "59932e3c09c56602b46a545ef9256ea7baf70f99c445e78b2df471f84639304d"
 
 [[files]]
+file = "kubejs/data/apotheosis/tier_augments/ascent/max_eterna.json"
+hash = "69ecda7dd6e6f7226f225a33fcc025889ce365e06b9d1e838f17fb0386d6c6e4"
+
+[[files]]
+file = "kubejs/data/apotheosis/tier_augments/frontier/max_eterna.json"
+hash = "69ecda7dd6e6f7226f225a33fcc025889ce365e06b9d1e838f17fb0386d6c6e4"
+
+[[files]]
+file = "kubejs/data/apotheosis/tier_augments/haven/max_eterna.json"
+hash = "69ecda7dd6e6f7226f225a33fcc025889ce365e06b9d1e838f17fb0386d6c6e4"
+
+[[files]]
+file = "kubejs/data/apotheosis/tier_augments/summit/max_eterna.json"
+hash = "69ecda7dd6e6f7226f225a33fcc025889ce365e06b9d1e838f17fb0386d6c6e4"
+
+[[files]]
 file = "kubejs/data/immersiveengineering/loot_modifiers/trial_vault_blueprint.json"
 hash = "27ac6ad8cd3a82ad8ca01441f8153cee3cd2cb77dd18bb69cef5efee0b3289d1"
 
@@ -3267,6 +3283,10 @@ hash = "d1737f5f9948b8796a568c00f9c8588cf4ba010f8aca851622e0b6afd1049071"
 [[files]]
 file = "kubejs/server_scripts/jamp_starting_tome.js"
 hash = "9b025feddb22fe9eef10ad265d5785b1c9d33a7da2d44edb3cdea4a7c07a4610"
+
+[[files]]
+file = "kubejs/server_scripts/jamp_world_tier_eterna.js"
+hash = "b1fc72a5c6adc24706ce95da4f920f54b6667d5c2fab032582813756a63de528"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"

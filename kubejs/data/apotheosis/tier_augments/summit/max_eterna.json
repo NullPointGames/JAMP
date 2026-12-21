@@ -1,0 +1,8 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "_comment": "JAMP: Apotheosis World Tiers no longer lower Apothic Enchanting's max Eterna (other enchanting paths ignore World Tiers anyway). See server_scripts/jamp_world_tier_eterna.js."
+}
