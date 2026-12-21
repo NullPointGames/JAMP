@@ -1355,7 +1355,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "8f61aac41ac4a9a39b3caa3ce8cb237e452d5054d931f415cad7e417f66a4bc9"
+hash = "ce199fc3909968d541502d019895e458beb20f01e3d1e157cc0651261951c4db"
 preserve = true
 
 [[files]]
@@ -1619,7 +1619,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "ea3412b25edbc463e589db9efc907479a5af762dd4f805fe0a47b90872960f9d"
+hash = "311d103bcf1327bcd82935d5ba1d2c1df1dccfe8836e9115d20d9cf3a5ecfaea"
 preserve = true
 
 [[files]]
@@ -3262,7 +3262,7 @@ hash = "a4f2974b1368348897adf286b54026319c7a3377ec5a48d61585dcb311070392"
 
 [[files]]
 file = "kubejs/server_scripts/jamp_remove_recipes.js"
-hash = "3abb4c10d4967f32234cc1245d41985ab5b8301ee656c76d0009e540d688c0bb"
+hash = "d1737f5f9948b8796a568c00f9c8588cf4ba010f8aca851622e0b6afd1049071"
 
 [[files]]
 file = "kubejs/server_scripts/jamp_starting_tome.js"
@@ -3996,8 +3996,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.6.1.jar"
-hash = "6baa81515edb6e8ccab218a07f24d2e30e5a231e496fc3367379355ff426c2e1"
+file = "mods/jampcompat-1.6.2.jar"
+hash = "6aa275a9c74bf09fe778019e670bc2c0ee46a7c8804f5586e72437579859e266"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"

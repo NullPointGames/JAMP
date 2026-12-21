@@ -1,5 +1,9 @@
 # JAMP changelog
 
+## 1.0.27 (2026-12-20)
+- Settings changed for: KubeJS scripts, mods
+- Note: JAMP Compat 1.6.2: recipe picker in Bibliocraft's Fancy Crafter and RFTools Control's Workbench (the pick stays with the block); 8 matching planks can now make a plain chest too (pick it in the recipe picker); Fairy Lights skull lights no longer come up blank; a dye on its own no longer turns into ME wire.
+
 ## 1.0.26 (2026-12-20)
 - Settings changed for: KubeJS scripts, mods
 - Note: JAMP Compat 1.6.1: the recipe picker button now also shows in the Refined Storage Pattern Grid (crafting mode). The arrow count on the HUD includes arrows in your Supplementaries quiver. Blood Magic and Domum Ornamentum items that showed no icon (in EMI, menus and your hand) show up again, and the empty Modonomicon entry is gone from EMI.

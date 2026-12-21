@@ -208,7 +208,8 @@
       "thaumaturge:special_item",
       "justdirethings:portal_entity",
       "quark:crab",
-      "minecraft:wither_skeleton"
+      "minecraft:wither_skeleton",
+      "minecraft:piglin_brute"
     ],
     "pressed": []
   }

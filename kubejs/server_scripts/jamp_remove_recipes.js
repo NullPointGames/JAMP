@@ -2,6 +2,8 @@
 //  - Applied Energistics 2: every recipe that makes an AE2 item, from any mod (meteorites are off).
 //  - Every recipe from another mod that needs AE2 parts (MASS terminals and buses, MineColonies
 //    Compatibility's Citizen Terminal, Ender IO ME conduits, Modern Industrialization ME wire, ...).
+//    Modern Industrialization's whole AE2 add-on folder goes too: once ME wire is out of the tags, its
+//    "wire + dye" recipes were left as "dye alone makes ME wire".
 //  - Mystical Agriculture's AE2 crops (Certus Quartz, Fluix, Sky Stone seeds and essence).
 //  - Any recipe that makes a creative-only item (Botania's creative pool and corporea spark, ...).
 // AE2 itself stays installed only because MASS requires it.
@@ -14,7 +16,8 @@ ServerEvents.recipes(event => {
     const id = String(r.getId())
     let json = ''
     try { json = String(r.json) } catch (e) { json = '' }
-    if (id.indexOf('ae2:') == 0 || json.indexOf('"ae2:') >= 0 || maAe2Crop.test(json) || creativeItem.test(json)) {
+    if (id.indexOf('ae2:') == 0 || id.indexOf('modern_industrialization:compat/ae2/') == 0 || json.indexOf('"ae2:') >= 0
+        || maAe2Crop.test(json) || creativeItem.test(json)) {
       remove.push(id)
     }
   })
