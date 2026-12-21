@@ -47,3 +47,29 @@ RecipeViewerEvents.removeEntries('item', event => {
     return false
   })
 })
+
+RecipeViewerEvents.removeEntries('item', event => {
+  // Admin, debug and test items that don't say "creative" in their id. None of them has a survival
+  // recipe (checked against every mod in the pack). /give still works.
+  const ids = [
+    'sophisticatedbackpacks:infinity_upgrade', 'sophisticatedbackpacks:survival_infinity_upgrade',
+    'sophisticatedstorage:infinity_upgrade', 'sophisticatedstorage:survival_infinity_upgrade',
+    'sophisticatedstorage:debug_tool', 'storagedrawers:personal_key_unlock', 'pipez:infinity_upgrade',
+    'buildcraftunofficial:debugger', 'zerocore:debugtool', 'ars_nouveau:debug', 'refinedstorage:debug_stick',
+    'rftoolsbase:developers_delight', 'irons_spellbooks:dev_staff', 'create:handheld_worldshaper',
+    'thaumaturge:thaumonomicon_cheat', 'twilightforest:glass_sword',
+    'enchanted:infinity_egg', 'witchery:infinity_egg',
+    // vanilla operator items
+    'minecraft:command_block', 'minecraft:chain_command_block', 'minecraft:repeating_command_block',
+    'minecraft:command_block_minecart', 'minecraft:structure_block', 'minecraft:structure_void',
+    'minecraft:jigsaw', 'minecraft:barrier', 'minecraft:light', 'minecraft:debug_stick', 'minecraft:knowledge_book'
+  ]
+  // Occultism's debug spirits, debug miner and debug wand
+  const occultismDebug = /^occultism:(debug_|miner_debug_)/
+  event.remove(stack => {
+    const id = String(stack.id)
+    const hide = ids.indexOf(id) >= 0 || occultismDebug.test(id)
+    if (hide) console.info('[JAMP] hid admin/debug item from EMI: ' + id)
+    return hide
+  })
+})

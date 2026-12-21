@@ -1619,7 +1619,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "d8478a9e01001b3378e0ba79a2f19e3e19c0bae05508c0cb167ee141e77b0871"
+hash = "b514da38c48f5c6c61ead978c3f364d0d44a9faef4ac9ddc474cf39595dd463a"
 preserve = true
 
 [[files]]
@@ -3217,7 +3217,7 @@ hash = "90fe4212f55e288b3ec87f0dff1f99f25df3c82592b84574ccb339de0ba22fa2"
 
 [[files]]
 file = "kubejs/client_scripts/jamp_hide_items.js"
-hash = "773d22949d078c5a506347cdb45fb4efd2bb89b9e7dd15ed0143fe9a578575ee"
+hash = "8f57642ed0b6dc03c313b908a7a693ebdec478833d69e70166e5e89d035d9cfc"
 
 [[files]]
 file = "kubejs/client_scripts/main.js"

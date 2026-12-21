@@ -1,5 +1,9 @@
 # JAMP changelog
 
+## 1.0.29 (2026-12-20)
+- Settings changed for: KubeJS scripts
+- Note: EMI: hid the rest of the admin and debug items (Infinity Upgrades, debug tools, command blocks and the like).
+
 ## 1.0.28 (2026-12-20)
 - Settings changed for: KubeJS scripts
 - Note: Enchanting: World Tiers no longer cap the Apothic enchanting table. It can now reach the full 100 Eterna on every tier (Haven stopped it at 30 before). Just log back in.
