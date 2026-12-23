@@ -209,7 +209,36 @@
       "justdirethings:portal_entity",
       "quark:crab",
       "minecraft:wither_skeleton",
-      "minecraft:piglin_brute"
+      "minecraft:piglin_brute",
+      "thaumaturgicconcilium:crimson_ritualist",
+      "thaumaturgicconcilium:nether_explorer",
+      "quark:wraith",
+      "minecraft:dolphin",
+      "minecolonies:campnorsemenarcher",
+      "minecolonies:mcnormalarrow",
+      "minecolonies:campshieldmaiden",
+      "minecraft:illusioner",
+      "minecraft:vindicator",
+      "minecraft:parrot",
+      "naturalist:starfish",
+      "minecraft:turtle",
+      "minecraft:axolotl",
+      "minecraft:warden",
+      "minecraft:fox",
+      "minecraft:rabbit"
+    ],
+    "pressed": []
+  },
+  "sp:Test": {
+    "seen": [
+      "lootr:item_frame",
+      "minecraft:bee",
+      "minecraft:fox",
+      "naturalist:butterfly",
+      "naturalist:boar",
+      "forbidden_arcanus:lost_soul",
+      "minecraft:villager",
+      "minecraft:creeper"
     ],
     "pressed": []
   }

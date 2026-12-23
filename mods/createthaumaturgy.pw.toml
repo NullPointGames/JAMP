@@ -1,12 +1,12 @@
-filename = 'create_thaumaturgy-1.21.1-0.21.0.jar'
+filename = 'create_thaumaturgy-1.21.1-1.0.0.jar'
 name = 'Create: Thaumaturgy'
 side = 'both'
 
 [download]
-hash = 'eff7df64f08e648631da2b7b37e2b2b340abd359'
+hash = 'dde69f3bcecbc3355a8015db8771eabbf80bb236'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 
 [update.curseforge]
-file-id = 10332021
+file-id = 10464646
 project-id = 1741015

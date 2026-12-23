@@ -1,12 +1,12 @@
-filename = 'MineColonies_Tweaks-1.21.1-3.36.jar'
+filename = 'MineColonies_Tweaks-1.21.1-3.37.jar'
 name = 'Tweaks addon for MineColonies'
 side = 'both'
 
 [download]
-hash = '94943bbc5ecabea1b22baf52ca84709f48b045b5'
+hash = '2ad9f4fbca8c3e53adba887baeedd6f8102ec26a'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 
 [update.curseforge]
-file-id = 9859177
+file-id = 10468400
 project-id = 975812
