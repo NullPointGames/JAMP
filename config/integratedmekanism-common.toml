@@ -19,6 +19,10 @@
 		chemicalReaderBaseConsumption = 1
 		#The base energy usage for the chemical interface.
 		interfaceChemicalBaseConsumption = 0
+		#The capacity (in mB) that each distinct chemical type takes up in chemical batteries, on top of chemical amount.
+		chemicalBatteryTypeOverhead = 0
+		#The capacity (in mB) of a new chemical battery, if Integrated Storage is installed.
+		chemicalBatteryCapacity = 256000
 
 	[machine.general]
 		#The number that should be selected when clicking on a chemical in the storage terminal.

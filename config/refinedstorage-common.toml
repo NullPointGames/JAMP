@@ -18,7 +18,7 @@ autocraftingPreviewStyle = "LIST"
 	energyUsage = 0
 
 [controller]
-	# Default: 1000
+	# Default: 4000
 	# Range: 1 ~ 9223372036854775807
 	energyCapacity = 1000
 

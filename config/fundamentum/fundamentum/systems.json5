@@ -23,7 +23,7 @@
   // bool, client only
   // "item_descriptions": false,
 
-  // Fundamentum's hotkeys start bound to keys (V, G, H, Left Alt, K, J, O). On by itself when a mod that uses Fundamentum is installed. Needs a restart.
+  // Binds every Fundamentum hotkey (V, G, H, Left Alt, K, J, O), used or not. Without it each key is bound only while something uses it. Keys you set yourself are never changed.
   // bool, client only
   // "default_keys": false,
 
@@ -35,6 +35,30 @@
   // A book and a bone make the bestiary. Also on when an installed mod adds guide pages.
   // bool, server, sent to players
   // "bestiary": false,
+
+  // The /party command, the party tracker on the screen and its key (O). Also on when an installed mod asks for it or the world has saved parties.
+  // bool, server, sent to players
+  // "parties": false,
+
+  // The /quests command, the quest journal and the quest tracker. Also on when an installed mod or a datapack has quests.
+  // bool, server, sent to players
+  // "quests": false,
+
+  // The /hire command, the order wheel and its key (J). Also on when an installed mod or a datapack has hire offers, or the world has contracts.
+  // bool, server, sent to players
+  // "hiring": false,
+
+  // The /gods command. Also on when an installed mod or a datapack has gods, shrines or rituals.
+  // bool, server, sent to players
+  // "religion": false,
+
+  // The dodge key (Left Alt). Also on when an installed mod or a datapack adds dodges, or a player gets a dodge charge.
+  // bool, server, sent to players
+  // "dodge": false,
+
+  // The key that sends summons away and calls them back (K). Also on when an installed mod has summons.
+  // bool, server, sent to players
+  // "summons": false,
 
   // The whip enchantments show up on the enchanting table, in loot and in trades. Also on when an installed mod adds whips.
   // bool, server, sent to players

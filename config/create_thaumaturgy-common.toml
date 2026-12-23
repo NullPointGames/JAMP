@@ -134,6 +134,8 @@
 	create_part_alternatives = true
 	#A Spout pouring Vitium on netherrack to make crimson nylium and Alienis to make warped nylium, 100 mB a block, on a belt or depot and on netherrack placed in the world.
 	essentia_nylium = true
+	#The Pech Trading Depot's arcane recipe (with Create: Trading Floor only).
+	pech_trading = true
 
 #Behaviour.
 [behaviour]

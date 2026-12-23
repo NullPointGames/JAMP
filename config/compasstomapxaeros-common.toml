@@ -5,6 +5,8 @@
 	enableStructure = true
 	#If true, register Nature's Compass biome discoveries as waypoints.
 	enableBiome = true
+	#If true, register Structure Compass structure discoveries as waypoints.
+	enableStructureCompass = true
 
 [notification]
 	#Send a chat message to the player when a structure or biome is found and registered.
