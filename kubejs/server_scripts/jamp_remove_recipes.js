@@ -6,6 +6,8 @@
 //    "wire + dye" recipes were left as "dye alone makes ME wire".
 //  - Mystical Agriculture's AE2 crops (Certus Quartz, Fluix, Sky Stone seeds and essence).
 //  - Any recipe that makes a creative-only item (Botania's creative pool and corporea spark, ...).
+//  - Draconic Evolution's Awakened Draconium Dust: nothing makes it, so its smelting recipe goes too. Awakened
+//    ingots come from the fusion-crafted block (craft it apart) or Mystical Agriculture nuggets.
 // AE2 itself stays installed only because MASS requires it.
 
 ServerEvents.recipes(event => {
@@ -22,6 +24,7 @@ ServerEvents.recipes(event => {
     }
   })
   remove.forEach(id => event.remove({ id: id }))
+  event.remove({ id: 'draconicevolution:components/awakened_draconium_ingot_from_dust' })
   console.info('[JAMP] removed ' + remove.length + ' recipes (AE2 and its bridges, Mystical Agriculture AE2 crops, creative items)')
 })
 
@@ -32,6 +35,7 @@ ServerEvents.tags('item', event => {
     /^mysticalagriculture:(certus_quartz|fluix|sky_stone)_(seeds|essence)$/,
     /^modern_industrialization:([a-z_]+_)?me_wire$/,
     'mass:colony_terminal', 'mass:supercharged_export_bus', 'mass:supercharged_import_bus',
-    'mass:me_architects_cutter', 'minecolonies_compatibility:citizen_terminal')
+    'mass:me_architects_cutter', 'minecolonies_compatibility:citizen_terminal',
+    'draconicevolution:awakened_draconium_dust')
   console.info('[JAMP] removed AE2 and its bridge items from item tags')
 })

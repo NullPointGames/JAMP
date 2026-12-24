@@ -59,6 +59,10 @@ RecipeViewerEvents.removeEntries('item', event => {
     'rftoolsbase:developers_delight', 'irons_spellbooks:dev_staff', 'create:handheld_worldshaper',
     'thaumaturge:thaumonomicon_cheat', 'twilightforest:glass_sword',
     'enchanted:infinity_egg', 'witchery:infinity_egg',
+    // no recipe, and it only opens a guide mod (Project Intelligence) that doesn't exist for 1.21.1
+    'draconicevolution:info_tablet',
+    // nothing in the pack makes this dust (awakened ingots come from the fusion-crafted block)
+    'draconicevolution:awakened_draconium_dust',
     // vanilla operator items
     'minecraft:command_block', 'minecraft:chain_command_block', 'minecraft:repeating_command_block',
     'minecraft:command_block_minecart', 'minecraft:structure_block', 'minecraft:structure_void',

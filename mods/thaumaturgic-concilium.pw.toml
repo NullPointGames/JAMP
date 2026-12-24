@@ -1,12 +1,12 @@
-filename = 'thaumaturgicconcilium-1.21.1-0.13.0.2.jar'
+filename = 'thaumaturgicconcilium-1.21.1-0.13.0.3.jar'
 name = 'Thaumaturgic Concilium'
 side = 'both'
 
 [download]
-hash = '0c4cac4e3392ca1729c34b642956c4a0f921c14b'
+hash = '4932cc2f7f7423388b6eb3566b6f98ce88b0791e'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 
 [update.curseforge]
-file-id = 10497497
+file-id = 10568710
 project-id = 1802963

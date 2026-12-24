@@ -1,13 +1,13 @@
-filename = 'cyclopscore-1.21.1-neoforge-1.30.5-1336.jar'
+filename = 'cyclopscore-1.21.1-neoforge-1.30.6-1344.jar'
 name = 'Cyclops Core'
 side = 'both'
 
 [download]
-hash = '1a7677114879f7d2a8b87569b1c701356aa519c59ced225ccb6a593b844fc57a760e37d8fe929f2cc9e64b1f2e3c974ad593cfc9e5f7b4b650d24e63ca7f05b6'
+hash = '9d8512d739e057da5b0624d346ddb75d98a8cafe133e9ad9bfbe85525c29d0724244d22a379a7ea2266a3a7eeded9ba081ced67712af670d0f5501f5aa79a563'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/Z9DM0LJ4/versions/u6Jwf5z8/cyclopscore-1.21.1-neoforge-1.30.5-1336.jar'
+url = 'https://cdn.modrinth.com/data/Z9DM0LJ4/versions/6glbWN4w/cyclopscore-1.21.1-neoforge-1.30.6-1344.jar'
 
 [update.modrinth]
 mod-id = 'Z9DM0LJ4'
-version = 'u6Jwf5z8'
+version = '6glbWN4w'

@@ -1238,7 +1238,7 @@ preserve = true
 
 [[files]]
 file = "config/explorerscompass-common.toml"
-hash = "4067e50c6833df6619e511f2bc09630f16fa22e61cf250a8abbf3354afbe14f0"
+hash = "d9f95d03ae48b83c24935ffd7515c5ef63748324716169ea29834983d264d40f"
 
 [[files]]
 file = "config/extended_industrialization-client.toml"
@@ -1359,7 +1359,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "d1cace4497ab9e1e0dd81256b3860fa07bd96d7c2a392ed6b6042b4420883016"
+hash = "d1f032cebc9073c7b8de1ba722af4f2a77329291dbdea11d018b9c2e414863b8"
 preserve = true
 
 [[files]]
@@ -1408,6 +1408,10 @@ hash = "bb2712a9edda83f796a0b5db9cbedfcf7a2bf2b581f4989475225b8954f2180f"
 [[files]]
 file = "config/fundamentum/fundamentum/hiring.json5"
 hash = "b3524fe3c09b6c47a52b21bfb0b1df3ce755f08b5bfca17bdcc21ffb9788a21d"
+
+[[files]]
+file = "config/fundamentum/fundamentum/hotkeys.json"
+hash = "d4b484f446a2f6b193d60e73d80d994d10b34f1400f72d2a2016893cab4ec087"
 
 [[files]]
 file = "config/fundamentum/fundamentum/mounts.json5"
@@ -1623,7 +1627,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "3103cc69066f406c35f7b8cf664fcfabb2849fe3172d307ffcffb6811c6922dc"
+hash = "cf4d8fe276ee9f2133395af8444706cdda54709db1e409be87fd5b003ee1f1f3"
 preserve = true
 
 [[files]]
@@ -1966,7 +1970,7 @@ preserve = true
 
 [[files]]
 file = "config/naturescompass-common.toml"
-hash = "e769b3fba5d717bc42a38043aee9b08070af87e22700d07a5f6e69c3efca4a31"
+hash = "05da3c3da7818c7bf2d5a6d5aaf5093a538f1fd11dad87a6d4168b96b6dd1a77"
 
 [[files]]
 file = "config/neoforge-client.toml"
@@ -3237,7 +3241,7 @@ hash = "90fe4212f55e288b3ec87f0dff1f99f25df3c82592b84574ccb339de0ba22fa2"
 
 [[files]]
 file = "kubejs/client_scripts/jamp_hide_items.js"
-hash = "8f57642ed0b6dc03c313b908a7a693ebdec478833d69e70166e5e89d035d9cfc"
+hash = "cf7d4959d9d70e7e0284cc8e4a55a548b920fd984177172a15cbc7ce7e95fae4"
 
 [[files]]
 file = "kubejs/client_scripts/main.js"
@@ -3298,7 +3302,7 @@ hash = "a4f2974b1368348897adf286b54026319c7a3377ec5a48d61585dcb311070392"
 
 [[files]]
 file = "kubejs/server_scripts/jamp_remove_recipes.js"
-hash = "d1737f5f9948b8796a568c00f9c8588cf4ba010f8aca851622e0b6afd1049071"
+hash = "e8d252b5f71bf522d13e2d0cb998c76a2d5e68d744f7777a9b17b04a7b92894b"
 
 [[files]]
 file = "kubejs/server_scripts/jamp_starting_tome.js"
@@ -3572,7 +3576,7 @@ metafile = true
 
 [[files]]
 file = "mods/common-capabilities.pw.toml"
-hash = "69e3653aa84492a71dd4eb62a697e838d814500c2d9ba367c5752d1ce0e72a27"
+hash = "c25b13c0ffe89cfab8bdd1a6efcf50d2d4b69a29e32b5994727d2ef8bdfba00a"
 metafile = true
 
 [[files]]
@@ -3627,7 +3631,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
-hash = "67bc6b2e1be36259e51783e49cb9dd2cbb9c0de95723381cad842849146f6fa8"
+hash = "b8057998af17b166dcf66ea10947ecabfaf5dda048454f9372c5a571d7559c4f"
 metafile = true
 
 [[files]]
@@ -3692,7 +3696,7 @@ metafile = true
 
 [[files]]
 file = "mods/cyclops-core.pw.toml"
-hash = "f057af9232b7a614fcb25a1ef26b35729707f137a106b369862bdc5c3794b948"
+hash = "b25170711566647d5090290353aba5982d58f83629e36c57dc480bdf70b7a28b"
 metafile = true
 
 [[files]]
@@ -3707,7 +3711,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "bc92a6b859e2cd6f729fc2e534d46467cf0f70689b395c64f619f8cfde90d5f4"
+hash = "5889d5c91b1e85eacba641dc8ad95e0392e372a8ca250ae89b69d8b76d46232c"
 metafile = true
 
 [[files]]
@@ -3897,7 +3901,7 @@ metafile = true
 
 [[files]]
 file = "mods/fundamentum.pw.toml"
-hash = "e05efbdbe062d28116198ca9877b48f972fadd0467364b20f1407d81e1f36819"
+hash = "959232e24a63b3d6868afc46c308462301289c40fc2dbd89007a43ff5bec1eb8"
 metafile = true
 
 [[files]]
@@ -3972,7 +3976,7 @@ metafile = true
 
 [[files]]
 file = "mods/integrated-dynamics.pw.toml"
-hash = "a0f8b165808452d74717df1a517b82025ffb444440f03483ca0b0606b2bfcf55"
+hash = "1bc846efff19a6cf11104af399231d67237c6dad20bdfb1be367d8c7d41c3dc0"
 metafile = true
 
 [[files]]
@@ -4086,7 +4090,7 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-lang-forge.pw.toml"
-hash = "ce692a23d5ecb4201b7b9e9058a9b5ff2bb938cf932a0c7f56fd1c56f25ef0ae"
+hash = "af6a3192a11755ae1887b0ca51760bd25c2bb927f45c3c0bdceb5c2d382c40b2"
 metafile = true
 
 [[files]]
@@ -4266,12 +4270,12 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "38e2eb5a2f1235904a18b292b759638b3be2940c629109535675f80c2901c34b"
+hash = "e51782f3b91548c522297d5569a1c854641c4d24bc3632b4969ad905a0055247"
 metafile = true
 
 [[files]]
 file = "mods/modonomicon.pw.toml"
-hash = "0f7d63411fdfd1024da9a8ee4e27210e8883b77d60c1d8404b1dd7ee7eb62b91"
+hash = "b504e8d623e3aade8e5e1f223c1f4981bc5377faa6ff1e0a93e8f0230cbfde5f"
 metafile = true
 
 [[files]]
@@ -4728,7 +4732,7 @@ metafile = true
 
 [[files]]
 file = "mods/thaumaturgic-concilium.pw.toml"
-hash = "d2b84ab42da30f3ae2b682bef0adeb56b4a5ce64225dda49b61506ac28555b4f"
+hash = "489f9e42c9b944d38e825ba2e99ba66179093e213bfc65a9d5754cf11e8e5290"
 metafile = true
 
 [[files]]
