@@ -23,3 +23,5 @@
 	crimson = true
 	# The Overgrown Taintacle. Off: it no longer spawns in the Tainted Lands. Everything stays registered, so existing worlds are untouched.
 	sanguine = true
+	# Thaumaturges in the wild. Off: none turn up on their own. The ones already in a world, spawn eggs and commands are untouched.
+	thaumaturge_spawns = true

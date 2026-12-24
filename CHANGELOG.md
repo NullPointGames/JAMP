@@ -1,5 +1,10 @@
 # JAMP changelog
 
+## 1.0.33 (2026-12-24)
+- Updated: Distant Horizons (DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar)
+- Settings changed for: thaumaturgicconcilium
+- Note: rollback distant horizons
+
 ## 1.0.32 (2026-12-24)
 - Updated: CommonCapabilities (commoncapabilities-1.21.1-neoforge-2.12.1-474.jar), Create: Enchantment Industry (create-enchantment-industry-2.5.4c.jar), Cyclops Core (cyclopscore-1.21.1-neoforge-1.30.6-1344.jar), Distant Horizons (DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar), Fundamentum (fundamentum-1.21.1-2.8.0.3.jar), IntegratedDynamics (integrateddynamics-1.21.1-neoforge-1.40.3-2630.jar), KotlinLangForge (KotlinLangForge-2.22.0-k2.5.0-3.0+neoforge.jar), ModernFix (modernfix-neoforge-5.29.1+mc1.21.1.jar), Modonomicon (modonomicon-1.21.1-neoforge-1.124.1.jar), Thaumaturgic Concilium (thaumaturgicconcilium-1.21.1-0.13.0.3.jar)
 - Settings changed for: explorerscompass, fundamentum, KubeJS scripts, naturescompass

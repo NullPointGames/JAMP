@@ -1627,7 +1627,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "cf4d8fe276ee9f2133395af8444706cdda54709db1e409be87fd5b003ee1f1f3"
+hash = "045230cd9727a27b02b1265cbb6d14d9bf15a8eb6d4af4ea675c90d8acc0f1da"
 preserve = true
 
 [[files]]
@@ -2371,7 +2371,7 @@ hash = "9e0be93f4584f022e23bba0e625ab46c40452468cd92c854007cf806a54b170f"
 
 [[files]]
 file = "config/thaumaturgicconcilium-common.toml"
-hash = "1c7d87c2658b60760917841a941252b25187a7cf2066b99db4bc605cded50102"
+hash = "c62fcf5eefebcc3826b88a506c5e2fc4c980f22b41aab1fddcae61e3a107351d"
 
 [[files]]
 file = "config/thaumaturgictinkerer-common.toml"
@@ -3711,7 +3711,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "5889d5c91b1e85eacba641dc8ad95e0392e372a8ca250ae89b69d8b76d46232c"
+hash = "bc92a6b859e2cd6f729fc2e534d46467cf0f70689b395c64f619f8cfde90d5f4"
 metafile = true
 
 [[files]]
