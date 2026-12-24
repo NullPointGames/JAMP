@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "0941e06bcff3a169c4f48babf6efcb44517ca900149bedcfe0d2d3946768ad23"
+hash = "1f334745ca04325bb799582a942ccba31e2eb86ea3b3677a280599c2c5f22028"
 preserve = true
 
 [[files]]
@@ -1359,7 +1359,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "d1f032cebc9073c7b8de1ba722af4f2a77329291dbdea11d018b9c2e414863b8"
+hash = "937593ef12a1c4a7a581017e266802af30135b1fdf3437ab87c45d8706d51bd8"
 preserve = true
 
 [[files]]
@@ -2235,7 +2235,7 @@ preserve = true
 
 [[files]]
 file = "config/sodium-options.json"
-hash = "56ed7736bec35ed213de646379b61d247d9adacd228020f10a0cbdb0220dbdbf"
+hash = "430bf6ae6f93d6c4ce662cba49eed855c24b50392f958df21b179857269edc42"
 preserve = true
 
 [[files]]
@@ -3241,7 +3241,7 @@ hash = "90fe4212f55e288b3ec87f0dff1f99f25df3c82592b84574ccb339de0ba22fa2"
 
 [[files]]
 file = "kubejs/client_scripts/jamp_hide_items.js"
-hash = "cf7d4959d9d70e7e0284cc8e4a55a548b920fd984177172a15cbc7ce7e95fae4"
+hash = "ce810e8baba0cc6360e563e3a804d454c38da329dc7542ec2b602f0eea7c36b4"
 
 [[files]]
 file = "kubejs/client_scripts/main.js"
@@ -3302,7 +3302,7 @@ hash = "a4f2974b1368348897adf286b54026319c7a3377ec5a48d61585dcb311070392"
 
 [[files]]
 file = "kubejs/server_scripts/jamp_remove_recipes.js"
-hash = "e8d252b5f71bf522d13e2d0cb998c76a2d5e68d744f7777a9b17b04a7b92894b"
+hash = "b0b09e3926c0b3dcf97d89b942ac33258196a4452e139e51640df39dd8a09f70"
 
 [[files]]
 file = "kubejs/server_scripts/jamp_starting_tome.js"
@@ -4040,8 +4040,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.7.0.jar"
-hash = "12d3b0a2682e8380bf7e6d22bcd80e4d655092c75bf1d633ee513e7895946481"
+file = "mods/jampcompat-1.7.1.jar"
+hash = "b76570d27e0a116b8d772411df657df766b240474c9f452e348e8859d7f66974"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"

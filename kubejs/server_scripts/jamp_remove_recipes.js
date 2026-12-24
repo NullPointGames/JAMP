@@ -8,6 +8,8 @@
 //  - Any recipe that makes a creative-only item (Botania's creative pool and corporea spark, ...).
 //  - Draconic Evolution's Awakened Draconium Dust: nothing makes it, so its smelting recipe goes too. Awakened
 //    ingots come from the fusion-crafted block (craft it apart) or Mystical Agriculture nuggets.
+//  - Productive Bees upgrades (from ProductiveLib, which Productive Metalworks needs): Productive Bees isn't in the
+//    pack, so they do nothing. Upgrade Base, Speed, Speedier and Stability stay, the foundry uses those.
 // AE2 itself stays installed only because MASS requires it.
 
 ServerEvents.recipes(event => {
@@ -25,6 +27,10 @@ ServerEvents.recipes(event => {
   })
   remove.forEach(id => event.remove({ id: id }))
   event.remove({ id: 'draconicevolution:components/awakened_draconium_ingot_from_dust' })
+  // By id, not by output: an output filter makes KubeJS ask every recipe for its result, and Forestry's smelter errors.
+  const beeUpgrades = ['adult', 'adult_to_child', 'anti_teleport', 'block', 'child', 'filter', 'filter_clear', 'gene_sampler',
+    'productivity', 'productivity_2', 'productivity_3', 'productivity_4', 'range', 'simulator']
+  beeUpgrades.forEach(u => event.remove({ id: 'productivelib:upgrades/' + u }))
   console.info('[JAMP] removed ' + remove.length + ' recipes (AE2 and its bridges, Mystical Agriculture AE2 crops, creative items)')
 })
 

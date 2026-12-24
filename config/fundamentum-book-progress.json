@@ -261,7 +261,11 @@
       "twilightforest:squirrel",
       "twilightforest:wand_bolt",
       "twilightforest:boar",
-      "twilightforest:raven"
+      "twilightforest:raven",
+      "occultism:wondering_trader",
+      "ars_nouveau:orbit",
+      "thaumaturge:cultist_ranger",
+      "minecraft:guardian"
     ],
     "pressed": []
   },

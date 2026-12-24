@@ -1,5 +1,11 @@
 # JAMP changelog
 
+## 1.0.34 (2026-12-24)
+- Settings changed for: KubeJS scripts, mods
+- Note: Fixed the crash when you right-click an energy cable that has a cover on it.
+Removed the fake enchants (I AM ERROR, Illegal enchantment, LOOT TABLE ERROR). They get wiped from your enchantment library when it loads, and they can't show up in loot or go back into the library.
+Removed the Productive Bees upgrades from the item list, since they don't do anything in this pack. The foundry's Speed, Speedier and Stability upgrades are still there.
+
 ## 1.0.33 (2026-12-24)
 - Updated: Distant Horizons (DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar)
 - Settings changed for: thaumaturgicconcilium

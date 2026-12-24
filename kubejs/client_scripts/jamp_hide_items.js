@@ -77,3 +77,15 @@ RecipeViewerEvents.removeEntries('item', event => {
     return hide
   })
 })
+
+RecipeViewerEvents.removeEntries('item', event => {
+  // Productive Bees upgrades. They come along with ProductiveLib (Productive Metalworks needs it), but Productive
+  // Bees isn't in the pack, so they do nothing. The foundry only uses Upgrade Base, Speed, Speedier and Stability.
+  // Their recipes are removed in server_scripts/jamp_remove_recipes.js.
+  const keep = ['productivelib:upgrade_base', 'productivelib:upgrade_time', 'productivelib:upgrade_time_2',
+    'productivelib:upgrade_stability']
+  event.remove(stack => {
+    const id = String(stack.id)
+    return id.startsWith('productivelib:upgrade_') && keep.indexOf(id) < 0
+  })
+})
