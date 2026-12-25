@@ -1,5 +1,13 @@
 # JAMP changelog
 
+## 1.0.36 (2026-12-25)
+- Settings changed for: KubeJS scripts, mods
+- Note: Added tooltips for 30 enchantments that never had one, mostly from Forsaken Magic, Fundamentum and the other Thaumaturge addons. Scorching Heat now shows its real name too.
+Draconic tools and armor now show up in the hotbar.
+You can favorite Draconic pickaxes, axes, shovels, staffs and capacitors in EMI.
+Carry On no longer picks up Draconic injectors and energy crystals, so sneak + right-click with empty hands changes their mode again.
+Energy Pylons now show the right amount of power for tier 3 cores.
+
 ## 1.0.35 (2026-12-24)
 - Settings changed for: mods, xaero
 - Note: Fixed autocrafting jobs getting stuck forever when the items are in a compacting drawer. Refined Storage was counting the same quartz twice, once as blocks and once as loose quartz. Now it counts it once and crafts more if there isn't enough.

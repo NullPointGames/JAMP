@@ -271,7 +271,10 @@
       "ars_nouveau:wilden_stalker",
       "thaumaturgicconcilium:crimson_standard_bearer",
       "minecraft:horse",
-      "supplementaries:red_merchant"
+      "supplementaries:red_merchant",
+      "minecraft:wither",
+      "minecraft:wither_skull",
+      "minecraft:goat"
     ],
     "pressed": []
   },

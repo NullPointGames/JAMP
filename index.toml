@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "1f334745ca04325bb799582a942ccba31e2eb86ea3b3677a280599c2c5f22028"
+hash = "864898cbaaa0b134d8d1b6293face9ee0517a4a54a2515d0a363c4e1b7789109"
 preserve = true
 
 [[files]]
@@ -1359,7 +1359,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "5dd7914c7516ce5dd01cca42480836b078873a927c723e053861fc9460fabf7c"
+hash = "7a570416ccd8eca32104b453ebb73502b82d6734b7070a3afa551355ceaede7c"
 preserve = true
 
 [[files]]
@@ -1627,7 +1627,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "f2093e7dbb5ec05838a1d975b6d00ca71af6d7ac7bc371b872f444b6892cbfd9"
+hash = "2e5b2f65ecf86698d4e5e681b397b6ea3e46fe94956de5e70f31d50327518d92"
 preserve = true
 
 [[files]]
@@ -2952,6 +2952,10 @@ file = "kubejs/assets/irons_spellbooks/sounds/levitation_cast.ogg"
 hash = "d5e74d510feacbeb5c1bf5cc8d31262cddd25e5815b69d65dd9c0ec79b4cc5d5"
 
 [[files]]
+file = "kubejs/assets/jamp/lang/en_us.json"
+hash = "9584af0762e802038948e56808251236d6170cf18a247ecaa707bef7c2e8490d"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/example_block.png"
 hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
 
@@ -3295,6 +3299,10 @@ hash = "b11498df97489254d1929c4dbb5e28a4d82741d86dc84ae6f1d497fa40857cf0"
 [[files]]
 file = "kubejs/server_scripts/jamp_buildcraft_oil.js"
 hash = "b9537cded6a0e12875aecb5ea1ac5edcc86e88c6c491bc2b2612648759c9897c"
+
+[[files]]
+file = "kubejs/server_scripts/jamp_carryon_draconic.js"
+hash = "b19ebc960a703821e07861f7ec52caed4438d2020f74f4229b5133afcf5a0ecb"
 
 [[files]]
 file = "kubejs/server_scripts/jamp_matc_crystals.js"
@@ -4040,8 +4048,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.7.2.jar"
-hash = "bc636601cdc7e16d430e5869fae0e0a933c4477d747ba7a4f4135638451cb4a1"
+file = "mods/jampcompat-1.7.3.jar"
+hash = "ed3239dd8877fc925ce83624e243eb03d9e50f222cd9a718c280163d4fd743ae"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"
