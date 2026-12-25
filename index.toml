@@ -754,6 +754,10 @@ hash = "12f7829b4f2a7073226189b5d090797ec5c1a6a35ce5767fd22e4afe62cbc646"
 preserve = true
 
 [[files]]
+file = "config/brandon3055/servers/62e5d532-5148-437e-9ce1-d3bab1f39925.dat"
+hash = "da69f0132268f547966cec3b39f8a823c7ee37fdba6b00de100bcdddf506a673"
+
+[[files]]
 file = "config/buildcraftunofficial-client.toml"
 hash = "9322ae55ab7ba18a491a965e208e475fb2cddf0938f8c476851fd623703dd3c4"
 preserve = true
@@ -1359,7 +1363,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "7a570416ccd8eca32104b453ebb73502b82d6734b7070a3afa551355ceaede7c"
+hash = "fc282e498e7fea7d5d6d59384dc6316e958e531e6fdb9d510d1fda94305df45d"
 preserve = true
 
 [[files]]
@@ -1627,7 +1631,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "2e5b2f65ecf86698d4e5e681b397b6ea3e46fe94956de5e70f31d50327518d92"
+hash = "2621d5e443bd154849a83173fa2621b351d6f2480d65ae2be20e12ec5557f53e"
 preserve = true
 
 [[files]]
@@ -3325,6 +3329,10 @@ file = "kubejs/server_scripts/main.js"
 hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
 
 [[files]]
+file = "kubejs/startup_scripts/jamp_awakened_unbreakable.js"
+hash = "7492dac088a2c7fb5bdf68684beed08d59e0b3c4ce45e6eaffc33865db3d4b01"
+
+[[files]]
 file = "kubejs/startup_scripts/jamp_creative_tabs.js"
 hash = "7c0498135f29f934b6322fcf762c6e58267f660a7c1bfe46385f16dc419ff3e6"
 
@@ -4048,8 +4056,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.7.3.jar"
-hash = "ed3239dd8877fc925ce83624e243eb03d9e50f222cd9a718c280163d4fd743ae"
+file = "mods/jampcompat-1.7.4.jar"
+hash = "a0b31cbcf75a95245c53731fd67ddccc7fefe711e42bfd58ff030ed341c151e2"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"

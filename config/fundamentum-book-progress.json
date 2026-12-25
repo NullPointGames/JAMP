@@ -274,7 +274,10 @@
       "supplementaries:red_merchant",
       "minecraft:wither",
       "minecraft:wither_skull",
-      "minecraft:goat"
+      "minecraft:goat",
+      "minecraft:elder_guardian",
+      "minecraft:lightning_bolt",
+      "draconicevolution:draconic_arrow"
     ],
     "pressed": []
   },

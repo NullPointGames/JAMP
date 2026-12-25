@@ -1,5 +1,12 @@
 # JAMP changelog
 
+## 1.0.37 (2026-12-25)
+- Settings changed for: brandon3055, KubeJS scripts, mods
+- Note: Soulbound no longer gives you two of your armor and offhand item when you die.
+Soulbound items in Curios slots stay on you when you die instead of disappearing.
+Soulbound no longer takes durability off gear that runs on power.
+Awakened Supremium armor never breaks now. Supremium armor and below still wear out.
+
 ## 1.0.36 (2026-12-25)
 - Settings changed for: KubeJS scripts, mods
 - Note: Added tooltips for 30 enchantments that never had one, mostly from Forsaken Magic, Fundamentum and the other Thaumaturge addons. Scorching Heat now shows its real name too.
