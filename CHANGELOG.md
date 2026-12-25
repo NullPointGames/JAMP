@@ -1,5 +1,9 @@
 # JAMP changelog
 
+## 1.0.35 (2026-12-24)
+- Settings changed for: mods, xaero
+- Note: Fixed autocrafting jobs getting stuck forever when the items are in a compacting drawer. Refined Storage was counting the same quartz twice, once as blocks and once as loose quartz. Now it counts it once and crafts more if there isn't enough.
+
 ## 1.0.34 (2026-12-24)
 - Settings changed for: KubeJS scripts, mods
 - Note: Fixed the crash when you right-click an energy cable that has a cover on it.

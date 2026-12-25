@@ -265,7 +265,13 @@
       "occultism:wondering_trader",
       "ars_nouveau:orbit",
       "thaumaturge:cultist_ranger",
-      "minecraft:guardian"
+      "minecraft:guardian",
+      "quark:shiba",
+      "ars_nouveau:drygmy",
+      "ars_nouveau:wilden_stalker",
+      "thaumaturgicconcilium:crimson_standard_bearer",
+      "minecraft:horse",
+      "supplementaries:red_merchant"
     ],
     "pressed": []
   },
