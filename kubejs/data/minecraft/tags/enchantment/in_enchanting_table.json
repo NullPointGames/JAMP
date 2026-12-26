@@ -1,0 +1,7 @@
+{
+  "values": [
+    { "id": "thaumictinkerer:final_strike", "required": false },
+    { "id": "thaumictinkerer:vampirism", "required": false },
+    { "id": "forsakenmagic:wrath", "required": false }
+  ]
+}

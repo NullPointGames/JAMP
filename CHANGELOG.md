@@ -1,5 +1,12 @@
 # JAMP changelog
 
+## 1.0.39 (2026-12-26)
+- Settings changed for: KubeJS scripts, mods
+- Note: New recipe: 1 glass bottle + 1 water bucket makes a water bottle, and the bucket stays full. Good for autocrafting potions.
+Fixed the game crashing when you put an enchanted book in a backpack's anvil after rejoining the server.
+Final Strike, Vampirism and Wrath can now come from the enchanting table.
+Arrows shot from your quiver with a Draconic bow no longer pile up as free pickups.
+
 ## 1.0.38 (2026-12-25)
 - Settings changed for: mods
 - Note: The Twilight Forest Uncrafting Table opens now. It was crashing on a Blood Magic recipe.

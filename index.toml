@@ -25,7 +25,7 @@ preserve = true
 
 [[files]]
 file = "config/Mekanism/client.toml"
-hash = "fa311a5086b0cc91ad4ddd1a13d39d841675e9294c70d8366e88526520d276e9"
+hash = "60dbff6f6de50285c7a409af64df3eb5ad299fc4b57fb1829af9730ff5127b56"
 preserve = true
 
 [[files]]
@@ -1631,7 +1631,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "ef384d0da6b648bac6bde59d5307dd7d6939c9a9d849d3b0bb1ddb99cf11e184"
+hash = "3785ad0368fda82fad852bb2881e7b897073a0c4835600c6a08a7d46f13376b6"
 preserve = true
 
 [[files]]
@@ -1677,7 +1677,7 @@ preserve = true
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "ab9463cf70e6cb2c4bf323132452c493baf23560d4c335fdecdc06c30a12a32e"
+hash = "c9a4f98aebf846eeca79a21a40a5a067ba07b0cae29842d7e198c6feb1d9dba6"
 preserve = true
 
 [[files]]
@@ -3293,6 +3293,10 @@ file = "kubejs/data/immersiveengineering/loot_modifiers/trial_vault_blueprint.js
 hash = "27ac6ad8cd3a82ad8ca01441f8153cee3cd2cb77dd18bb69cef5efee0b3289d1"
 
 [[files]]
+file = "kubejs/data/minecraft/tags/enchantment/in_enchanting_table.json"
+hash = "19ff34f8af845629b3a726e6a04eb28c74681d4b623439e1c503fe75a205f349"
+
+[[files]]
 file = "kubejs/data/sophisticatedbackpacks/recipe/magnet_upgrade.json"
 hash = "49bb52a0fa5894c3f2f622e10b83719c27e69d49512d680f1f04b1012c65da0f"
 
@@ -3319,6 +3323,10 @@ hash = "b0b09e3926c0b3dcf97d89b942ac33258196a4452e139e51640df39dd8a09f70"
 [[files]]
 file = "kubejs/server_scripts/jamp_starting_tome.js"
 hash = "9b025feddb22fe9eef10ad265d5785b1c9d33a7da2d44edb3cdea4a7c07a4610"
+
+[[files]]
+file = "kubejs/server_scripts/jamp_water_bottles.js"
+hash = "971a0cdb0e46d8d36035d3ab2265470130d04ca1fb880f5f1df15c2ffa264c9f"
 
 [[files]]
 file = "kubejs/server_scripts/jamp_world_tier_eterna.js"
@@ -4056,8 +4064,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.7.5.jar"
-hash = "5d87d66517b3188e4772b17fec8d35e18f73a8238fb23421ca0844ded9f3ed65"
+file = "mods/jampcompat-1.7.7.jar"
+hash = "aaa606f854e1f7ba92d23e9161b1067cadd98345d1644b83473e86658e610f67"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"
