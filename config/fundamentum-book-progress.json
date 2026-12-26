@@ -277,7 +277,11 @@
       "minecraft:goat",
       "minecraft:elder_guardian",
       "minecraft:lightning_bolt",
-      "draconicevolution:draconic_arrow"
+      "draconicevolution:draconic_arrow",
+      "minecraft:evoker",
+      "minecraft:allay",
+      "naturalist:snail",
+      "minecraft:ravager"
     ],
     "pressed": []
   },

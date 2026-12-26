@@ -6,6 +6,9 @@
         "enable_profiles_ui": {
             "value": false
         },
+        "enable_inventory_buttons": {
+            "value": false
+        },
         "continuous_crafting_saved_value": false
     },
     "AutoRefillSettings": {

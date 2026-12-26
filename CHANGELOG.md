@@ -1,5 +1,14 @@
 # JAMP changelog
 
+## 1.0.38 (2026-12-25)
+- Settings changed for: mods
+- Note: The Twilight Forest Uncrafting Table opens now. It was crashing on a Blood Magic recipe.
+New command: /graves shows the coordinates of your graves that you haven't picked up yet.
+New command for ops: /admingraves shows everyone's.
+Removed the sort and move buttons that showed up on every inventory. R still sorts.
+Looking at an Energy Pylon shows how much power the core really holds, even on a Tier 8 core.
+Power now works on the Draconic Bow.
+
 ## 1.0.37 (2026-12-25)
 - Settings changed for: brandon3055, KubeJS scripts, mods
 - Note: Soulbound no longer gives you two of your armor and offhand item when you die.

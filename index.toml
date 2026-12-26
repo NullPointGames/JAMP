@@ -1363,7 +1363,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "fc282e498e7fea7d5d6d59384dc6316e958e531e6fdb9d510d1fda94305df45d"
+hash = "cab62375a068abca766b0041d93e7e2d972ef13d526692885d20e06abfb774ba"
 preserve = true
 
 [[files]]
@@ -1616,7 +1616,7 @@ preserve = true
 
 [[files]]
 file = "config/inventoryprofilesnext/inventoryprofiles.json"
-hash = "f5ea356f0f7f66d2aa7895ba99e20d5dc4cceba01c9ad52cf043af0aa775a786"
+hash = "23147a5c447d176c47ffb54103d11a29c6c0e361d7ba160d7266b9946ef98f7b"
 preserve = true
 
 [[files]]
@@ -1631,7 +1631,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "2621d5e443bd154849a83173fa2621b351d6f2480d65ae2be20e12ec5557f53e"
+hash = "ef384d0da6b648bac6bde59d5307dd7d6939c9a9d849d3b0bb1ddb99cf11e184"
 preserve = true
 
 [[files]]
@@ -4056,8 +4056,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.7.4.jar"
-hash = "a0b31cbcf75a95245c53731fd67ddccc7fefe711e42bfd58ff030ed341c151e2"
+file = "mods/jampcompat-1.7.5.jar"
+hash = "5d87d66517b3188e4772b17fec8d35e18f73a8238fb23421ca0844ded9f3ed65"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"
