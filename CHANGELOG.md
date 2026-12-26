@@ -1,5 +1,11 @@
 # JAMP changelog
 
+## 1.0.40 (2026-12-26)
+- Settings changed for: mods
+- Note: The backpack's anvil shows the real level cost now instead of "Too Expensive!" when it still works.
+Arrows from the Draconic bows that can't be picked up disappear after 5 seconds.
+Flame arrows and Fire Aspect now hurt the Quicksilver Elemental (it's weak to fire but used to shrug them off).
+
 ## 1.0.39 (2026-12-26)
 - Settings changed for: KubeJS scripts, mods
 - Note: New recipe: 1 glass bottle + 1 water bucket makes a water bottle, and the bucket stays full. Good for autocrafting potions.
