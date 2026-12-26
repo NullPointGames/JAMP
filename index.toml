@@ -1631,7 +1631,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "868ef7566a0a309d91ec1785c97d2982c3e00376f033f61b7eddb115d50fede0"
+hash = "66a22685df74f1ba59cd557d0b12df279e315a37b7550a15c72d68cb58820772"
 preserve = true
 
 [[files]]
@@ -4064,8 +4064,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.7.8.jar"
-hash = "3542e9ddf4e1800fc039f5567aac9213b0455e7386557e6d00a6c97402c9dfdd"
+file = "mods/jampcompat-1.7.9.jar"
+hash = "7c8fd276265dd0200d6189fae1071f5d4807923370a69279a8ba27050dd5e34a"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"

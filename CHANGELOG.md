@@ -1,5 +1,9 @@
 # JAMP changelog
 
+## 1.0.41 (2026-12-26)
+- Settings changed for: mods
+- Note: The Just Dire Things Experience Holder now takes Experience Droplets from pipes, hoppers and exporters (10 XP each).
+
 ## 1.0.40 (2026-12-26)
 - Settings changed for: mods
 - Note: The backpack's anvil shows the real level cost now instead of "Too Expensive!" when it still works.
