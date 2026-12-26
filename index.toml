@@ -146,7 +146,7 @@ hash = "d5bb325da6d3dbaf0015cf02fbd2d708c22fe761232d2b9bb2112e1f187458d2"
 
 [[files]]
 file = "config/akashictome-common.toml"
-hash = "b196f1a6510c850c0c6e39422d544a5fda0b3a119f179d4c8159a315787b1124"
+hash = "5d4483f94245d8d20902d5b037856089406f9996b7728d4fe85448b47a36eaf6"
 
 [[files]]
 file = "config/alchemicalwizardry-client.toml"
@@ -1363,7 +1363,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "cab62375a068abca766b0041d93e7e2d972ef13d526692885d20e06abfb774ba"
+hash = "f8472fd4b01b14ef3a03b1a75d6df3ca2390f93be559cd7256e6c799cd6fa64f"
 preserve = true
 
 [[files]]
@@ -1631,7 +1631,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "66a22685df74f1ba59cd557d0b12df279e315a37b7550a15c72d68cb58820772"
+hash = "af3505a0a4788f8bf73ba16152b731b41d0a7f6f34b558cbde591d0957e049be"
 preserve = true
 
 [[files]]
@@ -3293,6 +3293,10 @@ file = "kubejs/data/immersiveengineering/loot_modifiers/trial_vault_blueprint.js
 hash = "27ac6ad8cd3a82ad8ca01441f8153cee3cd2cb77dd18bb69cef5efee0b3289d1"
 
 [[files]]
+file = "kubejs/data/jamp/function/starter_tome.mcfunction"
+hash = "8eefa3fffce48456c333914d137dab02e371fe826f41a312aca709b18f884403"
+
+[[files]]
 file = "kubejs/data/minecraft/tags/enchantment/in_enchanting_table.json"
 hash = "19ff34f8af845629b3a726e6a04eb28c74681d4b623439e1c503fe75a205f349"
 
@@ -4064,8 +4068,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.7.9.jar"
-hash = "7c8fd276265dd0200d6189fae1071f5d4807923370a69279a8ba27050dd5e34a"
+file = "mods/jampcompat-1.8.0.jar"
+hash = "0e079d2c6268bc85ac019f6bcc124670065c0f06f52ecf187da0bd48e1f52dc1"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"
@@ -4773,6 +4777,10 @@ metafile = true
 file = "mods/thaumaturgic-tinkerer.pw.toml"
 hash = "f35aba39cbf29d74c47a401351142e842b95c0c26eafeb09ac30ddd298d33aca"
 metafile = true
+
+[[files]]
+file = "mods/thaumicscanner-1.0.0.jar"
+hash = "6527ba7cd9a4a8691888bc954d2ff085634fb2fada1a8c014e1aabcaa333bc9a"
 
 [[files]]
 file = "mods/the-twilight-forest.pw.toml"

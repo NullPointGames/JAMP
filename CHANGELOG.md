@@ -1,5 +1,11 @@
 # JAMP changelog
 
+## 1.0.42 (2026-12-26)
+- Settings changed for: akashictome, KubeJS scripts, mods
+- Note: Uncrafting table: every item now uncrafts one way, into what it's normally made from. No more endless loops or swapping cobblestone for rarer stone, and it says "Needs 4 at a time" when a recipe makes 4. Fireworks, chests and RFTools upgrades can be uncrafted too. EMI shows exactly what you get.
+Akashic Tome: takes guide books, spell books and other books you keep, nothing that gets used up. Copies of the same book stack into one entry. A tome with books in it can't be crafted away or used up by accident: take the book out first (sneak and drop it).
+New mod, Thaumic Scanner: items show "Thaumic Scanner: Scanned" or "Not Scanned" in their tooltip, and you can scan things right inside the storage grid by holding the Thaumometer over them. Search $unscanned in the grid to list what's left.
+
 ## 1.0.41 (2026-12-26)
 - Settings changed for: mods
 - Note: The Just Dire Things Experience Holder now takes Experience Droplets from pipes, hoppers and exporters (10 XP each).

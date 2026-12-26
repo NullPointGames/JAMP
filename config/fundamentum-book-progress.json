@@ -281,7 +281,8 @@
       "minecraft:evoker",
       "minecraft:allay",
       "naturalist:snail",
-      "minecraft:ravager"
+      "minecraft:ravager",
+      "minecraft:llama_spit"
     ],
     "pressed": []
   },
