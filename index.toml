@@ -1635,7 +1635,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "5828f97130c65026efa7fe38c1faa64213f5ad311456052406af3099fe75af30"
+hash = "21616acaa09977abd6eb965d8561be951784dbc99004a279fe01e0c306bd3f59"
 preserve = true
 
 [[files]]
@@ -4103,6 +4103,10 @@ metafile = true
 file = "mods/jei.pw.toml"
 hash = "3307107230c2540f7ab5603b72438115ca0de603c0ab1d31588d5eeb0271f56b"
 metafile = true
+
+[[files]]
+file = "mods/jukecraft-dj-1.0.0.jar"
+hash = "241f04c0a5e0b663ab70ff29ef24845fc2239777b6ef9e961077bdf45f7cdbd6"
 
 [[files]]
 file = "mods/just-another-witchery-remake.pw.toml"

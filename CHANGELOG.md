@@ -1,5 +1,13 @@
 # JAMP changelog
 
+## 1.0.47 (2026-12-27)
+- Settings changed for: mods
+- Note: New mod: JukeCraft DJ. A DJ Console that plays your music discs through speakers all over your base, with shuffle, repeat and one screen for every volume.
+8 kinds of speakers: ceiling, wall, bookshelf, tower, pendant, horn, rock and hidden. New ones connect by themselves to your console if it's within 64 blocks. Right-click any of them with a block and it takes on that block's look.
+The Dimensional Radio plays your console's music anywhere, even in other dimensions. Click a console with it to link it, then put it in its own Curios slot. The ; key opens its controls.
+Upgrades for the console: Range (speakers farther away), Dimensional (any distance, any dimension), Disc Storage (27 more discs) and Buff (every disc gives its own buff near the speakers).
+Don't want to hear it? The Muffler block keeps speakers silent around it, and there's a key to mute it just for you.
+
 ## 1.0.46 (2026-12-27)
 - Settings changed for: mods
 - Note: Disassembly and the uncrafting table block almost nothing now. Before, anything a machine makes for less was refused completely (dispensers, hoppers, diamond tools, redstone lamps, doors...). Now those come apart too, and only the parts you would get for free stay behind.
