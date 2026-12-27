@@ -284,7 +284,13 @@
       "minecraft:ravager",
       "minecraft:llama_spit",
       "decocraft:seat",
-      "functionaldeco:seat"
+      "functionaldeco:seat",
+      "thaumaturge:pech",
+      "minecraft:vex",
+      "draconicevolution:guardian_crystal",
+      "draconicevolution:guardian_projectile",
+      "draconicevolution:draconic_guardian",
+      "draconicevolution:guardian_wither"
     ],
     "pressed": []
   },

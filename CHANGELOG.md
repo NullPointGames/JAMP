@@ -1,5 +1,12 @@
 # JAMP changelog
 
+## 1.0.46 (2026-12-27)
+- Settings changed for: mods
+- Note: Disassembly and the uncrafting table block almost nothing now. Before, anything a machine makes for less was refused completely (dispensers, hoppers, diamond tools, redstone lamps, doors...). Now those come apart too, and only the parts you would get for free stay behind.
+Some things need a few at once, because one alone isn't worth a whole part: 4 buckets give 3 iron, 8 planks give 1 log.
+Golden apples can be taken apart again.
+Saddles can be crafted: 3 leather and 1 iron ingot. They come apart into the same.
+
 ## 1.0.45 (2026-12-27)
 - Settings changed for: mods
 - Note: New: the Upgradable Crafting Grid. It starts as a normal Crafting Grid, and upgrades add the Pattern Grid, the Autocrafting Monitor, the Autocrafter Manager and a new Disassembly tab, all in one block.

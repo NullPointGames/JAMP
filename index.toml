@@ -1367,7 +1367,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "9fb0a54e5b336a39cf8cc9d8ed2fae6685bc71040e305994e9f21f452d6f6acb"
+hash = "07bae9b1189ae897f9d37b534a827ada532be51006e444a42f539ff5fb730950"
 preserve = true
 
 [[files]]
@@ -1635,7 +1635,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "5f07fd817d714278b1876790b0fe147ba9e70703be0df60e8044f8868b1c0296"
+hash = "5828f97130c65026efa7fe38c1faa64213f5ad311456052406af3099fe75af30"
 preserve = true
 
 [[files]]
@@ -4091,8 +4091,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.8.4.jar"
-hash = "806205877042939816218e179bc2d6c57841a7a0a55e5178728726d5ffed3ed3"
+file = "mods/jampcompat-1.8.5.jar"
+hash = "08527a2c0342a9a7d69de3de3c24d632bb71b788bd8bf8a5bcbe969277c3bdbc"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"
@@ -4564,8 +4564,8 @@ hash = "d8952c69badc658523be6e3bf61e70ef4b27c362b934087d0cded06744ee1167"
 metafile = true
 
 [[files]]
-file = "mods/refinedstorage-rs-upgradable-1.2.0.jar"
-hash = "201803e58070f83070eb14d18cb7e0d28244b8f28d4e0d517dde0d62f724454a"
+file = "mods/refinedstorage-rs-upgradable-1.2.1.jar"
+hash = "1e260dcd922a6a0edf99599c9243799f986a6d8bf787cb56652637464e724f0a"
 
 [[files]]
 file = "mods/refinedthaumaturge-neoforge-1.21.1-1.0.0.jar"
