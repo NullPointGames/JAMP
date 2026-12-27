@@ -1,5 +1,15 @@
 # JAMP changelog
 
+## 1.0.45 (2026-12-27)
+- Settings changed for: mods
+- Note: New: the Upgradable Crafting Grid. It starts as a normal Crafting Grid, and upgrades add the Pattern Grid, the Autocrafting Monitor, the Autocrafter Manager and a new Disassembly tab, all in one block.
+Disassembly takes items apart into what they were crafted from: a click does one, a shift-click does the whole stack, and it costs no XP. Things a machine makes for less than you would get back are refused. Type $uncraft or $disassemble in a grid to find what comes apart.
+The uncrafting table refuses those same machine-made items now too.
+With a Compacting Upgrade in the drive, one pattern is enough for every size: a pattern for redstone dust lets you craft redstone blocks too.
+The Upgradable Disk Drive takes Drive Expansion Upgrades now. Each one adds a page with room for 8 more disks.
+$uncraft and $unscanned no longer list things that are only craftable, and $not, $not scanned and $notscan work too.
+Decocraft beds act like normal beds during the day.
+
 ## 1.0.44 (2026-12-27)
 - Settings changed for: buildinggadgets2, mods, refinedstorage
 - Note: New mod: RS Upgradable, our own add-on for Refined Storage.

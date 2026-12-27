@@ -1367,7 +1367,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "790bfd7615d23292fab3e7118910b5bc7981a6f64e126390437ef377b96f8079"
+hash = "9fb0a54e5b336a39cf8cc9d8ed2fae6685bc71040e305994e9f21f452d6f6acb"
 preserve = true
 
 [[files]]
@@ -1635,7 +1635,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "3a707037cc959bf9f3b7555ac895222ee3738bea775552851481afa04a55e566"
+hash = "5f07fd817d714278b1876790b0fe147ba9e70703be0df60e8044f8868b1c0296"
 preserve = true
 
 [[files]]
@@ -2078,7 +2078,7 @@ hash = "1c22010588049656a1c063803be32a68ac063652d862393aa40233aa749cd8c4"
 
 [[files]]
 file = "config/ponder-client.toml"
-hash = "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba"
+hash = "f7892742494899f3d7169cbefd1969c7030f1555bfc277e0a0a8fc6b9160b053"
 preserve = true
 
 [[files]]
@@ -3742,8 +3742,8 @@ hash = "b25170711566647d5090290353aba5982d58f83629e36c57dc480bdf70b7a28b"
 metafile = true
 
 [[files]]
-file = "mods/decocraft-functional-1.0.0.jar"
-hash = "5a9519d8487d192e615485711fe37caa5f7c475a9e66a955acbdc68185509a15"
+file = "mods/decocraft-functional-1.0.1.jar"
+hash = "38bc5c30761b8a1c95c06382650f2ef1d5e18df546d916bd4c8a36ed9830a5de"
 
 [[files]]
 file = "mods/decocraft.pw.toml"
@@ -4091,8 +4091,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.8.2.jar"
-hash = "d7fea643a910440e258a78315d81a9bdbefd27d9303922f2da5113871d9daf56"
+file = "mods/jampcompat-1.8.4.jar"
+hash = "806205877042939816218e179bc2d6c57841a7a0a55e5178728726d5ffed3ed3"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"
@@ -4564,8 +4564,8 @@ hash = "d8952c69badc658523be6e3bf61e70ef4b27c362b934087d0cded06744ee1167"
 metafile = true
 
 [[files]]
-file = "mods/refinedstorage-rs-upgradable-1.0.0.jar"
-hash = "0dd0af882d48bc0102936533df4a57331273887e81037d409485f2b304fde19f"
+file = "mods/refinedstorage-rs-upgradable-1.2.0.jar"
+hash = "201803e58070f83070eb14d18cb7e0d28244b8f28d4e0d517dde0d62f724454a"
 
 [[files]]
 file = "mods/refinedthaumaturge-neoforge-1.21.1-1.0.0.jar"
@@ -4806,8 +4806,8 @@ hash = "f35aba39cbf29d74c47a401351142e842b95c0c26eafeb09ac30ddd298d33aca"
 metafile = true
 
 [[files]]
-file = "mods/thaumicscanner-1.1.0.jar"
-hash = "06a43d8336b2e3854c15744f1acbfa543e15bac9dafd8c2f2e2f4d661fa1a159"
+file = "mods/thaumicscanner-1.1.1.jar"
+hash = "6c3ad22bf0b74033cc52bdc6bef0e351b5aabdf414805f998bc793353863f9f8"
 
 [[files]]
 file = "mods/the-twilight-forest.pw.toml"

@@ -283,7 +283,8 @@
       "naturalist:snail",
       "minecraft:ravager",
       "minecraft:llama_spit",
-      "decocraft:seat"
+      "decocraft:seat",
+      "functionaldeco:seat"
     ],
     "pressed": []
   },
