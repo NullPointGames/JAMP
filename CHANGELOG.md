@@ -1,5 +1,14 @@
 # JAMP changelog
 
+## 1.0.43 (2026-12-26)
+- Added: Building Gadget Refined Storage Bridge, Building Gadgets, Framed Block + Building Gadgets Implementation
+- Settings changed for: akashictome, KubeJS scripts, mods, refinedstorage, universalgrid
+- Note: Thaumic Scanner now scans inside every storage screen in the pack: Refined Storage, AE2 terminals, Ars Nouveau Storage Lectern, Occultism storage, Mekanism QIO dashboards, Storage Drawers and Functional Storage. Things that are only craftable (none stored) say so instead of pretending to scan, and $unscanned skips them.
+New search in the Refined Storage grid: type $uncraft to list everything stored that has an uncrafting recipe, even if there isn't enough of it yet.
+Akashic Tome: also takes the Crimson Annales, Ruined Book, Chained Book and Taboo Book. Crimson Rites stays out, reading it uses it up.
+New: Building Gadgets 2, a bridge block that lets the gadgets pull from and return to Refined Storage (hold the gadget, press G, click Bind Inventory, then sneak + right-click the bridge), and copy/paste for FramedBlocks that keeps their camo.
+Enchanting table: 42 more enchants can come up on it, the ones that used to need an Osmotic Enchanter, infusion altar, villager trade or dungeon chest (Thaumaturgic Tinkerer, Forsaken Magic, Twilight Forest, When Dungeons Arise and others). The old ways still work.
+
 ## 1.0.42 (2026-12-26)
 - Settings changed for: akashictome, KubeJS scripts, mods
 - Note: Uncrafting table: every item now uncrafts one way, into what it's normally made from. No more endless loops or swapping cobblestone for rarer stone, and it says "Needs 4 at a time" when a recipe makes 4. Fireworks, chests and RFTools upgrades can be uncrafted too. EMI shows exactly what you get.

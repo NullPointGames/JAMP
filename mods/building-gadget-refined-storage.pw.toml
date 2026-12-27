@@ -1,0 +1,13 @@
+filename = 'buildinggadgetrefinedstorage-0.2.0-SNAPSHOT.jar'
+name = 'Building Gadget Refined Storage Bridge'
+side = 'both'
+
+[download]
+hash = 'fb4ef741475ca16e3765fd74fa82d3ade166aebad7b6645f53d17805f6804681d87318062f5876377cf1105fff9ac3bc46db2c04ad5afa4fced562235e15e0c7'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/YRv1yXzF/versions/krWC2mSv/buildinggadgetrefinedstorage-0.2.0-SNAPSHOT.jar'
+
+[update.modrinth]
+mod-id = 'YRv1yXzF'
+version = 'krWC2mSv'

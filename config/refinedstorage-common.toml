@@ -1,5 +1,5 @@
 #Allowed Values: STRETCH, SMALL, MEDIUM, LARGE, EXTRA_LARGE
-screenSize = "STRETCH"
+screenSize = "EXTRA_LARGE"
 requireEnergy = true
 smoothScrolling = true
 debug = false

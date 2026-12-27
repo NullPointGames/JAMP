@@ -146,7 +146,7 @@ hash = "d5bb325da6d3dbaf0015cf02fbd2d708c22fe761232d2b9bb2112e1f187458d2"
 
 [[files]]
 file = "config/akashictome-common.toml"
-hash = "5d4483f94245d8d20902d5b037856089406f9996b7728d4fe85448b47a36eaf6"
+hash = "e41b0ed42f913c9a96c8c39539f1f1b8e5e350adc4ba37fa02ed0f699aecc39b"
 
 [[files]]
 file = "config/alchemicalwizardry-client.toml"
@@ -1631,7 +1631,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "af3505a0a4788f8bf73ba16152b731b41d0a7f6f34b558cbde591d0957e049be"
+hash = "5855904b523c19166a83bf88631bccb6668280d6d7ee2417f9874735d80e06a5"
 preserve = true
 
 [[files]]
@@ -2120,7 +2120,7 @@ hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
 
 [[files]]
 file = "config/refinedstorage-common.toml"
-hash = "ca8eb8ac3abb2cc18d4daf561acbd9ed36bb3e130c169bf0848753d7c4a86ee0"
+hash = "3f96be3aa04585bb74d262c6db1710eb174fb443a3475f16780eace954752a6d"
 
 [[files]]
 file = "config/refinedstorage_mekanism_integration-common.toml"
@@ -2454,7 +2454,7 @@ hash = "0d549a05737b751577752292e1dc8affc5dbe0b5f2592ba08e5de2ee5753b6a7"
 
 [[files]]
 file = "config/universalgrid-common.toml"
-hash = "6f78d58268396d7d0dcd839e96198b50082c8ca5ae5d21a6a6414ad5b13f3c2b"
+hash = "b767e217a6a314851da164f459f8acbc2e2bd3cc9d7f6a13762e750e7be1941c"
 
 [[files]]
 file = "config/vanilla_structures/placement_structure_config.json5"
@@ -3298,7 +3298,7 @@ hash = "8eefa3fffce48456c333914d137dab02e371fe826f41a312aca709b18f884403"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/enchantment/in_enchanting_table.json"
-hash = "19ff34f8af845629b3a726e6a04eb28c74681d4b623439e1c503fe75a205f349"
+hash = "96c0af1eab17190e93fdf44fffed7d269005c0bbd2f80a0a82002297eac77b60"
 
 [[files]]
 file = "kubejs/data/sophisticatedbackpacks/recipe/magnet_upgrade.json"
@@ -3555,6 +3555,16 @@ metafile = true
 [[files]]
 file = "mods/buildcraft-unofficial.pw.toml"
 hash = "1a976d932af530b0ffd5299111196d4d19faad9232c0004daeb7107ee93630ae"
+metafile = true
+
+[[files]]
+file = "mods/building-gadget-refined-storage.pw.toml"
+hash = "425668137a5a6addcfecac1d591a25b06f2a0418ed75502ae5767985559da5fd"
+metafile = true
+
+[[files]]
+file = "mods/building-gadgets.pw.toml"
+hash = "7b66643800d485db697b817b0bb86299d96d3b4a52a9990ce2f7737e146866aa"
 metafile = true
 
 [[files]]
@@ -3913,6 +3923,11 @@ hash = "9a529937804ebe8b5a1defc3e7b5b66c6f02d79aabf410cd54dc9d1383983f23"
 metafile = true
 
 [[files]]
+file = "mods/framed-block-building-gadgets-implementation.pw.toml"
+hash = "ca6952e460d59773fa8f11aa9aef435d04a8cd52ee91c6e088ff0d98c48d36d3"
+metafile = true
+
+[[files]]
 file = "mods/framedblocks.pw.toml"
 hash = "6391f1fa0d85c50db4009212d6df2f6ecb7d1df20c8a0d18253fe076dd1548a8"
 metafile = true
@@ -4068,8 +4083,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.8.0.jar"
-hash = "0e079d2c6268bc85ac019f6bcc124670065c0f06f52ecf187da0bd48e1f52dc1"
+file = "mods/jampcompat-1.8.1.jar"
+hash = "1351380df146d3dc27f542ecb1c86c827b55032da672f9d930dc97202ef8268f"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"
@@ -4779,8 +4794,8 @@ hash = "f35aba39cbf29d74c47a401351142e842b95c0c26eafeb09ac30ddd298d33aca"
 metafile = true
 
 [[files]]
-file = "mods/thaumicscanner-1.0.0.jar"
-hash = "6527ba7cd9a4a8691888bc954d2ff085634fb2fada1a8c014e1aabcaa333bc9a"
+file = "mods/thaumicscanner-1.1.0.jar"
+hash = "06a43d8336b2e3854c15744f1acbfa543e15bac9dafd8c2f2e2f4d661fa1a159"
 
 [[files]]
 file = "mods/the-twilight-forest.pw.toml"

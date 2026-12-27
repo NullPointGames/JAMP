@@ -1,0 +1,12 @@
+filename = 'framedbg2support-0.1.0.jar'
+name = 'Framed Block + Building Gadgets Implementation'
+side = 'both'
+
+[download]
+hash = '174ffc25ad997fc5a85f6a19d92755c933349e2c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 8193819
+project-id = 1564206
