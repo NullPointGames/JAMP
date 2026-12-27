@@ -20,7 +20,7 @@ autocraftingPreviewStyle = "LIST"
 [controller]
 	# Default: 4000
 	# Range: 1 ~ 9223372036854775807
-	energyCapacity = 1000
+	energyCapacity = 4000
 
 [diskDrive]
 	# Default: 10

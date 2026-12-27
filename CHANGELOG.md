@@ -1,5 +1,21 @@
 # JAMP changelog
 
+## 1.0.44 (2026-12-27)
+- Settings changed for: buildinggadgets2, mods, refinedstorage
+- Note: New mod: RS Upgradable, our own add-on for Refined Storage.
+Upgradable Disk Drive: works like the normal Disk Drive (same disks), plus 4 upgrade slots and its own colored fill bar for each kind of disk: items light blue, fluids dark blue, Mekanism purple, energy red, Ars source pink, essentia gold.
+Compacting Upgrade for the drive: nuggets, ingots and blocks stored in it become one pile. Take out any size, and autocrafting can use any size without a pattern for each conversion. It takes no extra disk space.
+Upgradable Controller: a Controller with 4 slots for Energy Storage Cards (1k, 5k, 10k, 50k, 100k, 1M, 10M, 100M, each made from the one below). It shows how much the whole network uses per tick and turns red if the controller is too small.
+The normal Controller now holds 4,000 FE instead of 1,000. On bigger networks it ran dry every tick, and anything with a Stack Upgrade could quietly stop working.
+EMI now shows how to make Just Dire Things paxels and tool upgrades (smithing table), and how to get the Building Gadgets Template. The Fluid Proxy is hidden, it isn't an item you can have.
+New mod: our own add-on for Decocraft that makes the furniture work, also what you've already placed. The tooltips say what each piece does.
+Storage: closets, kitchen cabinets, fridges, desks, vanities, bedside tables, barrels, safe, cooler, laundry and picnic baskets, mailbox. Pipes, hoppers and Refined Storage can use them, and Decocraft's own lockers and filing cabinets too.
+Cooking: stove and pizza oven (need fuel), grill and hibachi (4 things at once), microwave and toaster. Sinks give water. Trash cans delete the oldest thing when they're full.
+Jukeboxes and record players take and give back discs, and the sewing machine works like a loom.
+Kotatsu: four people can sit around it on the floor. Chairs, stools, swings, floor cushions and loungers can be sat on.
+Decocraft beds: you can click any part of the bed from any side, two people fit side by side in the double, queen and king beds (or one on each bunk), you lie on the mattress, wake up next to the bed, and your spawn point stays after a restart.
+Quark's dog can sit, follow and wander like the regular dog.
+
 ## 1.0.43 (2026-12-26)
 - Added: Building Gadget Refined Storage Bridge, Building Gadgets, Framed Block + Building Gadgets Implementation
 - Settings changed for: akashictome, KubeJS scripts, mods, refinedstorage, universalgrid

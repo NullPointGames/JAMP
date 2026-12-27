@@ -767,6 +767,10 @@ file = "config/buildcraftunofficial-common.toml"
 hash = "8defb33ff7f23e130873c1573815477b069d381102eb4e477a6bf5136fb3b901"
 
 [[files]]
+file = "config/buildinggadgets2-common.toml"
+hash = "596a9276f68bd49ad010420cbcad2c84d093553478fd1f91c3d66579f2416776"
+
+[[files]]
 file = "config/cable_facades-common.toml"
 hash = "bd77c76879bfd3b99f7b35d98c3b2e538edda29908ef4875e1ed5defd6c747ce"
 
@@ -1363,7 +1367,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "f8472fd4b01b14ef3a03b1a75d6df3ca2390f93be559cd7256e6c799cd6fa64f"
+hash = "790bfd7615d23292fab3e7118910b5bc7981a6f64e126390437ef377b96f8079"
 preserve = true
 
 [[files]]
@@ -1561,7 +1565,7 @@ hash = "e4385f30f084b428f1a04df552c4a1e004b3db4548bfd4633dd388cd73e204cc"
 
 [[files]]
 file = "config/inventoryhud-client.toml"
-hash = "4462c5fca63f092bc07ea850b7107d3f8f4b0c4a0b1b81221a7335b814576e3b"
+hash = "9f203209444af6078eaf86bc63d136bedac233beaa31fc7a2741bdca0737221f"
 preserve = true
 
 [[files]]
@@ -1631,7 +1635,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "5855904b523c19166a83bf88631bccb6668280d6d7ee2417f9874735d80e06a5"
+hash = "3a707037cc959bf9f3b7555ac895222ee3738bea775552851481afa04a55e566"
 preserve = true
 
 [[files]]
@@ -2120,7 +2124,7 @@ hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
 
 [[files]]
 file = "config/refinedstorage-common.toml"
-hash = "3f96be3aa04585bb74d262c6db1710eb174fb443a3475f16780eace954752a6d"
+hash = "25c642b070a0b7a8db7c3a90069d37612300448a54259c89de901809e2d4e356"
 
 [[files]]
 file = "config/refinedstorage_mekanism_integration-common.toml"
@@ -2284,7 +2288,7 @@ preserve = true
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "3e9084e6e29c79fa70be0ccac20d26fadd4de9f05e86c604e8a088e5fed6922a"
+hash = "f8566c3758c03f87fe398806271869bc19fbfc2c386ad92026eea195770dcf0a"
 preserve = true
 
 [[files]]
@@ -3738,6 +3742,10 @@ hash = "b25170711566647d5090290353aba5982d58f83629e36c57dc480bdf70b7a28b"
 metafile = true
 
 [[files]]
+file = "mods/decocraft-functional-1.0.0.jar"
+hash = "5a9519d8487d192e615485711fe37caa5f7c475a9e66a955acbdc68185509a15"
+
+[[files]]
 file = "mods/decocraft.pw.toml"
 hash = "477f17cc3a05ed55aec0c438ab38bcdfc368afce81be2804a6c974f1f6a19082"
 metafile = true
@@ -4083,8 +4091,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.8.1.jar"
-hash = "1351380df146d3dc27f542ecb1c86c827b55032da672f9d930dc97202ef8268f"
+file = "mods/jampcompat-1.8.2.jar"
+hash = "d7fea643a910440e258a78315d81a9bdbefd27d9303922f2da5113871d9daf56"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"
@@ -4554,6 +4562,10 @@ metafile = true
 file = "mods/refinedschematics.pw.toml"
 hash = "d8952c69badc658523be6e3bf61e70ef4b27c362b934087d0cded06744ee1167"
 metafile = true
+
+[[files]]
+file = "mods/refinedstorage-rs-upgradable-1.0.0.jar"
+hash = "0dd0af882d48bc0102936533df4a57331273887e81037d409485f2b304fde19f"
 
 [[files]]
 file = "mods/refinedthaumaturge-neoforge-1.21.1-1.0.0.jar"

@@ -99,7 +99,7 @@
 	#Inventory HUD position (Y)
 	# Default: 150
 	# Range: -9999 ~ 9999
-	yPos = 150
+	yPos = 145
 	#Armor HUD vertical align
 	#Allowed Values: TOP, CENTER, BOTTOM
 	armValign = "BOTTOM"
