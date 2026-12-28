@@ -20,7 +20,7 @@ hash = "aa9830dc149e6ff6fe6a68f5ee5f3143918cea6b9547bbb4175575cec52435bc"
 
 [[files]]
 file = "config/InventoryHUD/curios.json"
-hash = "97c67270cbb3dbe05aa4dc35f170539e2bc7cd8e2b4d5ea0c4d7d04bed58fea9"
+hash = "d9391280dec93cbbe7e88dddbe9fc087d78447a2c8edf47e17acf9c7a49f41d8"
 preserve = true
 
 [[files]]
@@ -1367,7 +1367,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "07bae9b1189ae897f9d37b534a827ada532be51006e444a42f539ff5fb730950"
+hash = "25eba4d932110590c28f83a847ca150bcb5c00325387531c8636d2a532f7a083"
 preserve = true
 
 [[files]]
@@ -1635,7 +1635,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "21616acaa09977abd6eb965d8561be951784dbc99004a279fe01e0c306bd3f59"
+hash = "3515ff5069df4f7900280d66e992aee90e9577bf82d3a24086170c6ca7c6f77a"
 preserve = true
 
 [[files]]
@@ -1725,6 +1725,11 @@ preserve = true
 [[files]]
 file = "config/jeresources-common.toml"
 hash = "99cb20d7cd33b3b8cbf747fb026a02f11cec5d14463bd0e6cfa68f37526430f5"
+
+[[files]]
+file = "config/jukecraftdj-client.toml"
+hash = "f1c139acdb551c74dffd870c915d7ea969f30310028e581e4f76e8220196c867"
+preserve = true
 
 [[files]]
 file = "config/justdirethings-client.toml"
@@ -3252,6 +3257,10 @@ file = "kubejs/assets/witchery/sounds/wolf_howl.ogg"
 hash = "90fe4212f55e288b3ec87f0dff1f99f25df3c82592b84574ccb339de0ba22fa2"
 
 [[files]]
+file = "kubejs/client_scripts/jamp_disc_pages.js"
+hash = "a048391792cdf0772f8daeaf3191829b29a1fa6fb3958ed3d8740a027924c767"
+
+[[files]]
 file = "kubejs/client_scripts/jamp_hide_items.js"
 hash = "ce810e8baba0cc6360e563e3a804d454c38da329dc7542ec2b602f0eea7c36b4"
 
@@ -3293,12 +3302,28 @@ file = "kubejs/data/apotheosis/tier_augments/summit/max_eterna.json"
 hash = "69ecda7dd6e6f7226f225a33fcc025889ce365e06b9d1e838f17fb0386d6c6e4"
 
 [[files]]
+file = "kubejs/data/apothic_enchanting/recipe/infusion/music_disc_arcana.json"
+hash = "7247519d23a2cf3dfba87a14761a1dcc0cf2ee8d4d83797357bb95c3ad25e95a"
+
+[[files]]
+file = "kubejs/data/apothic_enchanting/recipe/infusion/music_disc_eterna.json"
+hash = "8b6fb859c8a54ac4bacaa26b1164c9316750e5412506e6b638a901d135650f48"
+
+[[files]]
+file = "kubejs/data/apothic_enchanting/recipe/infusion/music_disc_quanta.json"
+hash = "bd0463ebf66ba149fec1c7486ced2c3de0c3a1f81d362eb2f1b6fdaf501f2e3e"
+
+[[files]]
 file = "kubejs/data/immersiveengineering/loot_modifiers/trial_vault_blueprint.json"
 hash = "27ac6ad8cd3a82ad8ca01441f8153cee3cd2cb77dd18bb69cef5efee0b3289d1"
 
 [[files]]
 file = "kubejs/data/jamp/function/starter_tome.mcfunction"
 hash = "8eefa3fffce48456c333914d137dab02e371fe826f41a312aca709b18f884403"
+
+[[files]]
+file = "kubejs/data/jamp/recipe/music_disc_whispers_of_ice.json"
+hash = "2d1e960a8f640d373fb03621e7f5f2c5bef081e4b9d2889ad0eeab8681e48409"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/enchantment/in_enchanting_table.json"
@@ -4091,8 +4116,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.8.5.jar"
-hash = "08527a2c0342a9a7d69de3de3c24d632bb71b788bd8bf8a5bcbe969277c3bdbc"
+file = "mods/jampcompat-1.8.6.jar"
+hash = "7025eb38d65a110c256c96a9a8d6aaca58784afde11a585d5a28888b19705410"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"
@@ -4105,8 +4130,8 @@ hash = "3307107230c2540f7ab5603b72438115ca0de603c0ab1d31588d5eeb0271f56b"
 metafile = true
 
 [[files]]
-file = "mods/jukecraft-dj-1.0.0.jar"
-hash = "241f04c0a5e0b663ab70ff29ef24845fc2239777b6ef9e961077bdf45f7cdbd6"
+file = "mods/jukecraft-dj-1.0.1.jar"
+hash = "516061de62ca03baaa3e780c6dd1eb82acccc1a8a62f78101c1369858240d344"
 
 [[files]]
 file = "mods/just-another-witchery-remake.pw.toml"
@@ -4419,6 +4444,10 @@ hash = "c02696355a009b7e612eb20dcd414e5a3e0bcde187a2ee796b4676e06b61dd96"
 metafile = true
 
 [[files]]
+file = "mods/obtainable-descriptions-1.0.0.jar"
+hash = "482369540b06c4278b249da94e9388184d1fadea4f3ca725e93a55e2f3913ddc"
+
+[[files]]
 file = "mods/occultism-kubejs.pw.toml"
 hash = "f7483095ff8ba157965c029ba49fb01d29af1ee845300d64e3ce721491fb92c9"
 metafile = true
@@ -4568,8 +4597,8 @@ hash = "d8952c69badc658523be6e3bf61e70ef4b27c362b934087d0cded06744ee1167"
 metafile = true
 
 [[files]]
-file = "mods/refinedstorage-rs-upgradable-1.2.1.jar"
-hash = "1e260dcd922a6a0edf99599c9243799f986a6d8bf787cb56652637464e724f0a"
+file = "mods/refinedstorage-rs-upgradable-1.2.2.jar"
+hash = "c00b342fc36b5ebf81fb9b9b0f564be0615749a90257059519847a3f2c1608fe"
 
 [[files]]
 file = "mods/refinedthaumaturge-neoforge-1.21.1-1.0.0.jar"

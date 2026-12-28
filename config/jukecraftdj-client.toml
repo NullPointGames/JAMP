@@ -1,0 +1,10 @@
+#Don't play any DJ Console's music for me
+mutedForMe = false
+#Where two consoles overlap, only hear the louder one, or your own radio
+oneSongAtATime = true
+#Speakers behind walls are quieter
+wallsMuffle = true
+#Show the name of a song when it starts
+showNowPlaying = true
+#Keep the game's own background music quiet while a DJ Console can be heard
+hushGameMusic = true

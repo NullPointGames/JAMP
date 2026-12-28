@@ -1,5 +1,15 @@
 # JAMP changelog
 
+## 1.0.48 (2026-12-27)
+- Settings changed for: KubeJS scripts, mods
+- Note: New mod: Obtainable Descriptions. Click something in EMI that has no recipe and an Info page tells you how to get it: which chests, mobs, ores, trades or fishing, and how often.
+JukeCraft DJ: every music disc now says what its buff is ("JukeCraft Buff: ..."), in EMI too. Search EMI for $jukecraft buff to see them all.
+The disc that is playing lights up green in the DJ Console and fills up like a loading bar, in the slots and in the song list. The console opens on the page with the disc that is playing.
+Upgradable Crafting Grid: backpacks, Sophisticated chests, barrels and shulker boxes, Traveler's backpacks and storage disks come apart again once they are really empty. Before, any that had been used counted as full.
+Music discs: Whispers of Ice couldn't be found anywhere, now it has a recipe. The Quanta and Arcana discs can be made at a maxed enchanting table: any normal disc becomes Eterna, put that back in for Quanta, and that back in for Arcana.
+Aquariums: right-click with any fish you caught and it goes in, no bucket needed. All 133 Starcatcher catches work, plus cod, salmon, tropical fish, pufferfish and Naturalist's fish. Empty hand takes one back out. Tanks can be as big as you want, one fish per block.
+Aquariums look better too: clear glass, still water, fish wiggle their tails and don't poke through the glass anymore, crabs and snails walk on the floor. Fish that are too big for a small tank are drawn smaller, 3 blocks deep shows all of them full size.
+
 ## 1.0.47 (2026-12-27)
 - Settings changed for: mods
 - Note: New mod: JukeCraft DJ. A DJ Console that plays your music discs through speakers all over your base, with shuffle, repeat and one screen for every volume.
