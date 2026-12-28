@@ -1635,7 +1635,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "3515ff5069df4f7900280d66e992aee90e9577bf82d3a24086170c6ca7c6f77a"
+hash = "4a7af4d5ee7838e25399580fe295fab49c918582f90be3d71287b30c5016c03d"
 preserve = true
 
 [[files]]
@@ -3257,12 +3257,8 @@ file = "kubejs/assets/witchery/sounds/wolf_howl.ogg"
 hash = "90fe4212f55e288b3ec87f0dff1f99f25df3c82592b84574ccb339de0ba22fa2"
 
 [[files]]
-file = "kubejs/client_scripts/jamp_disc_pages.js"
-hash = "a048391792cdf0772f8daeaf3191829b29a1fa6fb3958ed3d8740a027924c767"
-
-[[files]]
 file = "kubejs/client_scripts/jamp_hide_items.js"
-hash = "ce810e8baba0cc6360e563e3a804d454c38da329dc7542ec2b602f0eea7c36b4"
+hash = "2448a0dcf8f4a9c7adc5e3ca7ffc5963c77428c12e96b1e55ac958c2c7a2d41a"
 
 [[files]]
 file = "kubejs/client_scripts/main.js"
@@ -4444,8 +4440,8 @@ hash = "c02696355a009b7e612eb20dcd414e5a3e0bcde187a2ee796b4676e06b61dd96"
 metafile = true
 
 [[files]]
-file = "mods/obtainable-descriptions-1.0.0.jar"
-hash = "482369540b06c4278b249da94e9388184d1fadea4f3ca725e93a55e2f3913ddc"
+file = "mods/obtainable-descriptions-1.0.1.jar"
+hash = "6060e94848a949fa0c3a1f42748a62de03e6b86a79f44534148e214d9aa39b80"
 
 [[files]]
 file = "mods/occultism-kubejs.pw.toml"
@@ -4597,8 +4593,8 @@ hash = "d8952c69badc658523be6e3bf61e70ef4b27c362b934087d0cded06744ee1167"
 metafile = true
 
 [[files]]
-file = "mods/refinedstorage-rs-upgradable-1.2.2.jar"
-hash = "c00b342fc36b5ebf81fb9b9b0f564be0615749a90257059519847a3f2c1608fe"
+file = "mods/refinedstorage-rs-upgradable-1.2.3.jar"
+hash = "d1ff25b8c9ecfff9f261c10b79ed5dd48d2513e342e9d02d6a91d7f888a8cf14"
 
 [[files]]
 file = "mods/refinedthaumaturge-neoforge-1.21.1-1.0.0.jar"

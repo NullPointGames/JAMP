@@ -1,5 +1,14 @@
 # JAMP changelog
 
+## 1.0.49 (2026-12-27)
+- Settings changed for: KubeJS scripts, mods
+- Note: Obtainable Descriptions 1.0.1: the "nobody knows" pages now have answers. About 470 were looked up in the mods' own books and code, and Decocraft, Rechiseled, waxed copper, stripped logs and tree logs explain themselves.
+- Decocraft furniture shows what it costs in the DecoBench, and Raw Material says what to put in the Decomposer.
+- Spawn eggs: mobs drop theirs to a weapon with Capturing, the page shows the odds.
+- Things nothing in the pack gives you (creative-only blocks, unfinished items, parts for mods we don't have) no longer show up in EMI.
+
+RS Upgradable 1.2.3: empty upgrades can be disassembled now, like the Jukebox Upgrades you get from mob backpacks. With a disc still in one it says so and stays whole.
+
 ## 1.0.48 (2026-12-27)
 - Settings changed for: KubeJS scripts, mods
 - Note: New mod: Obtainable Descriptions. Click something in EMI that has no recipe and an Info page tells you how to get it: which chests, mobs, ores, trades or fishing, and how often.
