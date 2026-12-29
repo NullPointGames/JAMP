@@ -1635,7 +1635,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "4a7af4d5ee7838e25399580fe295fab49c918582f90be3d71287b30c5016c03d"
+hash = "428374af47f6e974822599493b3f6d70cd31f71f678a5d490a7101f83a4d64ab"
 preserve = true
 
 [[files]]
@@ -4130,6 +4130,10 @@ file = "mods/jukecraft-dj-1.0.1.jar"
 hash = "516061de62ca03baaa3e780c6dd1eb82acccc1a8a62f78101c1369858240d344"
 
 [[files]]
+file = "mods/jukecraft-dj-1.0.2.jar"
+hash = "cfecca3d50c5eeea7d64a3fa3f23da8156f9b69db0fdef8c6f631bc87d7d9c2f"
+
+[[files]]
 file = "mods/just-another-witchery-remake.pw.toml"
 hash = "21482a8f3f1c5f044f3b0249b993f767b16db718e088607537324bbda022f355"
 metafile = true
@@ -4462,6 +4466,10 @@ metafile = true
 file = "mods/oritech.pw.toml"
 hash = "b9d824295c72a3b61444ae6823512269a5144abcba2593773e534a05552ae097"
 metafile = true
+
+[[files]]
+file = "mods/otterly-ridiculous-1.0.0.jar"
+hash = "8668e964a7062b3574a7d085f5277fcec61ec2aef867b07b667d04de2401634e"
 
 [[files]]
 file = "mods/patchouli.pw.toml"

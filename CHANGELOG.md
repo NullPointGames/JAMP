@@ -1,5 +1,14 @@
 # JAMP changelog
 
+## 1.0.50 (2026-12-28)
+- Settings changed for: mods
+- Note: New mod: Otterly Ridiculous! Otters live by rivers, beaches and swamps. Feed them any raw fish to tame them.
+Right-click your otter to switch between follow, stay and wander. Sneak + right-click to pet it, dye its bandana.
+Wandering otters dance to any music, and find things for you now and then. Dance with them long enough and they bring you music discs!
+Put a normal ladder on the outside of a fish tank and they climb in and play. There are land pieces for the top of the tank, a beach ball, a rubber duck, a hoop and a food bowl.
+Lava otters live in the Nether and swim in lava. Starry otters live in the End, visit on full moon nights, and float. There are 7 advancements too.
+Music disc buffs: listen to a disc for about 10 seconds to get its buff, one buff at a time.
+
 ## 1.0.49 (2026-12-27)
 - Settings changed for: KubeJS scripts, mods
 - Note: Obtainable Descriptions 1.0.1: the "nobody knows" pages now have answers. About 470 were looked up in the mods' own books and code, and Decocraft, Rechiseled, waxed copper, stripped logs and tree logs explain themselves.
