@@ -1,5 +1,12 @@
 # JAMP changelog
 
+## 1.0.52 (2026-12-28)
+- Settings changed for: mods
+- Note: Pets that follow you now come along when you teleport or fly, and you can see them right away. No more invisible dogs and lost otters!
+Otters swim and dance much smoother, get out of boats on their own, and stay where you told them to even when something scares them.
+Look at an otter to see if it's following, staying or wandering.
+EMI tells you which music discs your otters can bring you.
+
 ## 1.0.51 (2026-12-28)
 - Settings changed for: mods
 - Note: Small cleanup: removed an old copy of JukeCraft DJ that came along with the last update.

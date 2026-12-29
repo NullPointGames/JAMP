@@ -1367,7 +1367,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "25eba4d932110590c28f83a847ca150bcb5c00325387531c8636d2a532f7a083"
+hash = "4a4dd6dc7061924cd99a9aeaccf148a15b41294fa63148b4729771a56564625a"
 preserve = true
 
 [[files]]
@@ -1635,7 +1635,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "428374af47f6e974822599493b3f6d70cd31f71f678a5d490a7101f83a4d64ab"
+hash = "ed462de544e4c48c5b077e74ad7c413c9665f5ef6f588ffa5f64c5e7571ad8c7"
 preserve = true
 
 [[files]]
@@ -2293,7 +2293,7 @@ preserve = true
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "f8566c3758c03f87fe398806271869bc19fbfc2c386ad92026eea195770dcf0a"
+hash = "94912b41b1665cc826fa70a6664a2f8ca271760821729eae6f00816875e9f041"
 preserve = true
 
 [[files]]
@@ -4112,8 +4112,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.8.6.jar"
-hash = "7025eb38d65a110c256c96a9a8d6aaca58784afde11a585d5a28888b19705410"
+file = "mods/jampcompat-1.8.7.jar"
+hash = "2b4267e01e789080be96a969ee6869c223d131ac35dd6fcd983ce4352c5298f5"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"
@@ -4440,8 +4440,8 @@ hash = "c02696355a009b7e612eb20dcd414e5a3e0bcde187a2ee796b4676e06b61dd96"
 metafile = true
 
 [[files]]
-file = "mods/obtainable-descriptions-1.0.1.jar"
-hash = "6060e94848a949fa0c3a1f42748a62de03e6b86a79f44534148e214d9aa39b80"
+file = "mods/obtainable-descriptions-1.0.2.jar"
+hash = "95be081dd52f7728ffda2a498615574383505cac9e3af26a43cecc4e869b5201"
 
 [[files]]
 file = "mods/occultism-kubejs.pw.toml"
@@ -4464,8 +4464,8 @@ hash = "b9d824295c72a3b61444ae6823512269a5144abcba2593773e534a05552ae097"
 metafile = true
 
 [[files]]
-file = "mods/otterly-ridiculous-1.0.0.jar"
-hash = "8668e964a7062b3574a7d085f5277fcec61ec2aef867b07b667d04de2401634e"
+file = "mods/otterly-ridiculous-1.0.1.jar"
+hash = "0671b0540fc5eb6c964ddd867f1e59cf56a5df92c32a271144c51f05b001686e"
 
 [[files]]
 file = "mods/patchouli.pw.toml"
