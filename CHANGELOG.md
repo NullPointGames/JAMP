@@ -1,5 +1,12 @@
 # JAMP changelog
 
+## 1.0.53 (2026-12-29)
+- Settings changed for: mods
+- Note: Otters have furniture now! A clam bed to sleep in, a little boat, a sand castle (there can only be one king), a slide that ends in the water, and a beach umbrella to lie under. Put them on the land pieces, the dock or the floor, and otters that wander around will use them. Dye changes the color.
+And they have OUTFITS! 22 hats, glasses and clothes: top hats, crowns, pirates, Santa, sunglasses, sweaters, Hawaiian shirts, capes, tuxedos, tutus, a fish as a hat... Right-click your otter with it, shears take it off again. Most of them can be dyed like leather armor.
+Two new advancements for well-dressed and well-rested otters.
+Otters only leave a tank when it has a ladder.
+
 ## 1.0.52 (2026-12-28)
 - Settings changed for: mods
 - Note: Pets that follow you now come along when you teleport or fly, and you can see them right away. No more invisible dogs and lost otters!

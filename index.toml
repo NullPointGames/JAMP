@@ -4464,8 +4464,8 @@ hash = "b9d824295c72a3b61444ae6823512269a5144abcba2593773e534a05552ae097"
 metafile = true
 
 [[files]]
-file = "mods/otterly-ridiculous-1.0.1.jar"
-hash = "0671b0540fc5eb6c964ddd867f1e59cf56a5df92c32a271144c51f05b001686e"
+file = "mods/otterly-ridiculous-1.1.0.jar"
+hash = "eac9399b6d0fc65c5bc79204636dd242173089a35efaedf85cff6ba691d160b4"
 
 [[files]]
 file = "mods/patchouli.pw.toml"
