@@ -4126,10 +4126,6 @@ hash = "3307107230c2540f7ab5603b72438115ca0de603c0ab1d31588d5eeb0271f56b"
 metafile = true
 
 [[files]]
-file = "mods/jukecraft-dj-1.0.1.jar"
-hash = "516061de62ca03baaa3e780c6dd1eb82acccc1a8a62f78101c1369858240d344"
-
-[[files]]
 file = "mods/jukecraft-dj-1.0.2.jar"
 hash = "cfecca3d50c5eeea7d64a3fa3f23da8156f9b69db0fdef8c6f631bc87d7d9c2f"
 

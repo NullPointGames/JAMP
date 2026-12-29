@@ -1,5 +1,9 @@
 # JAMP changelog
 
+## 1.0.51 (2026-12-28)
+- Settings changed for: mods
+- Note: Small cleanup: removed an old copy of JukeCraft DJ that came along with the last update.
+
 ## 1.0.50 (2026-12-28)
 - Settings changed for: mods
 - Note: New mod: Otterly Ridiculous! Otters live by rivers, beaches and swamps. Feed them any raw fish to tame them.
