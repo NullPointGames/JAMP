@@ -1,5 +1,15 @@
 # JAMP changelog
 
+## 1.0.54 (2026-12-29)
+- Settings changed for: mods
+- Note: The otters have their own tank now! Otter Tanks can be any size, and they keep what's inside when you break them. Right-click an old Starcatcher aquarium with an Otter Tank and the whole thing turns into one, fish and all.
+Glass: click it with a glass block for another style, tinted glass to make it dark, dye for color. Click the frame with any block for new trim.
+Every creature can leave a tiny one behind when you beat it yourself. The tougher and rarer it is, the better the odds, and a boss always does. Put them in your tank: water creatures in water, land creatures in a dry tank (use a sponge), Nether creatures in lava. Bosses go anywhere, and do something else in each.
+You see where things go before you click: sneak + scroll moves it deeper or closer, Ctrl + scroll turns it.
+Tank Chisel: carve your own mountains and caves inside. Miniatures: 36 little buildings, from a lighthouse to the Lich Tower. Backdrops: 19 animated pictures for the walls. None of it gets used up.
+Otters have a wizard hat and robe, and show off little tricks in their outfits. They move smoother, and their paws don't go through their faces anymore.
+The server doesn't crash anymore when somebody leaves in the middle of the Knight Phantom fight. Whoever left still gets their loot.
+
 ## 1.0.53 (2026-12-29)
 - Settings changed for: mods
 - Note: Otters have furniture now! A clam bed to sleep in, a little boat, a sand castle (there can only be one king), a slide that ends in the water, and a beach umbrella to lie under. Put them on the land pieces, the dock or the floor, and otters that wander around will use them. Dye changes the color.

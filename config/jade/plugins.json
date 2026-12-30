@@ -312,6 +312,9 @@
   "jadeaddons": {
     "equipment_requirement": ""
   },
+  "otterlyridiculous": {
+    "mode": true
+  },
   "witchery": {
     "cauldron_brew": true
   },

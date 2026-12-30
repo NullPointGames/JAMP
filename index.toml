@@ -1635,7 +1635,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "ed462de544e4c48c5b077e74ad7c413c9665f5ef6f588ffa5f64c5e7571ad8c7"
+hash = "67b852d803ee2ce1e64ca98ec670acec79f2ef07b0b97731989568d04cb7c6bb"
 preserve = true
 
 [[files]]
@@ -1676,12 +1676,12 @@ preserve = true
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "0051046b0be5d87f8bbe8c7730311a7641eca55635f49a59001fa63b68f5c172"
+hash = "16465381940b73fff60acae5a5423b9048edbd69f69a719b1d6cbe779b5ed561"
 preserve = true
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "c9a4f98aebf846eeca79a21a40a5a067ba07b0cae29842d7e198c6feb1d9dba6"
+hash = "efc7c3d77fe85a76dea6fd2ebf30bb1224d922a1fee90817a7f0ead5bfb0660a"
 preserve = true
 
 [[files]]
@@ -4112,8 +4112,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.8.7.jar"
-hash = "2b4267e01e789080be96a969ee6869c223d131ac35dd6fcd983ce4352c5298f5"
+file = "mods/jampcompat-1.8.8.jar"
+hash = "66a8dab37e71d659d3f576708190b63f442f20f9900112b2ea290df597f8f164"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"
@@ -4464,8 +4464,8 @@ hash = "b9d824295c72a3b61444ae6823512269a5144abcba2593773e534a05552ae097"
 metafile = true
 
 [[files]]
-file = "mods/otterly-ridiculous-1.1.0.jar"
-hash = "eac9399b6d0fc65c5bc79204636dd242173089a35efaedf85cff6ba691d160b4"
+file = "mods/otterly-ridiculous-1.2.0.jar"
+hash = "95a0a36feca88cf0c64938c71693f83746f328bc4fb37f0504ff5a6c077d1fab"
 
 [[files]]
 file = "mods/patchouli.pw.toml"
