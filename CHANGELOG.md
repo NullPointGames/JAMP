@@ -1,5 +1,15 @@
 # JAMP changelog
 
+## 1.0.55 (2026-12-30)
+- Settings changed for: mods
+- Note: Otterly Ridiculous 1.3.0
+- New: the Pet Bell (5 gold ingots, a stick, an iron nugget). Ring it and you get a list of all your tamed pets from any mod. Click one and it comes to you, from anywhere. Sneak and ring to call everyone who follows you. A pet shows up on the list once you've been near it.
+- Starry otters are rare visitors in the Overworld now: one at a time, only on some full moon nights. If nobody tames them they fly home in the morning.
+- New advancement: You Rang?
+Fixes
+- DJ table: discs on hidden pages don't light up green anymore.
+- Draconic Evolution's death messages read properly now.
+
 ## 1.0.54 (2026-12-29)
 - Settings changed for: mods
 - Note: The otters have their own tank now! Otter Tanks can be any size, and they keep what's inside when you break them. Right-click an old Starcatcher aquarium with an Otter Tank and the whole thing turns into one, fish and all.

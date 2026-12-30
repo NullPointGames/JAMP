@@ -1367,7 +1367,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "4a4dd6dc7061924cd99a9aeaccf148a15b41294fa63148b4729771a56564625a"
+hash = "0d5941eace18c475d3cf6c1b278fe9b2cfc251cd733d99b20aeb265077871e1b"
 preserve = true
 
 [[files]]
@@ -1620,7 +1620,7 @@ preserve = true
 
 [[files]]
 file = "config/inventoryprofilesnext/inventoryprofiles.json"
-hash = "23147a5c447d176c47ffb54103d11a29c6c0e361d7ba160d7266b9946ef98f7b"
+hash = "f14fc16bac03bcc84e00e478712032f16b9e10de067874528a9ef4ede43679b5"
 preserve = true
 
 [[files]]
@@ -1635,7 +1635,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "67b852d803ee2ce1e64ca98ec670acec79f2ef07b0b97731989568d04cb7c6bb"
+hash = "33dc90d6629873af8fa593f781dafb4c6a89c415655416268460cf761c192db3"
 preserve = true
 
 [[files]]
@@ -1676,12 +1676,12 @@ preserve = true
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "16465381940b73fff60acae5a5423b9048edbd69f69a719b1d6cbe779b5ed561"
+hash = "fd1c5efc72c1aa2b5de93c1f14d375a780d8ae451b69d07b3a645cab0df8109e"
 preserve = true
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "efc7c3d77fe85a76dea6fd2ebf30bb1224d922a1fee90817a7f0ead5bfb0660a"
+hash = "e53347862f46d266256b71ed2de3a79a65c30992322eb05809d27cdf91055685"
 preserve = true
 
 [[files]]
@@ -4112,8 +4112,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.8.8.jar"
-hash = "66a8dab37e71d659d3f576708190b63f442f20f9900112b2ea290df597f8f164"
+file = "mods/jampcompat-1.8.9.jar"
+hash = "71e0d4467ec77e43644c858fa760d3c717a86fcf2a30477c75f45ff51354418d"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"
@@ -4464,8 +4464,8 @@ hash = "b9d824295c72a3b61444ae6823512269a5144abcba2593773e534a05552ae097"
 metafile = true
 
 [[files]]
-file = "mods/otterly-ridiculous-1.2.0.jar"
-hash = "95a0a36feca88cf0c64938c71693f83746f328bc4fb37f0504ff5a6c077d1fab"
+file = "mods/otterly-ridiculous-1.3.0.jar"
+hash = "cd349d2107b1cc63fb0909449ff81eb0771ddb20ca18579faeda7a2e8b9c3c08"
 
 [[files]]
 file = "mods/patchouli.pw.toml"

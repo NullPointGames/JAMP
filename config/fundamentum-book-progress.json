@@ -293,7 +293,10 @@
       "draconicevolution:guardian_wither",
       "starcatcher:tackle_box_boat",
       "otterlyridiculous:otter",
-      "otterlyridiculous:toy"
+      "otterlyridiculous:toy",
+      "naturalist:bird",
+      "minecraft:polar_bear",
+      "minecraft:snow_golem"
     ],
     "pressed": []
   },

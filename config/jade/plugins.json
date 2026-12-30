@@ -313,7 +313,8 @@
     "equipment_requirement": ""
   },
   "otterlyridiculous": {
-    "mode": true
+    "mode": true,
+    "tank": true
   },
   "witchery": {
     "cauldron_brew": true
