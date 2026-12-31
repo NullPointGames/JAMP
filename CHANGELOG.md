@@ -1,5 +1,13 @@
 # JAMP changelog
 
+## 1.0.56 (2026-12-30)
+- Settings changed for: mods
+- Note: RS Upgradable: the Upgradable Wireless Grid (same upgrades as the block), an Upgradable Antenna with range cards from 100 blocks to every dimension, a charging card, and an Upgradable Interface that joins your network from anywhere: right-click an antenna that has an Interdimensional Range Card with a second one, then put that second card in the Interface.
+JukeCraft DJ: playlists. Make as many as you like, add songs with +, drag them into order.
+Otters don't poke through the tank glass anymore.
+Backpack anvil: holding backspace or typing fast doesn't bring letters back anymore.
+Slabs, stairs and walls made of Forestry leaves aren't purple and black anymore, and looking at them in EMI doesn't slow the game down or fill the log.
+
 ## 1.0.55 (2026-12-30)
 - Settings changed for: mods
 - Note: Otterly Ridiculous 1.3.0

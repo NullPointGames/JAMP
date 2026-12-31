@@ -1635,7 +1635,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "33dc90d6629873af8fa593f781dafb4c6a89c415655416268460cf761c192db3"
+hash = "97fd0f8b422ce8572dc3e793888eedd454185c2bca70818b573fa9140f6f6ff6"
 preserve = true
 
 [[files]]
@@ -2293,7 +2293,7 @@ preserve = true
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "94912b41b1665cc826fa70a6664a2f8ca271760821729eae6f00816875e9f041"
+hash = "de05d0ff784486be5cdc2687397ce1bf30dc6874c727cedb627dc13b0fc01940"
 preserve = true
 
 [[files]]
@@ -4112,8 +4112,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.8.9.jar"
-hash = "71e0d4467ec77e43644c858fa760d3c717a86fcf2a30477c75f45ff51354418d"
+file = "mods/jampcompat-1.8.10.jar"
+hash = "308daf0cb1940ccb4e0e5b10168f1eaaee6b1775b0902f1e7b493d07a55dc2d8"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"
@@ -4126,8 +4126,8 @@ hash = "3307107230c2540f7ab5603b72438115ca0de603c0ab1d31588d5eeb0271f56b"
 metafile = true
 
 [[files]]
-file = "mods/jukecraft-dj-1.0.2.jar"
-hash = "cfecca3d50c5eeea7d64a3fa3f23da8156f9b69db0fdef8c6f631bc87d7d9c2f"
+file = "mods/jukecraft-dj-1.1.0.jar"
+hash = "2d408c094259df5641dcae9374eae343bb03a86d711ba3887c742b2ab8ea0f5a"
 
 [[files]]
 file = "mods/just-another-witchery-remake.pw.toml"
@@ -4464,8 +4464,8 @@ hash = "b9d824295c72a3b61444ae6823512269a5144abcba2593773e534a05552ae097"
 metafile = true
 
 [[files]]
-file = "mods/otterly-ridiculous-1.3.0.jar"
-hash = "cd349d2107b1cc63fb0909449ff81eb0771ddb20ca18579faeda7a2e8b9c3c08"
+file = "mods/otterly-ridiculous-1.3.1.jar"
+hash = "3f7a059778ee9d1af7226bc1008bd096c37adad81b47759407283101ab568e99"
 
 [[files]]
 file = "mods/patchouli.pw.toml"
@@ -4597,8 +4597,8 @@ hash = "d8952c69badc658523be6e3bf61e70ef4b27c362b934087d0cded06744ee1167"
 metafile = true
 
 [[files]]
-file = "mods/refinedstorage-rs-upgradable-1.2.3.jar"
-hash = "d1ff25b8c9ecfff9f261c10b79ed5dd48d2513e342e9d02d6a91d7f888a8cf14"
+file = "mods/refinedstorage-rs-upgradable-1.3.0.jar"
+hash = "dcbb1a1e10b6a484e7b2b49b497cf231ef342cc4877fdbb44a8ec024f1919704"
 
 [[files]]
 file = "mods/refinedthaumaturge-neoforge-1.21.1-1.0.0.jar"
