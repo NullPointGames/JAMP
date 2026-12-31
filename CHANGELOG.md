@@ -1,5 +1,12 @@
 # JAMP changelog
 
+## 1.0.57 (2026-12-31)
+- Settings changed for: mods, universalgrid
+- Note: - Uncrafting: a wireless grid that you have used, charged or bound comes apart now. Things inside of it still have to come out first.
+- Otter Tank: backdrops show up on tanks that stand against a wall now. With a backdrop in your hand you see the picture on the wall before you click.
+- Otter Tank: coral blocks go in as little blocks. They used to cover the floor.
+- Nine backdrops have their real names now.
+
 ## 1.0.56 (2026-12-30)
 - Settings changed for: mods
 - Note: RS Upgradable: the Upgradable Wireless Grid (same upgrades as the block), an Upgradable Antenna with range cards from 100 blocks to every dimension, a charging card, and an Upgradable Interface that joins your network from anywhere: right-click an antenna that has an Interdimensional Range Card with a second one, then put that second card in the Interface.
