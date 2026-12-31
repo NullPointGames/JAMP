@@ -1,5 +1,12 @@
 # JAMP changelog
 
+## 1.0.58 (2026-12-31)
+- Settings changed for: mods
+- Note: - Tiny creatures: one of each. More than a hundred of them looked just like another one under a slightly different name, and those leave the one that they look like now. Tiny ones that you already have take the right name by themselves.
+- Things that aren't creatures (portals, crossbows, test dummies) don't leave tiny ones anymore.
+- Crimson cultists and a few others wear their real armor and weapons as tiny ones, so you can tell them apart.
+- The Ice Spider and the Block and Chain Goblin were invisible as tiny ones. Not anymore.
+
 ## 1.0.57 (2026-12-31)
 - Settings changed for: mods, universalgrid
 - Note: - Uncrafting: a wireless grid that you have used, charged or bound comes apart now. Things inside of it still have to come out first.
