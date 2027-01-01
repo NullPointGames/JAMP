@@ -25,7 +25,7 @@ preserve = true
 
 [[files]]
 file = "config/Mekanism/client.toml"
-hash = "60dbff6f6de50285c7a409af64df3eb5ad299fc4b57fb1829af9730ff5127b56"
+hash = "61368dd75f1c6662bfc2ccc2cc227736a83caabdad26afb3f1e9491960e056c1"
 preserve = true
 
 [[files]]
@@ -1367,7 +1367,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "9caa412d6ba0be830c099ab29d9f5dc4f923d15f680ccd2bb20a42e95f1c3183"
+hash = "457a3e9bf98caf763abe4c37db18a87092981779f2f70b23f053111cd2f94e07"
 preserve = true
 
 [[files]]
@@ -1635,7 +1635,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "88d926568be05b816367cf8acf6edbf79310114e623e9879133b3fa2ef6a9a39"
+hash = "5e3c2781ff980181ff66e6756479eee0a5bcfc3b0c2dd6351746787328354404"
 preserve = true
 
 [[files]]
@@ -3763,8 +3763,8 @@ hash = "b25170711566647d5090290353aba5982d58f83629e36c57dc480bdf70b7a28b"
 metafile = true
 
 [[files]]
-file = "mods/decocraft-functional-1.0.1.jar"
-hash = "38bc5c30761b8a1c95c06382650f2ef1d5e18df546d916bd4c8a36ed9830a5de"
+file = "mods/decocraft-functional-1.0.2.jar"
+hash = "f7dffec452538d1a258c09881c8acf9049d07fea0f5ea6fd2bf6f1a6c53a1991"
 
 [[files]]
 file = "mods/decocraft.pw.toml"
@@ -4112,8 +4112,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.8.12.jar"
-hash = "fc16dcb5ee5687d63f41e0ecc775594da39ec63c3efc3116ab95e7833aee4b79"
+file = "mods/jampcompat-1.8.13.jar"
+hash = "e060a28bdd3e8a21280ad5ccadcb5522ca93134bbb1645cd0fe4ce8dd9f7150a"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"
@@ -4440,8 +4440,8 @@ hash = "c02696355a009b7e612eb20dcd414e5a3e0bcde187a2ee796b4676e06b61dd96"
 metafile = true
 
 [[files]]
-file = "mods/obtainable-descriptions-1.0.2.jar"
-hash = "95be081dd52f7728ffda2a498615574383505cac9e3af26a43cecc4e869b5201"
+file = "mods/obtainable-descriptions-1.0.3.jar"
+hash = "092654be71dbb218fb8c3c9f6aad09c8bb803cc5e39c022421518fb0e9c8c820"
 
 [[files]]
 file = "mods/occultism-kubejs.pw.toml"
@@ -4464,8 +4464,8 @@ hash = "b9d824295c72a3b61444ae6823512269a5144abcba2593773e534a05552ae097"
 metafile = true
 
 [[files]]
-file = "mods/otterly-ridiculous-1.5.0.jar"
-hash = "0a86b476977a3ecd4998ac8737ea884f301f2825c96134342b1d2d572d8b69e3"
+file = "mods/otterly-ridiculous-1.6.0.jar"
+hash = "c1905fdb5af353b31188ad5f2e2176bce39a4beaa095cdd5f8a42386e0eae8a8"
 
 [[files]]
 file = "mods/patchouli.pw.toml"
@@ -4597,8 +4597,8 @@ hash = "d8952c69badc658523be6e3bf61e70ef4b27c362b934087d0cded06744ee1167"
 metafile = true
 
 [[files]]
-file = "mods/refinedstorage-rs-upgradable-1.3.2.jar"
-hash = "c50c3ab737b9a9e6b88e7a14a549f2657a441aa0664f0ee63f4d6a67fb0bece3"
+file = "mods/refinedstorage-rs-upgradable-1.3.3.jar"
+hash = "cee92d26381512acbb181b95de010e9837ae4dbdb559133112aba179204e7551"
 
 [[files]]
 file = "mods/refinedthaumaturge-neoforge-1.21.1-1.0.0.jar"

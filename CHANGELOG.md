@@ -1,5 +1,29 @@
 # JAMP changelog
 
+## 1.0.60 (2027-01-01)
+- Settings changed for: mods
+- Note: Otterly Ridiculous:
+Nothing is free anymore. Clothes and backdrops are made in a loom now: open one and click the tab with the beanie. Pick something and take it, the loom gets what it needs out of your inventory. Toys stay on the crafting table.
+Tank Chisel, bits: everything you make costs bits. Right click blocks in the workshop to grind them up (Shift and right click for the whole stack), or right click the chisel with them in your inventory. Only Minecraft's own basic blocks work (stone, dirt, sand, wood and the like), nothing from mods. One gives 4,096 bits, and every pixel you build takes one. What the bits turn into can be any block you have with you. You see the price before you press Create.
+Tank Chisel, colors: put red, green and blue dye in it and mix any color you want. The color goes over whatever block is in the slot, so oak planks and red make red planks. Click the color again for none. Without one of the three dyes you only get what the other two can make, and every colored pixel uses up a bit of dye.
+Miniatures are made with the chisel now: open it, press Load and click Miniatures. Create one as it is, or change it first.
+Creations, miniatures and backdrops are used up when you put them in a tank. Sneak with an empty hand and right click to take them out again in one piece.
+The chisel doesn't carve inside of the tank anymore, a right click always opens the workshop. What you carved before stays. You can take it out like everything else, and then go on with it in the workshop.
+Tank Chisel, save and load: give your model a name and press Save, then find it again under Load. Your models are there in every world and on every server.
+Tank Chisel, paint: turn on the brush and nothing gets added or removed anymore. With a color you draw on what's there and it keeps its texture, with a block you turn it into that block. Hold the button down to draw. Shift and click paints everything that belongs together.
+Tank Chisel, moving: W, A, S and D move you around the model.
+Tank Chisel, building straight: new pieces line up with the one they stand on. Before you click you see the block, its shadow on the ground, and a small view from the side. Lining up and the small view can be switched off.
+New: the Little Lava Pool, for the floor of a dry tank. It glows.
+Boats: a click puts one on the water, sneak and click puts it on the bottom.
+RS add-on:
+Upgradable Controllers, Crafting Grids and Antennas come in 16 colors now. Sneak and use a dye on one, or craft them together.
+Everything that was dyed or waxed can be taken apart in the Disassembly tab: colored grids and machines, lamps, pots, glass and about 1,400 more. You get the parts of the plain one, the dye is gone. Drawer Controllers, floating flowers and a few more work too.
+Machines and crystals you've used can be taken apart too, as long as nothing is left inside. That failed for about 420 blocks, like the Draconic crystals. Any energy still in them is gone.
+Decocraft:
+Things on low tables stand on the table now and don't float above it.
+Item descriptions:
+The ones that tell you where to find something were all written again. They sound like somebody talking to you now.
+
 ## 1.0.59 (2027-01-01)
 - Settings changed for: mods, naturalist, universalgrid
 - Note: Otters, all over the place:

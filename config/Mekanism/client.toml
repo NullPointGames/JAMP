@@ -117,9 +117,9 @@
 	#The last position the Confirmation window was in when it was closed.
 	[window.confirmation]
 		#The x component of this window's last position.
-		x = 2147483647
+		x = 18
 		#The y component of this window's last position.
-		y = 2147483647
+		y = 90
 
 	#The last position the Crafting window was in when it was closed, and whether it was pinned.
 	[window.crafting0]
@@ -172,7 +172,7 @@
 	#The last position the Side Config window was in when it was closed, and whether it was pinned.
 	[window.side_config]
 		#The x component of this window's last position.
-		x = 11
+		x = 12
 		#The y component of this window's last position.
 		y = 15
 		#Determines whether this window is pinned, and should open automatically when the GUI is reopened.
