@@ -2,8 +2,8 @@
 	remove_all_bugs = false
 
 	[disable_mobs.aquatic_mobs]
-		great_white_shark_removed = true
-		whale_removed = true
+		great_white_shark_removed = false
+		whale_removed = false
 		anglerfish_removed = false
 		bass_removed = false
 		blobfish_removed = false

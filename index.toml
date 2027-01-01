@@ -1367,7 +1367,7 @@ hash = "4c95d39630aaa2e9761c30a587ed28082836dda8cc4fc3d5deabec904199655e"
 
 [[files]]
 file = "config/fundamentum-book-progress.json"
-hash = "0d5941eace18c475d3cf6c1b278fe9b2cfc251cd733d99b20aeb265077871e1b"
+hash = "9caa412d6ba0be830c099ab29d9f5dc4f923d15f680ccd2bb20a42e95f1c3183"
 preserve = true
 
 [[files]]
@@ -1635,7 +1635,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "ada693bee9335206a54ffc1c74a57ca8e7ce6f5fe48ca196aa3a513be8889f41"
+hash = "88d926568be05b816367cf8acf6edbf79310114e623e9879133b3fa2ef6a9a39"
 preserve = true
 
 [[files]]
@@ -1974,7 +1974,7 @@ preserve = true
 
 [[files]]
 file = "config/naturalist-server.toml"
-hash = "fbce4b8add024e0bd2236ea8aedd9d17af685e4f7203f9530f2c389eb4532b15"
+hash = "de5aac89ad69c29b536cf484000f1dd7b0f2f96b6be8737f249d7ee1fb5a7776"
 
 [[files]]
 file = "config/naturescompass-client.toml"
@@ -2463,7 +2463,7 @@ hash = "0d549a05737b751577752292e1dc8affc5dbe0b5f2592ba08e5de2ee5753b6a7"
 
 [[files]]
 file = "config/universalgrid-common.toml"
-hash = "b7b4d37123267480cf3cda80765c2370a60f6289576acc19ee97cacf4c1a1cae"
+hash = "6f78d58268396d7d0dcd839e96198b50082c8ca5ae5d21a6a6414ad5b13f3c2b"
 
 [[files]]
 file = "config/vanilla_structures/placement_structure_config.json5"
@@ -4112,8 +4112,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.8.10.jar"
-hash = "308daf0cb1940ccb4e0e5b10168f1eaaee6b1775b0902f1e7b493d07a55dc2d8"
+file = "mods/jampcompat-1.8.12.jar"
+hash = "fc16dcb5ee5687d63f41e0ecc775594da39ec63c3efc3116ab95e7833aee4b79"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"
@@ -4464,8 +4464,8 @@ hash = "b9d824295c72a3b61444ae6823512269a5144abcba2593773e534a05552ae097"
 metafile = true
 
 [[files]]
-file = "mods/otterly-ridiculous-1.3.3.jar"
-hash = "5b0f9f66720bdc95dfc9250c7de50e112471d93d80ba27f0847dd5366972fafe"
+file = "mods/otterly-ridiculous-1.5.0.jar"
+hash = "0a86b476977a3ecd4998ac8737ea884f301f2825c96134342b1d2d572d8b69e3"
 
 [[files]]
 file = "mods/patchouli.pw.toml"
@@ -4597,8 +4597,8 @@ hash = "d8952c69badc658523be6e3bf61e70ef4b27c362b934087d0cded06744ee1167"
 metafile = true
 
 [[files]]
-file = "mods/refinedstorage-rs-upgradable-1.3.1.jar"
-hash = "f951a4eb2d8eab10de3302c65bb0c16d15ff1d15f28a77168bbd4315280a67e4"
+file = "mods/refinedstorage-rs-upgradable-1.3.2.jar"
+hash = "c50c3ab737b9a9e6b88e7a14a549f2657a441aa0664f0ee63f4d6a67fb0bece3"
 
 [[files]]
 file = "mods/refinedthaumaturge-neoforge-1.21.1-1.0.0.jar"

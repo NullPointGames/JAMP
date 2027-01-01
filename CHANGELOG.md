@@ -1,5 +1,44 @@
 # JAMP changelog
 
+## 1.0.59 (2027-01-01)
+- Settings changed for: mods, naturalist, universalgrid
+- Note: Otters, all over the place:
+Otters live in every biome now, most of them by the water. What they look like depends on where you find them: pink ones in the cherry groves, white ones in the snow, something spooky in the dark forest.
+Every rare otter has a home now. Go there and you have a real chance, 1 in 25.
+The Twilight Forest has 12 otters of its own that live nowhere else. One of them is a pumpkin.
+Otter Wardrobe: a closet, a hat shelf and a toy box in one. Click it with clothes and toys to put them away, and you can see what is in it. Click it with any block to change the wood, or with a dye for another color.
+The Otterly Journal: a book, an ink sac and any fish. Every otter you tame gets its picture in it, and the empty frames tell you who is still out there. And it tells the whole story: taming, clothes, toys, the wardrobe, the aquarium and everything that fits in it, and the minis.
+Tank Chisel: right click opens a workshop. Build your own decoration on a blank page with any block you have, turn it, carve it, give it a name, press Create, and put it in a tank.
+Otters close their eyes when they sleep.
+Otter tanks:
+Little Pond: water for the floor of a dry tank. Pieces next to each other are one pond.
+Decorations go on top of each other, and next to each other. Coral blocks line up.
+A piece of a tank shows what is in it, and a dry piece stays dry.
+You can climb out of a dry tank where the ladder is, and put pieces back from the inside.
+Put a creature in and you get the empty catcher back. To take it out again, have an empty one with you.
+Taking things out is easy now. Sneak with an empty hand: what you look at lights up, and scrolling goes to what is behind it. It lands in your inventory and not in your hand.
+You can reach otters and toys through the glass.
+The trim goes around the bottom too, and it reacts to the trim you see, up close as well.
+Nothing sticks out through the glass anymore.
+Boats can lie on the bottom. Sneak and scroll while placing one.
+Ladders, signs and buttons on the back of a backdrop can be seen.
+Half a tank no longer loses its sand and plants when you come back to it.
+Carry On leaves otter tanks alone. Otters still love being carried.
+RS add-on:
+Painted backdrops, miniatures and empty otter tanks can be taken apart in the Disassembly tab, and so can things you have worn in a Curios slot, like the Wireless Universal Grid.
+If something can't be taken apart because there is still something in it, it now says what that is.
+Minis:
+Whales and great white sharks are back in the oceans. They were switched off because they slowly ate the server's memory, that is fixed.
+Weald Walkers, Dissolved and Quicksilver Elementals can leave their mini now. The ones you hardly ever meet leave theirs more often. 13 minis that nobody could ever get are gone from the list.
+Crafting:
+Huge crafts get planned in a blink. The infinite disk works in one go, you don't have to make the small parts first anymore.
+Paranoid Warriors are slower: still faster than walking, but a sprint gets you away. They hit as hard as ever.
+Fixed:
+The server no longer stands still for 5 seconds whenever somebody joins.
+No more getting snapped back when you move fast or lag, on foot and on brooms, boats and everything else you ride.
+Bamboo jungles don't spill hundreds of bamboo anymore (new land only, old land still has it once).
+Immersive Petroleum could freeze the whole server when two dimensions made new land at the same time.
+
 ## 1.0.58 (2026-12-31)
 - Settings changed for: mods
 - Note: - Tiny creatures: one of each. More than a hundred of them looked just like another one under a slightly different name, and those leave the one that they look like now. Tiny ones that you already have take the right name by themselves.
