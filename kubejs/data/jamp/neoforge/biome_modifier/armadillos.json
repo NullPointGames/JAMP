@@ -1,0 +1,27 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "minecraft:badlands",
+    "minecraft:eroded_badlands",
+    "minecraft:wooded_badlands",
+    "minecraft:savanna",
+    "minecraft:savanna_plateau",
+    "minecraft:windswept_savanna",
+    "terralith:white_cliffs",
+    "terralith:bryce_canyon",
+    "terralith:white_mesa",
+    "terralith:painted_mountains",
+    "terralith:hot_shrubland",
+    "terralith:arid_highlands",
+    "terralith:fractured_savanna",
+    "terralith:ashen_savanna",
+    "terralith:savanna_badlands",
+    "terralith:savanna_slopes"
+  ],
+  "spawners": {
+    "type": "minecraft:armadillo",
+    "weight": 18,
+    "minCount": 2,
+    "maxCount": 3
+  }
+}

@@ -1,5 +1,29 @@
 # JAMP changelog
 
+## 1.0.61 (2027-01-02)
+- Settings changed for: KubeJS scripts, mods
+- Note: Otterly Ridiculous:
+Tank Chisel: the workshop is empty every time you open it now, and all the settings are back to normal. Your bits, dyes and saved models stay. If you closed it by accident, press Undo and your last build is back.
+Tank Chisel, building straight: pieces only line up when you aim close to the middle. Aim further to the left or right and they go there, so you can build something that leans.
+Otterly Journal: every chapter has a tab on the side of the book now, and the bigger ones have tabs for their parts on the other side. New chapters: the Tank Chisel with everything it can do, Interactions with commands, petting, carrying and breeding, and Extras with music, gifts and the Pet Bell. The little moving pictures don't flicker anymore.
+Petting: hold Ctrl and right click.
+Carrying: Otterly has its own way to carry otters now, lying in your arms. Shift and right click with empty hands picks one up, right click puts it down: on the ground, in the water, in a tank, in a boat or a minecart, in its bed or on the slide. They don't slow you down, and they come along through portals. Carry On leaves otters alone.
+The Otterly Journal goes in the Akashic Tome. Craft the two together.
+Dancing: otters know a whole pool of moves now, 15 on land and 9 in the water. Otters close together all dance the same one in sync, a group farther away picks its own, and one that's all alone does a solo. Near a DJ Console they dance to the real beat of the song.
+Otter noises: they ask for some when you have fish in your hand (three times, then they leave you alone for five minutes), grumble in their sleep, yawn when they get up, cheer on the slide and shriek when somebody throws them off the sandcastle. Otters that are far apart call for each other and get an answer. And when they dance, now and then one of them sings along. Badly.
+Tanks: nobody sticks through the glass anymore, and nobody cuts through the corner of a tank. The whale and the great white shark swim nose first now and bend when they turn. Animals from Naturalist move their legs, wings and tails in there instead of just sliding around.
+
+JukeCraft DJ:
+Lights! Moving Heads, Lasers, Disco Balls, LED Bars and Strobes. Put them on the floor, a wall or the ceiling, they connect to the closest DJ Console by themselves and move to the beat of whatever plays.
+Dance Floor: dye the tiles by right clicking with a dye, or leave them plain and the lights pick the colors. It lights up whoever dances on it.
+The DJ Console has a new tab, Lights: 16 finished scenes, and you can make your own with the + button. Brightness, blackout, switching scenes by itself, and a setting for flashing lights (soft, full or off, only for you).
+Volume: "Everything" now really turns everything down, your radio too. If you carry a radio, it has its own slider in the console.
+Five music discs of our own: House Party, Above the Build Limit, Bedrock Boogie, Powered Rails and Last One at the Campfire. Craft a Blank Record (coal, black dye and a gold nugget) and add the things that fit the song, EMI shows them all. They play in a jukebox, too.
+
+Disassembler: takes Silent Gear apart now. Gear gives back the parts it was made of, and the parts give back their materials. Worn gear gives back less, like any other tool.
+Enchantments from Dungeons and Taverns (Gravity, Ghasted, Outreach and so on) and Backstabbing have their descriptions in the Library of Alexandria and EMI now.
+Armadillos: about as common as Komodo Dragons in badlands and savannas now, before that there was hardly a chance to find one. Best in land where nobody has been yet.
+
 ## 1.0.60 (2027-01-01)
 - Settings changed for: mods
 - Note: Otterly Ridiculous:

@@ -1,6 +1,6 @@
 {
-  "enchantment.astralsorcery.scorching_heat": "Scorching Heat",
   "enchantment.ars_additions.spellweave.desc": "Lets regular armor hold one Ars Nouveau thread. Higher levels fit better threads, up to tier 3.",
+  "enchantment.astralsorcery.scorching_heat": "Scorching Heat",
   "enchantment.astralsorcery.scorching_heat.desc": "Smelts what you mine. Can't be combined with Silk Touch.",
   "enchantment.draconicevolution.reaper.desc": "Kills have about a 0.1%% chance per level to drop a Mob Soul, used in Stabilized Spawners.",
   "enchantment.forbidden_arcanus.soul_looting.desc": "Most undead, illagers, piglins and villagers have a 5%% chance per level to release a lost soul when killed. Kill it to get the soul.",
@@ -24,10 +24,24 @@
   "enchantment.fundamentum.ricochet.desc": "Boomerangs ricochet one extra time per level.",
   "enchantment.fundamentum.soul_siphon.desc": "Killing something with this scythe heals you 1 heart per level.",
   "enchantment.fundamentum.spiked.desc": "Shield bashes do 2 more damage, plus 1.5 per extra level.",
+  "enchantment.nova_structures.antidote.desc": "Poison and magic wear down your chestplate instead of hurting you.",
+  "enchantment.nova_structures.conductivity_curse.desc": "Lightning strikes you during thunderstorms when you're under the open sky.",
+  "enchantment.nova_structures.ghasted.desc": "Arrows explode and start fires where they hit. The crossbow takes longer to load.",
+  "enchantment.nova_structures.gravity.desc": "Arrows pull everything within 6 blocks toward where they hit. Higher levels pull harder.",
+  "enchantment.nova_structures.illagers_bane.desc": "Adds 2.5 damage per level against illagers and witches.",
+  "enchantment.nova_structures.multishot.desc": "Your bow shoots 3 arrows at once.",
+  "enchantment.nova_structures.outreach.desc": "You reach blocks half a block farther per level.",
+  "enchantment.nova_structures.photosynthesis.desc": "Slowly repairs itself by day under a clear sky.",
+  "enchantment.nova_structures.piercing.desc": "Arrows from your bow go through one more mob per level.",
+  "enchantment.nova_structures.power.desc": "Arrows from your crossbow do more damage per level.",
+  "enchantment.nova_structures.traveler.desc": "You sprint faster and step up full blocks while you do.",
+  "enchantment.nova_structures.wax_wings.desc": "Your elytra doesn't wear down while you glide slowly.",
+  "enchantment.nova_structures.wither_coated.desc": "Hits wither the target, but your weapon wears down twice as fast.",
   "enchantment.thaumaturgicconcilium.beheading.desc": "Mobs have a 10%% chance per level to drop their head when killed, if they have one.",
   "enchantment.thaumaturgicconcilium.chameleon.desc": "Stores one extra set of enchantments per level on the same tool. Swap sets with the Chameleon key (G by default).",
   "enchantment.thaumaturgicconcilium.vis_attunement.desc": "Spells and arcane crafting cost 1%% less vis per level. Each armor piece adds up.",
   "enchantment.thaumaturgicexploration.binding.desc": "Slows what you hit for 2.5 seconds. Level II also stops endermen from teleporting and creepers from blowing up. Can't be combined with Fire Aspect.",
   "enchantment.thaumaturgicexploration.disarming.desc": "Hits can make a mob drop its weapon: 12.5%% chance at level I, 25%% at level III. Can't be combined with Looting.",
-  "enchantment.thaumaturgicexploration.night_vision.desc": "Lets you see in the dark while worn. Can't be combined with Respiration or Aqua Affinity."
+  "enchantment.thaumaturgicexploration.night_vision.desc": "Lets you see in the dark while worn. Can't be combined with Respiration or Aqua Affinity.",
+  "enchantment.farmersdelight.backstabbing.desc": "Amplifies damage when striking a target from behind."
 }

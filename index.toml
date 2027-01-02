@@ -25,7 +25,7 @@ preserve = true
 
 [[files]]
 file = "config/Mekanism/client.toml"
-hash = "61368dd75f1c6662bfc2ccc2cc227736a83caabdad26afb3f1e9491960e056c1"
+hash = "15bab091d24a43eec0a1e9702d2a936ef894663c5c8081fb1baf8390ec78f6b2"
 preserve = true
 
 [[files]]
@@ -1589,6 +1589,11 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 preserve = true
 
 [[files]]
+file = "config/inventoryprofilesnext/JAMP.kinetic.host/prev-villager-trading-config-v2.json"
+hash = "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
+preserve = true
+
+[[files]]
 file = "config/inventoryprofilesnext/JAMP.kinetic.host/villager-trading-config-v2.json"
 hash = "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
 preserve = true
@@ -1635,7 +1640,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "5e3c2781ff980181ff66e6756479eee0a5bcfc3b0c2dd6351746787328354404"
+hash = "8cc11b77278c6b53d76318b93e5e0c4cdedca3145eea4335d8b7ee180d4ad031"
 preserve = true
 
 [[files]]
@@ -2966,7 +2971,7 @@ hash = "d5e74d510feacbeb5c1bf5cc8d31262cddd25e5815b69d65dd9c0ec79b4cc5d5"
 
 [[files]]
 file = "kubejs/assets/jamp/lang/en_us.json"
-hash = "9584af0762e802038948e56808251236d6170cf18a247ecaa707bef7c2e8490d"
+hash = "27a140bca2aa6efee62d761d8ebf8c32c0fc75a8ab4dca5394bbf131003666a4"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/example_block.png"
@@ -3316,6 +3321,10 @@ hash = "27ac6ad8cd3a82ad8ca01441f8153cee3cd2cb77dd18bb69cef5efee0b3289d1"
 [[files]]
 file = "kubejs/data/jamp/function/starter_tome.mcfunction"
 hash = "8eefa3fffce48456c333914d137dab02e371fe826f41a312aca709b18f884403"
+
+[[files]]
+file = "kubejs/data/jamp/neoforge/biome_modifier/armadillos.json"
+hash = "cb58d24233f7374790a8d473c6c36019189f9957dae139b6786d189ae097bffc"
 
 [[files]]
 file = "kubejs/data/jamp/recipe/music_disc_whispers_of_ice.json"
@@ -4112,8 +4121,8 @@ hash = "b4adcf4cc52aad89e85ee3a299de45657701b1eca6559b5b5a3dda4307093d1b"
 metafile = true
 
 [[files]]
-file = "mods/jampcompat-1.8.13.jar"
-hash = "e060a28bdd3e8a21280ad5ccadcb5522ca93134bbb1645cd0fe4ce8dd9f7150a"
+file = "mods/jampcompat-1.8.14.jar"
+hash = "7bb5f414f32ecc2ecc1e675e6f22c08496cf9892e610aea688b674fc5d8a9161"
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"
@@ -4126,8 +4135,8 @@ hash = "3307107230c2540f7ab5603b72438115ca0de603c0ab1d31588d5eeb0271f56b"
 metafile = true
 
 [[files]]
-file = "mods/jukecraft-dj-1.1.0.jar"
-hash = "2d408c094259df5641dcae9374eae343bb03a86d711ba3887c742b2ab8ea0f5a"
+file = "mods/jukecraft-dj-1.2.0.jar"
+hash = "676a21ef059c7e3d12a5fa8fc7a91300c0308a3285b07695b56b7369d20235c1"
 
 [[files]]
 file = "mods/just-another-witchery-remake.pw.toml"
@@ -4464,8 +4473,8 @@ hash = "b9d824295c72a3b61444ae6823512269a5144abcba2593773e534a05552ae097"
 metafile = true
 
 [[files]]
-file = "mods/otterly-ridiculous-1.6.0.jar"
-hash = "c1905fdb5af353b31188ad5f2e2176bce39a4beaa095cdd5f8a42386e0eae8a8"
+file = "mods/otterly-ridiculous-1.6.1.jar"
+hash = "8f6bd436c125c812cb835d4071f11acf3bb7e80ca9c91ac3698a02fcb48dacae"
 
 [[files]]
 file = "mods/patchouli.pw.toml"
@@ -4597,8 +4606,8 @@ hash = "d8952c69badc658523be6e3bf61e70ef4b27c362b934087d0cded06744ee1167"
 metafile = true
 
 [[files]]
-file = "mods/refinedstorage-rs-upgradable-1.3.3.jar"
-hash = "cee92d26381512acbb181b95de010e9837ae4dbdb559133112aba179204e7551"
+file = "mods/refinedstorage-rs-upgradable-1.3.4.jar"
+hash = "077570e79b9e87b07778d196ebe1fa4333e6fcf33a80cb95ca6ec5ffe847620d"
 
 [[files]]
 file = "mods/refinedthaumaturge-neoforge-1.21.1-1.0.0.jar"
